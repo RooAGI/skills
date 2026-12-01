@@ -9,7 +9,7 @@ metadata:
     tags: [finance, three-statement, income-statement, balance-sheet, cash-flow, excel, openpyxl, modeling]
     related_skills: [excel-author, pptx-author, dcf-model, lbo-model]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/finance/3-statement-model
+source: https://github.com/NousResearch/hermes-agent/tree/68a579f098e57b22e4b7d768735af81cd8246059/optional-skills/finance/3-statement-model
 ---
 
 ## Environment

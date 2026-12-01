@@ -1,7 +1,7 @@
 # hermes
 
 These skills are copied from https://github.com/NousResearch/hermes-agent at commit
-`0f602c5f6f18615632535251d62a2db74ce93b69`, under the MIT license.
+`68a579f098e57b22e4b7d768735af81cd8246059`, under the MIT license.
 The upstream license is in `LICENSE` beside this file.
 
 RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill

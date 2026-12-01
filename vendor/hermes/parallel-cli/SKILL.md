@@ -9,7 +9,7 @@ metadata:
     tags: [Research, Web, Search, Deep-Research, Enrichment, CLI]
     related_skills: [mcporter]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/research/parallel-cli
+source: https://github.com/NousResearch/hermes-agent/tree/68a579f098e57b22e4b7d768735af81cd8246059/optional-skills/research/parallel-cli
 ---
 
 # Parallel CLI

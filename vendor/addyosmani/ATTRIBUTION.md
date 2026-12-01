@@ -1,7 +1,7 @@
 # addyosmani
 
 These skills are copied from https://github.com/addyosmani/agent-skills at commit
-`8c99fa36d90068c82d547f7c12a9d67a3e95f4ee`, under the MIT license.
+`e997ac5b9a74eab332d5e9793bb38a38c8cfdd74`, under the MIT license.
 The upstream license is in `LICENSE` beside this file.
 
 RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill

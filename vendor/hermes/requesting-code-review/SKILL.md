@@ -9,7 +9,7 @@ metadata:
     tags: [code-review, security, verification, quality, pre-commit, auto-fix]
     related_skills: [subagent-driven-development, test-driven-development, github]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/software-development/requesting-code-review
+source: https://github.com/NousResearch/hermes-agent/tree/68a579f098e57b22e4b7d768735af81cd8246059/skills/software-development/requesting-code-review
 ---
 
 # Pre-Commit Code Verification

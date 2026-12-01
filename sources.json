@@ -3,7 +3,7 @@
   "sources": {
     "hermes": {
       "repo": "NousResearch/hermes-agent",
-      "commit": "0f602c5f6f18615632535251d62a2db74ce93b69",
+      "commit": "68a579f098e57b22e4b7d768735af81cd8246059",
       "license": "MIT",
       "licenseFile": "LICENSE",
       "skills": [
@@ -72,7 +72,9 @@
       "licenseFile": "LICENSE",
       "noticeFile": "NOTICE",
       "catalogRoot": "skills",
-      "skills": ["skills/*"]
+      "skills": [
+        "skills/*"
+      ]
     },
     "cloudflare": {
       "repo": "cloudflare/skills",
@@ -81,7 +83,9 @@
       "license": "Apache-2.0",
       "licenseFile": "LICENSE",
       "catalogRoot": "skills",
-      "skills": ["skills/*"]
+      "skills": [
+        "skills/*"
+      ]
     },
     "alireza-claude-skills": {
       "repo": "alirezarezvani/claude-skills",
@@ -118,7 +122,7 @@
     },
     "addyosmani": {
       "repo": "addyosmani/agent-skills",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
+      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "license": "MIT",
       "licenseFile": "LICENSE",
       "skills": [
