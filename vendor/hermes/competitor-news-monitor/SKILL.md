@@ -9,7 +9,7 @@ metadata:
     tags: [Competitors, News, Market-Research, Monitoring]
     related_skills: [blogwatcher, rss-feeds, reddit-reading]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/research/competitor-news-monitor
+source: https://github.com/NousResearch/hermes-agent/tree/5c2fee9c53c12539dfe3c08782337b83984a98fb/skills/research/competitor-news-monitor
 ---
 
 # Competitor News Monitor

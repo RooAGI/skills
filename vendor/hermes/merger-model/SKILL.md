@@ -9,7 +9,7 @@ metadata:
     tags: [finance, m-and-a, merger, accretion-dilution, excel, openpyxl, modeling, investment-banking]
     related_skills: [excel-author, pptx-author, dcf-model, 3-statement-model]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/finance/merger-model
+source: https://github.com/NousResearch/hermes-agent/tree/5c2fee9c53c12539dfe3c08782337b83984a98fb/optional-skills/finance/merger-model
 ---
 
 ## Environment

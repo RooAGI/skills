@@ -11,7 +11,7 @@ metadata:
     related_skills: []
     upstream: https://github.com/coldteadotai/pr-lens (pinned 0993b4d)
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/software-development/pr-lens
+source: https://github.com/NousResearch/hermes-agent/tree/5c2fee9c53c12539dfe3c08782337b83984a98fb/optional-skills/software-development/pr-lens
 ---
 
 # PR Lens Skill
