@@ -13,7 +13,7 @@ metadata:
       schedule: "0 8 * * *"
       prompt: "Load the live-dashboard skill and run the refresh tick for every dashboard.json under the Hermes home directory's dashboards/ folder. Mark failed reads stale without overwriting last-known-good values, regenerate each index.html from its state file, and deliver a short summary ONLY on material change or new needs-attention items — otherwise respond with [SILENT]."
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/productivity/live-dashboard
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/optional-skills/productivity/live-dashboard
 ---
 
 # Live Dashboard

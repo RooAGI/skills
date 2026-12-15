@@ -1,7 +1,7 @@
 # hermes
 
 These skills are copied from https://github.com/NousResearch/hermes-agent at commit
-`0f602c5f6f18615632535251d62a2db74ce93b69`, under the MIT license.
+`f5d5b38ca32af59beed5cf54dc72076c2cc24161`, under the MIT license.
 The upstream license is in `LICENSE` beside this file.
 
 RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill
@@ -38,7 +38,6 @@ to `hermes-<name>` when another skill already has its name, and may append a
 - `research-paper-writing`: `optional-skills/research/research-paper-writing`
 - `rss-feeds`: `optional-skills/research/rss-feeds`
 - `document-to-action-items`: `skills/productivity/document-to-action-items`
-- `google-workspace`: `skills/productivity/google-workspace`
 - `maps`: `skills/productivity/maps`
 - `meeting-action-items`: `skills/productivity/meeting-action-items`
 - `microsoft-office`: `skills/productivity/microsoft-office`
@@ -49,6 +48,7 @@ to `hermes-<name>` when another skill already has its name, and may append a
 - `box`: `optional-skills/productivity/box`
 - `canvas`: `optional-skills/productivity/canvas`
 - `decision-questionnaire`: `optional-skills/productivity/decision-questionnaire`
+- `google-workspace`: `optional-skills/productivity/google-workspace`
 - `here-now`: `optional-skills/productivity/here-now`
 - `live-dashboard`: `optional-skills/productivity/live-dashboard`
 - `memento-flashcards`: `optional-skills/productivity/memento-flashcards`

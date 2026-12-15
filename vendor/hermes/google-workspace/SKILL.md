@@ -15,12 +15,14 @@ metadata:
     homepage: https://github.com/NousResearch/hermes-agent
     related_skills: [himalaya]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/productivity/google-workspace
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/optional-skills/productivity/google-workspace
 ---
 
 # Google Workspace
 
 Gmail, Calendar, Drive, Contacts, Sheets, and Docs — through Hermes-managed OAuth and a thin CLI wrapper. When `gws` is installed, the skill uses it as the execution backend for broader Google Workspace coverage; otherwise it falls back to the bundled Python client implementation.
+
+Signed in to Nous Portal? The hosted Gmail, Google Calendar, Drive, Docs, Sheets, Slides and Tasks connectors cover the same ground with no Google Cloud project or OAuth client to set up (`manage_connections`). Use this skill when you want your own OAuth client, Contacts, or the `gws` CLI.
 
 ## References
 

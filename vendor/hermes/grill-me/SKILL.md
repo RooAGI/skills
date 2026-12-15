@@ -9,7 +9,7 @@ metadata:
     tags: [planning, adversarial, interview, decision-tree, pre-implementation, review, alignment]
     related_skills: [requesting-code-review, subagent-driven-development, test-driven-development]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/software-development/grill-me
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/optional-skills/software-development/grill-me
 ---
 
 # Grill Me

@@ -2,7 +2,7 @@
 name: superpowers-test-driven-development
 description: Use when implementing any feature or bugfix, before writing implementation code
 license: MIT
-source: https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development
+source: https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development
 ---
 
 # Test-Driven Development (TDD)

@@ -7,9 +7,9 @@ platforms: [linux, macos, windows]
 metadata:
   hermes:
     tags: [Meetings, Action-Items, Follow-Up, Productivity]
-    related_skills: [teams-meeting-pipeline, google-workspace]
+    related_skills: [teams-meeting-pipeline]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/productivity/meeting-action-items
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/skills/productivity/meeting-action-items
 ---
 
 # Meeting Action Items

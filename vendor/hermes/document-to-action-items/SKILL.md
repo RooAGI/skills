@@ -9,7 +9,7 @@ metadata:
     tags: [Documents, OCR, Action-Items, Deadlines, Extraction]
     related_skills: [pdf, microsoft-office]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/productivity/document-to-action-items
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/skills/productivity/document-to-action-items
 ---
 
 # Document to Action Items

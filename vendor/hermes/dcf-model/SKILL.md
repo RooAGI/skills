@@ -9,7 +9,7 @@ metadata:
     tags: [finance, valuation, dcf, excel, openpyxl, modeling, investment-banking]
     related_skills: [excel-author, pptx-author, comps-analysis, lbo-model, 3-statement-model]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/finance/dcf-model
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/optional-skills/finance/dcf-model
 ---
 
 ## Environment

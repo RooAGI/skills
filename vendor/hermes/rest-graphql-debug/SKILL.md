@@ -10,7 +10,7 @@ metadata:
     category: software-development
     related_skills: [systematic-debugging, test-driven-development]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/software-development/rest-graphql-debug
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/optional-skills/software-development/rest-graphql-debug
 ---
 
 # API Testing & Debugging

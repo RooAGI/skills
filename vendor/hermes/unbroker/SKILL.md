@@ -13,7 +13,7 @@ metadata:
     related_skills: [google-workspace, agentmail, himalaya, scrapling, osint-investigation]
     homepage: https://github.com/NousResearch/hermes-agent
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/security/unbroker
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/optional-skills/security/unbroker
 ---
 
 # unbroker

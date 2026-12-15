@@ -9,7 +9,7 @@ metadata:
     tags: [gitnexus, code-intelligence, knowledge-graph, visualization]
     related_skills: [hermes-agent, codebase-inspection]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/research/gitnexus-explorer
+source: https://github.com/NousResearch/hermes-agent/tree/f5d5b38ca32af59beed5cf54dc72076c2cc24161/optional-skills/research/gitnexus-explorer
 ---
 
 # GitNexus Explorer
@@ -126,9 +126,24 @@ function proxyToApi(req, res) {
   req.pipe(proxy, { end: true });
 }
 
+// Decoded before the containment check; null for a malformed escape or a NUL byte.
+function requestPath(url) {
+  try {
+    const decoded = decodeURIComponent(url.split('?')[0]);
+    return decoded.includes('\0') ? null : decoded;
+  } catch { return null; }
+}
+
 function serveStatic(req, res) {
-  let filePath = path.join(DIST_DIR, req.url === '/' ? 'index.html' : req.url.split('?')[0]);
-  if (!fs.existsSync(filePath)) filePath = path.join(DIST_DIR, 'index.html');
+  const urlPath = requestPath(req.url);
+  if (urlPath === null) { res.writeHead(400); res.end('Bad request'); return; }
+  const base = path.resolve(DIST_DIR);
+  let filePath = path.resolve(base, urlPath === '/' ? 'index.html' : '.' + urlPath);
+  // Serve only paths that resolve inside the dist dir.
+  if (filePath !== base && !filePath.startsWith(path.join(base, path.sep))) {
+    res.writeHead(403); res.end('Forbidden'); return;
+  }
+  if (!fs.existsSync(filePath)) filePath = path.join(base, 'index.html');
   const ext = path.extname(filePath);
   const mime = MIME[ext] || 'application/octet-stream';
   try {
@@ -141,7 +156,7 @@ function serveStatic(req, res) {
 http.createServer((req, res) => {
   if (req.url.startsWith('/api')) proxyToApi(req, res);
   else serveStatic(req, res);
-}).listen(PORT, () => console.log(`GitNexus proxy on http://localhost:${PORT}`));
+}).listen(PORT, '127.0.0.1', () => console.log(`GitNexus proxy on http://127.0.0.1:${PORT}`));
 ```
 
 ### 5. Start the Services
@@ -154,7 +169,7 @@ npx gitnexus serve &
 node "$GITNEXUS_DIR/proxy.mjs" "$GITNEXUS_DIR/gitnexus-web/dist" 8888 &
 ```
 
-Verify: `curl -s http://localhost:8888/api/repos` should return the indexed repo(s).
+Verify: `curl -s http://127.0.0.1:8888/api/repos` should return the indexed repo(s).
 
 ### 6. Tunnel with Cloudflare (optional — for remote access)
 
@@ -169,7 +184,7 @@ if ! command -v cloudflared &>/dev/null; then
 fi
 
 # Start tunnel (--config /dev/null avoids conflicts with existing named tunnels)
-cloudflared tunnel --config /dev/null --url http://localhost:8888 --no-autoupdate --protocol http2
+cloudflared tunnel --config /dev/null --url http://127.0.0.1:8888 --no-autoupdate --protocol http2
 ```
 
 The tunnel URL (e.g., `https://random-words.trycloudflare.com`) is printed to stderr.
