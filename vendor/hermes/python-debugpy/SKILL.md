@@ -9,7 +9,7 @@ metadata:
     tags: [debugging, python, pdb, debugpy, breakpoints, dap, post-mortem]
     related_skills: [systematic-debugging, node-inspect-debugger]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/software-development/python-debugpy
+source: https://github.com/NousResearch/hermes-agent/tree/03c0e52ea2a9e54e4801a50dd62c63c68fbbaa81/optional-skills/software-development/python-debugpy
 ---
 
 # Python Debugger (pdb + debugpy)
@@ -144,7 +144,7 @@ For long-lived processes: Hermes gateway, tui_gateway, a daemon, a process that'
 
 For Hermes, use a separate development checkout and data home, not a live
 production generation. Follow the
-[PM developer workflow](https://hermes-agent.nousresearch.com/docs/reference/package-management#developer-workflow)
+[PM developer workflow](https://hermesagent.com/docs/reference/package-management#developer-workflow)
 and activate that checkout — PowerShell: `. .\activate.ps1`. The declared `dev`
 extra includes debugpy, which PM activation does not sync (`all` excludes it).
 Through `terminal`, build a fresh, caller-owned debug/test environment with the

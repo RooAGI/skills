@@ -2,7 +2,7 @@
 name: constraint-driven-development
 description: Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watches the diff for a weakened bar — new @ts-ignore or eslint-disable suppressions, skipped or deleted tests, assertions stripped out, unimplemented stubs, thresholds edited down. Use when no quality bar is written down, when the user says "set up constraints" or "define our standards", when the user wants dimensions they care about — accessibility, web performance, coverage — set up as enforced constraints, when an agent keeps silencing checks or skipping tests to get to green, when you need a coverage or performance threshold and don't know what number to pick, or when an agent writes more code than anyone will read.
 license: MIT
-source: https://github.com/addyosmani/agent-skills/tree/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/skills/constraint-driven-development
+source: https://github.com/addyosmani/agent-skills/tree/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/constraint-driven-development
 ---
 
 # Constraint-Driven Development
@@ -99,7 +99,7 @@ One file at the repo root. Any agent on any harness can read it, and a change to
 ```markdown
 # Constraints
 
-Last reviewed: 2026-08-08 by @addy
+Last reviewed: <YYYY-MM-DD> by @<owner>
 
 ## Floor (always enforced, no setup required)
 
@@ -136,7 +136,7 @@ number and no command in this column is an aspiration, not a constraint.
 
 | ID | Rule | Path | Reason | Owner | Expires |
 |----|------|------|--------|-------|---------|
-| W1 | `no-explicit-any` | `src/legacy/**` | Rewrite tracked in ENG-441 | @addy | 2026-11-01 |
+| W1 | `no-explicit-any` | `src/legacy/**` | Rewrite tracked in ENG-441 | @<owner> | <YYYY-MM-DD> |
 ```
 
 Then add one line to `AGENTS.md` and `CLAUDE.md`: `Read CONSTRAINTS.md before writing code. Do not weaken it to make a change pass.`
@@ -156,9 +156,9 @@ Picking a dimension means installing something. Don't leave the user with a numb
 | Security: secrets | gitleaks | `brew install gitleaks` | `gitleaks dir . --redact --no-banner` | any finding |
 | Security: dependencies | osv-scanner | `brew install osv-scanner` | `osv-scanner scan source -r .` | high or above |
 | Performance: page | Lighthouse | `npm i -D lighthouse` | `lighthouse $URL --output=json --quiet` | LCP, CLS, performance score |
-| Performance: bundle | size-limit | `npm i -D size-limit` | `size-limit --json` | per-entry byte budget |
+| Performance: bundle | size-limit | `npm i -D size-limit @size-limit/preset-app` (a library: `@size-limit/preset-small-lib`) | `size-limit --json` | per-entry byte budget |
 | Accessibility | axe-core | `npm i -D @axe-core/cli` | `npm run check:a11y` (below) | zero critical or serious |
-| Architecture | dependency-cruiser | `npm i -D dependency-cruiser` | `depcruise src` | any violation |
+| Architecture | dependency-cruiser | `npm i -D dependency-cruiser`, then `npx depcruise --init oneshot` | `depcruise src` | any `error` rule; set `no-circular` to `error`, since the generated config only warns |
 | Assertion quality | Stryker | `npm i -D @stryker-mutator/core` | `stryker run --mutate <changed files>` | mutation score |
 
 Five things that will bite you if you skip them:

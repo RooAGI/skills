@@ -9,7 +9,7 @@ metadata:
     tags: [RSS, Atom, Feeds, Monitoring, Research, Blogs, Releases]
     related_skills: [reddit-reading, competitor-news-monitor, grounded-citations, youtube-content, blogwatcher]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/research/rss-feeds
+source: https://github.com/NousResearch/hermes-agent/tree/03c0e52ea2a9e54e4801a50dd62c63c68fbbaa81/optional-skills/research/rss-feeds
 ---
 
 # RSS Feeds Skill

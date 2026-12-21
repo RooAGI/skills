@@ -9,7 +9,7 @@ metadata:
     tags: [spike, prototype, experiment, feasibility, throwaway, exploration, research, planning, mvp, proof-of-concept]
     related_skills: [sketch, subagent-driven-development]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/software-development/spike
+source: https://github.com/NousResearch/hermes-agent/tree/03c0e52ea2a9e54e4801a50dd62c63c68fbbaa81/skills/software-development/spike
 ---
 
 # Spike

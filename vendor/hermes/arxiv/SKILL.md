@@ -9,7 +9,7 @@ metadata:
     tags: [Research, Arxiv, Papers, Academic, Science, API]
     related_skills: [pdf]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/research/arxiv
+source: https://github.com/NousResearch/hermes-agent/tree/03c0e52ea2a9e54e4801a50dd62c63c68fbbaa81/skills/research/arxiv
 ---
 
 # arXiv Research
@@ -172,6 +172,14 @@ For local PDF processing, see the `ocr-and-documents` skill.
 | `physics.comp-ph` | Computational Physics |
 
 Full list: https://arxiv.org/category_taxonomy
+
+## Metadata lookup
+
+For exact titles, first authors, submission dates and versioned IDs, use
+`python scripts/search_arxiv.py --id 1706.03762,1512.03385 --metadata`
+rather than guessing from memory. This returns one JSON object per paper in API order.
+Match by ID, not position. A missing requested ID yields a nonzero exit even if other rows printed.
+Omit `--metadata` for abstracts, categories, links and full author lists.
 
 ## Helper Script
 

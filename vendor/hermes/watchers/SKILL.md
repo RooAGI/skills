@@ -11,7 +11,7 @@ metadata:
     requires_toolsets: [terminal]
     related_skills: []
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/devops/watchers
+source: https://github.com/NousResearch/hermes-agent/tree/03c0e52ea2a9e54e4801a50dd62c63c68fbbaa81/optional-skills/devops/watchers
 ---
 
 # Watchers

@@ -11,7 +11,7 @@ metadata:
     homepage: https://github.com/nateherkai/scroll-craft
     related_skills: []
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/web-development/scrollcraft
+source: https://github.com/NousResearch/hermes-agent/tree/03c0e52ea2a9e54e4801a50dd62c63c68fbbaa81/optional-skills/web-development/scrollcraft
 ---
 
 # scrollcraft
@@ -185,9 +185,9 @@ the two you looked at. Full procedure: [references/verify.md](references/verify.
 ```bash
 cd <build project> && npm i playwright-core     # once
 node <skill>/scripts/serve.mjs --root . --port 4500 &
-node <skill>/scripts/shoot.mjs --url http://localhost:4500 --out lab/shots
-node <skill>/scripts/shoot.mjs --url http://localhost:4500 --out lab/mobile --width 390 --height 844
-node <skill>/scripts/shoot.mjs --url http://localhost:4500 --out lab/reduced --reduced-motion
+node <skill>/scripts/shoot.mjs --url http://127.0.0.1:4500 --out lab/shots
+node <skill>/scripts/shoot.mjs --url http://127.0.0.1:4500 --out lab/mobile --width 390 --height 844
+node <skill>/scripts/shoot.mjs --url http://127.0.0.1:4500 --out lab/reduced --reduced-motion
 ```
 
 The harness walks each act at six positions, waits for scrub video to settle,

@@ -2,7 +2,7 @@
 name: context-engineering
 description: Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.
 license: MIT
-source: https://github.com/addyosmani/agent-skills/tree/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/skills/context-engineering
+source: https://github.com/addyosmani/agent-skills/tree/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/context-engineering
 ---
 
 # Context Engineering
@@ -90,6 +90,8 @@ Load the relevant spec section when starting a feature. Don't load the entire sp
 ### Level 3: Relevant Source Files
 
 Before editing a file, read it. Before implementing a pattern, find an existing example in the codebase.
+
+For search commands used to collect context, follow `references/shared/agent-first-clis.md`: bound the search, preserve empty-result exit semantics, and choose structured output only when another command will parse it.
 
 **Pre-task context loading:**
 1. Read the file(s) you'll modify
