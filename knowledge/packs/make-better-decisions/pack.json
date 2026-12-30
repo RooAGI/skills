@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "make-better-decisions",
+  "description": "Test an idea, choose between options and learn from mistakes. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/make-better-decisions/",
+  "license": "Apache 2.0 AND MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "make-better-decisions:challenge",
+    "make-better-decisions:stress-test",
+    "make-better-decisions:hard-call",
+    "make-better-decisions:grill-me",
+    "make-better-decisions:decision-questionnaire",
+    "make-better-decisions:postmortem",
+    "make-better-decisions:discernment-nudge",
+    "make-better-decisions:keep-a-decision-journal",
+    "make-better-decisions:think-about-side-effects",
+    "make-better-decisions:can-you-undo-it",
+    "make-better-decisions:argue-for-the-option-you-rejected",
+    "make-better-decisions:find-your-hidden-assumptions"
+  ],
+  "tags": [
+    "skills",
+    "make-better-decisions"
+  ]
+}

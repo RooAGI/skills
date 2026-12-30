@@ -1,0 +1,173 @@
+{
+ "name": "Make better decisions",
+ "about": "Test an idea, choose between options and learn from mistakes",
+ "topic": "Decisions",
+ "lists": [
+  "think-clearly"
+ ],
+ "ask": "I have to choose between two bad options",
+ "version": "1.0.0",
+ "books": [
+  "munger"
+ ],
+ "skills": [
+  {
+   "id": "challenge",
+   "guide": true,
+   "when": "You want the weak spots in a plan found before you start, by imagining it failed."
+  },
+  {
+   "id": "stress-test",
+   "guide": true,
+   "when": "You want to test whether one belief or assumption is really true before you rely on it."
+  },
+  {
+   "id": "hard-call",
+   "guide": true,
+   "when": "You must choose between bad options, such as a layoff, firing someone or closing a product."
+  },
+  {
+   "id": "grill-me",
+   "guide": true,
+   "when": "You want to be questioned about your own plan or idea until every detail is clear."
+  },
+  {
+   "id": "decision-questionnaire",
+   "guide": true,
+   "when": "Someone else has the answers you need, and you want to write the questions to send them."
+  },
+  {
+   "id": "postmortem",
+   "guide": true,
+   "when": "Something went wrong or failed, and you want the root cause and what to change."
+  },
+  {
+   "id": "discernment-nudge",
+   "guide": true,
+   "when": "You want a reminder to double-check an AI answer before you trust or share it."
+  },
+  {
+   "id": "keep-a-decision-journal",
+   "name": "Keep a decision journal",
+   "when": "You want to write down a decision and your reasons now, and review later whether it was a good one.",
+   "asks": [
+    "Help me think through this decision.",
+    "Start a decision journal.",
+    "Review my past decision.",
+    "Why do I keep making the same mistake?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/decision-journal",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "think-about-side-effects",
+   "name": "Think about side effects",
+   "when": "You want to know what happens next, and after that, if you make a change: knock-on effects and unintended consequences.",
+   "project": "tjboudreaux/cc-thinking-skills",
+   "author": "tjboudreaux",
+   "license": "MIT",
+   "url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-second-order",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "can-you-undo-it",
+   "name": "Can you undo it?",
+   "when": "You are not sure how long to think about a decision, or whether it is easy to reverse if it goes wrong.",
+   "project": "tjboudreaux/cc-thinking-skills",
+   "author": "tjboudreaux",
+   "license": "MIT",
+   "url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/7b8fece345dfaa11773be7152ccd194589cb5437/skills/thinking-reversibility",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "argue-for-the-option-you-rejected",
+   "name": "Argue for the option you rejected",
+   "when": "You quickly said no to an unusual option and want the best honest case for it.",
+   "asks": [
+    "Steelman the option I rejected — moving to a smaller town.",
+    "Make the strongest case for the thing I dismissed instantly.",
+    "Argue properly for the choice I said no to.",
+    "Why might the weird, contrarian option actually be right here?",
+    "Was my fast no to this bias or wisdom?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/steelman-the-weird-option",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "find-your-hidden-assumptions",
+   "name": "Find your hidden assumptions",
+   "when": "You want to know what your plan takes for granted, and which assumption matters most.",
+   "asks": [
+    "What am I assuming in this plan?",
+    "Check my assumptions about this business idea.",
+    "Stress-test my thinking here — what if I'm wrong?",
+    "I'm sure this will work — what am I not questioning?",
+    "What hidden assumption could sink this?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/assumption-audit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Help me find the weak spots in my plan before I start",
+   "challenge"
+  ],
+  [
+   "I have to choose between two bad options",
+   "hard-call"
+  ],
+  [
+   "Our launch went wrong. How do we find the root cause?",
+   "postmortem"
+  ],
+  [
+   "Ask me questions about my idea until it is clear",
+   "grill-me"
+  ],
+  [
+   "Is this belief really true? Test it",
+   [
+    "stress-test",
+    "find-your-hidden-assumptions"
+   ]
+  ],
+  [
+   "What questions should I send my colleague, who knows more about this?",
+   "decision-questionnaire"
+  ],
+  [
+   "Can I trust this AI answer?",
+   "discernment-nudge"
+  ],
+  [
+   "I keep making the same mistakes. How do I review my past decisions?",
+   "keep-a-decision-journal"
+  ],
+  [
+   "What could be the unintended consequences of this change?",
+   "think-about-side-effects"
+  ],
+  [
+   "Is this decision easy to reverse?",
+   "can-you-undo-it"
+  ],
+  [
+   "What am I taking for granted in this plan?",
+   "find-your-hidden-assumptions"
+  ],
+  [
+   "Make the case for the option I said no to",
+   "argue-for-the-option-you-rejected"
+  ]
+ ]
+}
