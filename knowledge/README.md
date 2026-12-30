@@ -1,10 +1,8 @@
 # Knowledge
 
 The books and guides on [Membrick Knowledge](https://knowledge.rooagi.com).
-The website, and the tools that make these files, are in
-[RooAGI/membrick_knowledge](https://github.com/RooAGI/membrick_knowledge). It
-builds from a fixed version of this folder, so a change here goes live when
-that version is moved forward.
+RooAGI's website builds from a fixed version of this folder, so a change here
+goes live when RooAGI moves the site to the new version.
 
 RooAGI Desktop's skill packs do not include this folder.
 
@@ -45,10 +43,11 @@ mistake in a book's text, open an issue with the page address.
 4. Add an entry to `catalog/skills.json`: the author, the project with the commit
    you read, and what you changed.
 
-## Add a book
+## Suggest a book
 
-Books are made by scripts in the website's repository. See its
-[contributing guide](https://github.com/RooAGI/membrick_knowledge/blob/main/CONTRIBUTING.md).
+[Open an issue](https://github.com/RooAGI/skills/issues/new) with the title, a
+link to the original, and its license if you know it. No coding needed. RooAGI
+prepares the book, because its pages, pack and tasks are all generated.
 
 ## Licenses
 
