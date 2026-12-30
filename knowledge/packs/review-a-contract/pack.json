@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "review-a-contract",
+  "description": "Understand and question an agreement before you sign it. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/review-a-contract/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "review-a-contract:contract-and-proposal-writer",
+    "review-a-contract:what-should-worry-me-in-this-contract",
+    "review-a-contract:explain-one-clause",
+    "review-a-contract:check-an-nda",
+    "review-a-contract:check-a-supplier-or-software-contract",
+    "review-a-contract:understand-a-severance-offer",
+    "review-a-contract:understand-a-timeshare-contract",
+    "review-a-contract:check-a-wedding-supplier-contract",
+    "review-a-contract:keep-track-of-contract-renewals",
+    "review-a-contract:write-a-demand-letter"
+  ],
+  "tags": [
+    "skills",
+    "review-a-contract"
+  ]
+}

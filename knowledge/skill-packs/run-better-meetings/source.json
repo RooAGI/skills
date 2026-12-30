@@ -1,0 +1,148 @@
+{
+ "name": "Run better meetings",
+ "about": "Prepare, run and follow up on meetings",
+ "topic": "Planning",
+ "lists": [
+  "meetings"
+ ],
+ "ask": "What did we decide, and who does what?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "meeting-action-items",
+   "guide": true,
+   "when": "You have meeting notes or a transcript and want decisions, tasks, owners and a follow-up message."
+  },
+  {
+   "id": "meeting-analyzer",
+   "guide": true,
+   "when": "You want to know how you come across in meetings: do you interrupt people, talk too much or avoid conflict?"
+  },
+  {
+   "id": "does-this-meeting-need-to-happen",
+   "name": "Does this meeting need to happen?",
+   "when": "You want a short agenda, or a polite way to cancel a meeting that has none.",
+   "asks": [
+    "Write an agenda for this meeting.",
+    "Should this meeting happen?",
+    "Our meetings have no agendas.",
+    "Cancel this meeting politely."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/agenda-or-cancel",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "prepare-for-a-one-on-one",
+   "name": "Prepare for a one-on-one",
+   "when": "You have a 1:1 with your manager or someone on your team.",
+   "asks": [
+    "Prep for a one-on-one.",
+    "Build a 1:1 agenda.",
+    "Prepare to talk to your manager.",
+    "Raise something hard in a 1:1."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/one-on-one-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "run-a-meeting-that-decides",
+   "name": "Run a meeting that decides",
+   "when": "Your group discusses forever and never decides, or decisions keep getting reopened.",
+   "asks": [
+    "Run this decision meeting.",
+    "We discuss forever and never decide.",
+    "Structure the meeting where we pick the vendor/plan/design.",
+    "Why do our decisions get relitigated?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/decision-meeting-format",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-a-workshop",
+   "name": "Plan a workshop",
+   "when": "You want to plan and lead a workshop or working session.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/workshop-facilitation-guide",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-a-team-offsite",
+   "name": "Plan a team offsite",
+   "when": "You are planning an away day, retreat or offsite for your team.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/team-offsite-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-out-of-too-many-meetings",
+   "name": "Get out of too many meetings",
+   "when": "Your calendar is full of recurring meetings and you want to leave some politely.",
+   "asks": [
+    "Get me out of some of these meetings.",
+    "My calendar is 80% recurring.",
+    "Which meetings can I stop attending?",
+    "Leave a meeting politely."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/recurring-meeting-pruner",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "What did we decide, and who does what?",
+   "meeting-action-items"
+  ],
+  [
+   "Do I interrupt people in meetings?",
+   "meeting-analyzer"
+  ],
+  [
+   "Write an agenda for this meeting",
+   "does-this-meeting-need-to-happen"
+  ],
+  [
+   "Cancel this meeting politely",
+   "does-this-meeting-need-to-happen"
+  ],
+  [
+   "Prepare me for my one-on-one with my manager",
+   "prepare-for-a-one-on-one"
+  ],
+  [
+   "We never decide anything in meetings",
+   "run-a-meeting-that-decides"
+  ],
+  [
+   "Plan a half-day workshop for twelve people",
+   "plan-a-workshop"
+  ],
+  [
+   "Plan a two-day team retreat",
+   "plan-a-team-offsite"
+  ],
+  [
+   "I have too many recurring meetings",
+   "get-out-of-too-many-meetings"
+  ],
+  [
+   "Turn this transcript into tasks with owners",
+   "meeting-action-items"
+  ]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "format": "membrick-pack/1",
+  "name": "run-better-meetings",
+  "description": "Prepare, run and follow up on meetings. 8 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/run-better-meetings/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 8,
+  "sequence": [
+    "run-better-meetings:meeting-action-items",
+    "run-better-meetings:meeting-analyzer",
+    "run-better-meetings:does-this-meeting-need-to-happen",
+    "run-better-meetings:prepare-for-a-one-on-one",
+    "run-better-meetings:run-a-meeting-that-decides",
+    "run-better-meetings:plan-a-workshop",
+    "run-better-meetings:plan-a-team-offsite",
+    "run-better-meetings:get-out-of-too-many-meetings"
+  ],
+  "tags": [
+    "skills",
+    "run-better-meetings"
+  ]
+}
