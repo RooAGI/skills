@@ -1,0 +1,46 @@
+name: Refresh community links
+
+on:
+  schedule:
+    - cron: '0 15 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-community
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # No submodules: only the links change, so nothing needs downloading.
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Move the links to the newest commits
+        run: node scripts/refresh-community.mjs | tee "$RUNNER_TEMP/summary.md" "$GITHUB_STEP_SUMMARY"
+      # One pull request, updated each week until someone merges it.
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          branch="refresh-community"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git commit -m "Refresh community links"
+          git push --force origin "$branch"
+          if [ -n "$(gh pr list --head "$branch" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$branch" --body-file "$RUNNER_TEMP/summary.md"
+          else
+            gh pr create --title "Refresh community links" --body-file "$RUNNER_TEMP/summary.md"
+          fi
