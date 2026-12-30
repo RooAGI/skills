@@ -1,0 +1,215 @@
+{
+ "name": "Look after customers",
+ "about": "Support, complaints and keeping customers",
+ "topic": "Business",
+ "lists": [
+  "customer-support"
+ ],
+ "ask": "How do I answer an angry customer?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "answer-an-unhappy-customer",
+   "name": "Answer an unhappy customer",
+   "when": "A customer complained, left a bad review or wants money back, and you must decide what to offer and say.",
+   "asks": [
+    "Reply to this unhappy customer",
+    "What should I offer after this mistake?",
+    "Write an apology that is not grovelling",
+    "How do I respond when the complaint is not our fault?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/service-complaint-recovery",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-ready-made-support-replies",
+   "name": "Write ready-made support replies",
+   "when": "Your team answers the same customer messages every day.",
+   "asks": [
+    "Write a support macro.",
+    "Write a canned response for refund requests.",
+    "Write a saved reply that doesn't sound robotic.",
+    "Template our answer to this common ticket."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/support-macro",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-help-page",
+   "name": "Write a help page",
+   "when": "You want customers to solve a problem without contacting you.",
+   "asks": [
+    "Write a help doc.",
+    "Write a knowledge-base article for this issue.",
+    "Write a FAQ entry.",
+    "Write support documentation that cuts tickets."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/help-center-article",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "build-a-faq",
+   "name": "Build a FAQ",
+   "when": "People keep asking you the same questions.",
+   "asks": [
+    "Create an FAQ for this product/process/team.",
+    "I answer the same questions weekly.",
+    "Turn our support threads into docs.",
+    "Why does nobody find our answers?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/faq-builder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "improve-your-help-center",
+   "name": "Improve your help center",
+   "when": "You have help articles but customers still write in.",
+   "asks": [
+    "Audit a help center.",
+    "Review KB health.",
+    "Find documentation gaps.",
+    "Reduce ticket volume with better docs.",
+    "Prioritise what to write/fix."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/kb-audit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "tell-customers-about-an-outage",
+   "name": "Tell customers about an outage",
+   "when": "Your service is down and customers need to know.",
+   "asks": [
+    "Write a status page update — we're investigating an outage.",
+    "Draft customer comms for the API downtime, identified stage.",
+    "Post an incident notice for enterprise accounts.",
+    "We've deployed a fix and are monitoring — write the update."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/customer-incident-update",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "decide-who-handles-which-problem",
+   "name": "Decide who handles which problem",
+   "when": "Tickets bounce around or serious problems reach the right person too late.",
+   "asks": [
+    "Design an escalation path.",
+    "Support tiers.",
+    "Fix tickets bounce around / nothing gets escalated in time."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/escalation-tree",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "find-out-why-customers-leave",
+   "name": "Find out why customers leave",
+   "when": "Customers cancel and you want to know why and how to stop it.",
+   "asks": [
+    "Investigate why customers are leaving.",
+    "Calculate net revenue retention.",
+    "Build a retention intervention plan."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/churn-analysis",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-success-plan-with-a-customer",
+   "name": "Make a success plan with a customer",
+   "when": "A big customer just signed and you want them to get results.",
+   "asks": [
+    "Create a joint success plan for our new enterprise customer",
+    "Generate a customer success plan for an at-risk account"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/customer-success-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "collect-and-use-customer-feedback",
+   "name": "Collect and use customer feedback",
+   "when": "Feedback comes in everywhere and nothing happens with it.",
+   "asks": [
+    "Set up a Voice of Customer program for our product",
+    "Design a closed-loop feedback process across support, sales, and surveys",
+    "Consolidate our feedback sources into one prioritized signal",
+    "Build a VoC taxonomy and monthly readout"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/voice-of-customer-program",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Reply to an angry customer",
+   "answer-an-unhappy-customer"
+  ],
+  [
+   "Write a canned response for refund requests",
+   "write-ready-made-support-replies"
+  ],
+  [
+   "Write a help article about resetting a password",
+   "write-a-help-page"
+  ],
+  [
+   "We get the same questions every week",
+   "build-a-faq"
+  ],
+  [
+   "Audit our help center",
+   "improve-your-help-center"
+  ],
+  [
+   "Our website is down, tell customers",
+   "tell-customers-about-an-outage"
+  ],
+  [
+   "Support tickets bounce around between teams",
+   "decide-who-handles-which-problem"
+  ],
+  [
+   "Why are customers cancelling?",
+   "find-out-why-customers-leave"
+  ],
+  [
+   "Create a success plan for a new customer",
+   "make-a-success-plan-with-a-customer"
+  ],
+  [
+   "What do we do with all this customer feedback?",
+   "collect-and-use-customer-feedback"
+  ],
+  [
+   "A customer left a bad review and wants money back",
+   "answer-an-unhappy-customer"
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "look-after-customers",
+  "description": "Support, complaints and keeping customers. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/look-after-customers/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "look-after-customers:answer-an-unhappy-customer",
+    "look-after-customers:write-ready-made-support-replies",
+    "look-after-customers:write-a-help-page",
+    "look-after-customers:build-a-faq",
+    "look-after-customers:improve-your-help-center",
+    "look-after-customers:tell-customers-about-an-outage",
+    "look-after-customers:decide-who-handles-which-problem",
+    "look-after-customers:find-out-why-customers-leave",
+    "look-after-customers:make-a-success-plan-with-a-customer",
+    "look-after-customers:collect-and-use-customer-feedback"
+  ],
+  "tags": [
+    "skills",
+    "look-after-customers"
+  ]
+}

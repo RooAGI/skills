@@ -1,0 +1,26 @@
+{
+  "format": "membrick-pack/1",
+  "name": "raise-money",
+  "description": "Pitch, prepare and talk to investors. 9 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/raise-money/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 9,
+  "sequence": [
+    "raise-money:get-ready-to-raise-money",
+    "raise-money:see-how-long-your-money-lasts",
+    "raise-money:plan-your-pitch-deck",
+    "raise-money:get-your-pitch-deck-reviewed",
+    "raise-money:write-to-an-investor",
+    "raise-money:prepare-for-hard-investor-questions",
+    "raise-money:understand-your-cap-table-and-dilution",
+    "raise-money:practice-the-due-diligence-call",
+    "raise-money:write-an-investor-update"
+  ],
+  "tags": [
+    "skills",
+    "raise-money"
+  ]
+}

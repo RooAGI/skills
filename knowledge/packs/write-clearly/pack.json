@@ -1,0 +1,25 @@
+{
+  "format": "membrick-pack/1",
+  "name": "write-clearly",
+  "description": "Edit, simplify and make text sound like you. 8 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/write-clearly/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 8,
+  "sequence": [
+    "write-clearly:outline-before-you-write",
+    "write-clearly:put-it-in-plain-words",
+    "write-clearly:make-it-sound-human",
+    "write-clearly:fix-the-tone-of-a-message",
+    "write-clearly:proofread-grammar-and-flow",
+    "write-clearly:summarize-a-long-report-for-a-busy-reader",
+    "write-clearly:translate-a-text",
+    "write-clearly:write-a-style-guide"
+  ],
+  "tags": [
+    "skills",
+    "write-clearly"
+  ]
+}

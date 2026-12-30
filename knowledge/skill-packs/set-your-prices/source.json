@@ -1,0 +1,169 @@
+{
+ "name": "Set your prices",
+ "about": "Choose, test and change prices",
+ "topic": "Business",
+ "lists": [
+  "pricing"
+ ],
+ "ask": "Should I raise my prices?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "set-your-price-and-plans",
+   "name": "Set your price and plans",
+   "when": "You are not sure what to charge, or how to split your offer into plans.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/revenue/skills/pricing-and-packaging",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "price-things-you-make-or-resell",
+   "name": "Price things you make or resell",
+   "when": "You sell goods at a market, in a small shop or from home and want every sale to cover its costs.",
+   "asks": [
+    "I sell tomatoes at the market, how much should I charge per kilo?",
+    "Customers always bargain me down and I end the day with nothing",
+    "What price for my handmade bags so I actually make money?",
+    "Am I making money selling snacks outside the school?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/market-stall-pricing",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-if-a-job-made-money",
+   "name": "Check if a job made money",
+   "when": "A job is finished and you want to compare your quote with what it really cost.",
+   "asks": [
+    "Review this job's profit",
+    "Why did I lose money on this job?",
+    "Compare my quote with what it cost",
+    "What should I change in my quotes?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/job-costing-review",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "charge-by-use",
+   "name": "Charge by use",
+   "when": "You want customers to pay for what they use, such as an app, API or AI product.",
+   "asks": [
+    "Design usage-based pricing for our API",
+    "We want to move from per-seat to consumption pricing",
+    "How do we price our AI product per token without bill shock?",
+    "Customers are afraid of variable bills — what guardrails do we need?",
+    "Model what usage pricing would do to our revenue"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/usage-based-pricing-model",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-your-pricing-page",
+   "name": "Write your pricing page",
+   "when": "You need plan names, prices and answers on your website.",
+   "asks": [
+    "Write pricing page copy for our three plans",
+    "Improve our pricing tiers so buyers pick the right one",
+    "Write a pricing FAQ that handles overage and cancellation questions"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/pricing-page-copy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "work-out-a-price-increase",
+   "name": "Work out a price increase",
+   "when": "You want to raise prices and see how many customers you might lose.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/pricing-change-strategist",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "tell-customers-prices-are-going-up",
+   "name": "Tell customers prices are going up",
+   "when": "The new price is decided and you must announce it.",
+   "asks": [
+    "Announce a price increase to our customers.",
+    "Write the pricing change email and FAQ.",
+    "We're raising prices 15% — help me communicate it without a churn spike.",
+    "Draft customer and internal comms for new pricing."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/price-increase-announcement",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "practice-when-they-say-you-are-too-expensive",
+   "name": "Practice when they say you are too expensive",
+   "when": "A client pushes back on your price and you want to hold it.",
+   "asks": [
+    "Simulate a client negotiating my rate.",
+    "Practice price pushback.",
+    "Stress-test my pricing conversation."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/the-price-pushback",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "How much should I charge for my software?",
+   "set-your-price-and-plans"
+  ],
+  [
+   "How much should I sell my handmade bags for?",
+   "price-things-you-make-or-resell"
+  ],
+  [
+   "Did I lose money on this job?",
+   "check-if-a-job-made-money"
+  ],
+  [
+   "Price our API per call",
+   "charge-by-use"
+  ],
+  [
+   "Write the pricing page for our website",
+   "write-your-pricing-page"
+  ],
+  [
+   "How many customers will we lose if we raise prices?",
+   "work-out-a-price-increase"
+  ],
+  [
+   "Announce a price increase to customers",
+   "tell-customers-prices-are-going-up"
+  ],
+  [
+   "The client says I am too expensive",
+   "practice-when-they-say-you-are-too-expensive"
+  ],
+  [
+   "Should we have three plans or two?",
+   "set-your-price-and-plans"
+  ],
+  [
+   "Customers at the market always bargain",
+   "price-things-you-make-or-resell"
+  ]
+ ]
+}

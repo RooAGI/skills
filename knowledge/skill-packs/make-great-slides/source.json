@@ -1,0 +1,202 @@
+{
+ "name": "Make great slides",
+ "about": "Plan the story, the slides and the look",
+ "topic": "Slides and documents",
+ "lists": [
+  "slides"
+ ],
+ "ask": "Turn this report into ten slides",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "theme-factory",
+   "guide": true,
+   "when": "Your slides work but look plain, and you want a matching set of colors and fonts."
+  },
+  {
+   "id": "plan-the-slides-first",
+   "name": "Plan the slides first",
+   "when": "You must make a presentation and do not know where to start.",
+   "asks": [
+    "Start this presentation.",
+    "Structure my deck.",
+    "Why does my deck feel like a data tour?",
+    "Get sign-off before I build slides."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/deck-outline-first",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-the-slides-tell-a-story",
+   "name": "Make the slides tell a story",
+   "when": "Your slides feel disconnected or people get lost in the middle.",
+   "asks": [
+    "Make this deck flow.",
+    "My presentation feels like disconnected slides.",
+    "Structure the story of this pitch/readout."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/deck-narrative-arc",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "fix-crowded-slides",
+   "name": "Fix crowded slides",
+   "when": "Your slides have too much text or too many bullets.",
+   "asks": [
+    "My slides are too busy.",
+    "How much text per slide?",
+    "Fix this wall-of-bullets deck.",
+    "Make this readable from the back of the room."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/slide-density-rules",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-a-chart-slide-people-understand",
+   "name": "Make a chart slide people understand",
+   "when": "You show numbers or a graph and nobody gets the point.",
+   "asks": [
+    "Make this data slide land.",
+    "My chart slide confuses people.",
+    "How do I present these numbers?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/data-slide-design",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "cut-a-long-deck-for-your-boss",
+   "name": "Cut a long deck for your boss",
+   "when": "You have 40 slides and ten minutes with leadership.",
+   "asks": [
+    "Turn this analysis into an exec version.",
+    "My leadership readout went badly.",
+    "How do I compress 40 slides to 10 minutes?",
+    "What do execs actually want in a deck?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/exec-vs-working-deck",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-the-all-hands-presentation",
+   "name": "Make the all-hands presentation",
+   "when": "You present to the whole company every month.",
+   "asks": [
+    "Build the all-hands deck.",
+    "Make the monthly town hall not boring.",
+    "How do we share the numbers with everyone?",
+    "Announce this change at all-hands."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/all-hands-deck",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-your-speaker-notes",
+   "name": "Write your speaker notes",
+   "when": "You read from the slides, forget what to say or run over time.",
+   "asks": [
+    "Write my speaker notes.",
+    "I either script everything.",
+    "What goes in the notes pane?",
+    "I keep running over time."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/presenter-notes",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-ready-to-give-the-talk",
+   "name": "Get ready to give the talk",
+   "when": "You are nervous and want to practice, open strongly and handle questions.",
+   "asks": [
+    "I have to give a 10-minute presentation at work — help me prepare.",
+    "Help me prep a best-man speech / a conference talk.",
+    "How do I structure a persuasive presentation?",
+    "I get terrible nerves speaking — help me manage them for a talk.",
+    "Prepare me for the Q&A after my presentation."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/public-speaking-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "find-the-holes-in-a-slide-deck",
+   "name": "Find the holes in a slide deck",
+   "when": "You have pictures of the slides, yours or someone else's, and want to know if the argument holds.",
+   "asks": [
+    "What is this deck really arguing?",
+    "Pick apart this competitor's pitch deck.",
+    "Here are photos of their slides: what are they hiding?",
+    "Does my deck hold up before the big meeting?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/deck-autopsy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Help me start this presentation",
+   "plan-the-slides-first"
+  ],
+  [
+   "My presentation does not flow",
+   "make-the-slides-tell-a-story"
+  ],
+  [
+   "Too much text on my slides",
+   "fix-crowded-slides"
+  ],
+  [
+   "Nobody understands my graph",
+   "make-a-chart-slide-people-understand"
+  ],
+  [
+   "Shorten 40 slides to ten minutes for the executives",
+   "cut-a-long-deck-for-your-boss"
+  ],
+  [
+   "Build the monthly town hall presentation",
+   "make-the-all-hands-presentation"
+  ],
+  [
+   "Write notes for what I say on each slide",
+   "write-your-speaker-notes"
+  ],
+  [
+   "I get so nervous before a speech",
+   "get-ready-to-give-the-talk"
+  ],
+  [
+   "Does this competitor deck hold up?",
+   "find-the-holes-in-a-slide-deck"
+  ],
+  [
+   "Pick colors and fonts for my slides",
+   "theme-factory"
+  ]
+ ]
+}

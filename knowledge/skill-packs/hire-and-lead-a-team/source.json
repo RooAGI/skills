@@ -1,0 +1,227 @@
+{
+ "name": "Hire and lead a team",
+ "about": "Job posts, onboarding, reviews and culture",
+ "topic": "Business",
+ "lists": [
+  "people-hr"
+ ],
+ "ask": "Write a job description",
+ "version": "1.0.0",
+ "care": "This is general information, not legal advice. Laws differ between countries and states, so check the local rules, and ask a lawyer about anything important.",
+ "skills": [
+  {
+   "id": "culture-architect",
+   "guide": true,
+   "when": "You want values people act on, or the team culture has gone wrong."
+  },
+  {
+   "id": "internal-comms",
+   "guide": true,
+   "when": "You must write a staff update, newsletter, FAQ or status report."
+  },
+  {
+   "id": "write-a-job-ad",
+   "name": "Write a job ad",
+   "when": "You need to hire and want a clear, fair job description.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/job-description-writer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "find-people-for-a-hard-job-to-fill",
+   "name": "Find people for a hard job to fill",
+   "when": "You posted the job and nobody good applies.",
+   "asks": [
+    "Create a sourcing strategy for this role.",
+    "Where do we find candidates for this?",
+    "Build a candidate sourcing plan.",
+    "Plan our hiring channels for a hard-to-fill role."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sourcing-strategy",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "prepare-the-interview-questions",
+   "name": "Prepare the interview questions",
+   "when": "You will interview candidates and want good questions and a way to score answers.",
+   "asks": [
+    "Create interview questions for this role.",
+    "Write an interview guide.",
+    "Build a structured interview kit.",
+    "Write competency-based questions for a product manager."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/interview-question-bank",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "decide-whether-to-hire-someone",
+   "name": "Decide whether to hire someone",
+   "when": "The interviews are done and you must decide, or the interviewers disagree.",
+   "asks": [
+    "Run the debrief — three interviewers, split panel.",
+    "Hire or pass on this candidate? Here are the scorecards.",
+    "We're at hire vs. pass 50/50 — what do we do?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/hire-or-pass",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-a-new-hire-s-first-90-days",
+   "name": "Plan a new hire's first 90 days",
+   "when": "A new employee starts soon, on Monday or next month, and you want their first weeks planned.",
+   "asks": [
+    "Build a first 90 days roadmap for our new hire"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/onboarding-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "set-up-a-buddy-for-a-new-hire",
+   "name": "Set up a buddy for a new hire",
+   "when": "You want a colleague to help the new person settle in, or you are that colleague.",
+   "asks": [
+    "Set up an onboarding buddy program.",
+    "I'm buddying the new hire what do I do.",
+    "Our onboarding is docs with no humans."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/onboarding-buddy-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-performance-review",
+   "name": "Write a performance review",
+   "when": "You must review someone on your team, or a colleague or your manager asks for feedback.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/performance-review",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-an-improvement-plan-for-someone-who-struggles",
+   "name": "Write an improvement plan for someone who struggles",
+   "when": "An employee is underperforming and needs a fair, written plan.",
+   "asks": [
+    "Write a PIP for an engineer missing delivery commitments.",
+    "Put together a 60-day performance improvement plan.",
+    "Help me document underperformance fairly before I talk to HR.",
+    "Draft a formal improvement plan with measurable goals and support."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/pip-writer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-how-the-team-is-doing",
+   "name": "Check how the team is doing",
+   "when": "Morale is low, or you want a regular team health check.",
+   "asks": [
+    "Run a team health check for my engineering squad",
+    "Facilitate a team health assessment — we've had some morale issues",
+    "Build a team health check survey for my product team",
+    "Generate a Spotify-style health check for our cross-functional pod",
+    "Create a quarterly team health check template"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/team-health-check",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-an-employee-handbook",
+   "name": "Write an employee handbook",
+   "when": "Your small business has no written rules on time off, pay and conduct.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/employee-handbook-builder",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "tell-people-about-layoffs",
+   "name": "Tell people about layoffs",
+   "when": "You must let people go and want to do it clearly and with respect.",
+   "asks": [
+    "Communicate a layoff.",
+    "Write a RIF/redundancy announcement.",
+    "Prepare manager talking points for letting people go.",
+    "Plan workforce-reduction comms."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/layoff-communication",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Write a job description for a shop manager",
+   "write-a-job-ad"
+  ],
+  [
+   "Nobody good applies for our role",
+   "find-people-for-a-hard-job-to-fill"
+  ],
+  [
+   "What should I ask in the interview?",
+   "prepare-the-interview-questions"
+  ],
+  [
+   "Should we hire this candidate?",
+   "decide-whether-to-hire-someone"
+  ],
+  [
+   "Our new employee starts Monday",
+   "plan-a-new-hire-s-first-90-days"
+  ],
+  [
+   "I am the buddy for a new colleague",
+   "set-up-a-buddy-for-a-new-hire"
+  ],
+  [
+   "Write a performance review for my employee",
+   "write-a-performance-review"
+  ],
+  [
+   "An employee is underperforming",
+   "write-an-improvement-plan-for-someone-who-struggles"
+  ],
+  [
+   "Team morale is low",
+   "check-how-the-team-is-doing"
+  ],
+  [
+   "We need a vacation policy in a handbook",
+   "write-an-employee-handbook"
+  ],
+  [
+   "We have to announce layoffs",
+   "tell-people-about-layoffs"
+  ],
+  [
+   "Define our company values",
+   "culture-architect"
+  ]
+ ]
+}

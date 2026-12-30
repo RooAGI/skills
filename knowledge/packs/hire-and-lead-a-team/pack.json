@@ -1,0 +1,30 @@
+{
+  "format": "membrick-pack/1",
+  "name": "hire-and-lead-a-team",
+  "description": "Job posts, onboarding, reviews and culture. 13 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/hire-and-lead-a-team/",
+  "license": "Apache 2.0 AND MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 13,
+  "sequence": [
+    "hire-and-lead-a-team:culture-architect",
+    "hire-and-lead-a-team:internal-comms",
+    "hire-and-lead-a-team:write-a-job-ad",
+    "hire-and-lead-a-team:find-people-for-a-hard-job-to-fill",
+    "hire-and-lead-a-team:prepare-the-interview-questions",
+    "hire-and-lead-a-team:decide-whether-to-hire-someone",
+    "hire-and-lead-a-team:plan-a-new-hire-s-first-90-days",
+    "hire-and-lead-a-team:set-up-a-buddy-for-a-new-hire",
+    "hire-and-lead-a-team:write-a-performance-review",
+    "hire-and-lead-a-team:write-an-improvement-plan-for-someone-who-struggles",
+    "hire-and-lead-a-team:check-how-the-team-is-doing",
+    "hire-and-lead-a-team:write-an-employee-handbook",
+    "hire-and-lead-a-team:tell-people-about-layoffs"
+  ],
+  "tags": [
+    "skills",
+    "hire-and-lead-a-team"
+  ]
+}

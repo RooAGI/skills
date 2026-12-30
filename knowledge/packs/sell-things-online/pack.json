@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "sell-things-online",
+  "description": "Listings, shops, reviews and stock. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/sell-things-online/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "sell-things-online:write-a-product-description",
+    "sell-things-online:fix-a-listing-that-does-not-sell",
+    "sell-things-online:sell-in-another-country",
+    "sell-things-online:plan-a-category-page",
+    "sell-things-online:plan-a-sale",
+    "sell-things-online:know-what-to-reorder",
+    "sell-things-online:count-your-stock",
+    "sell-things-online:write-your-returns-policy",
+    "sell-things-online:fight-a-chargeback",
+    "sell-things-online:watch-your-shop-every-day"
+  ],
+  "tags": [
+    "skills",
+    "sell-things-online"
+  ]
+}

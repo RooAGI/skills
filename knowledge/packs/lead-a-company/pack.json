@@ -1,0 +1,30 @@
+{
+  "format": "membrick-pack/1",
+  "name": "lead-a-company",
+  "description": "Strategy, board, change and big moves. 13 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/lead-a-company/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 13,
+  "sequence": [
+    "lead-a-company:company-os",
+    "lead-a-company:board-prep",
+    "lead-a-company:board-deck-builder",
+    "lead-a-company:change-management",
+    "lead-a-company:intl-expansion",
+    "lead-a-company:ma-playbook",
+    "lead-a-company:competitive-intel",
+    "lead-a-company:internal-narrative",
+    "lead-a-company:ai-decision-authority",
+    "lead-a-company:choose-your-strategy",
+    "lead-a-company:find-your-next-three-growth-moves",
+    "lead-a-company:plan-for-an-uncertain-future",
+    "lead-a-company:map-who-matters-for-a-project"
+  ],
+  "tags": [
+    "skills",
+    "lead-a-company"
+  ]
+}

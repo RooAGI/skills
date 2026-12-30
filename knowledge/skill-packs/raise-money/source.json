@@ -1,0 +1,188 @@
+{
+ "name": "Raise money",
+ "about": "Pitch, prepare and talk to investors",
+ "topic": "Business",
+ "lists": [
+  "raise-money"
+ ],
+ "ask": "What will investors ask me?",
+ "version": "1.0.0",
+ "care": "This is general information, not financial or tax advice. Rules and numbers differ between countries and change every year, so check them first.",
+ "skills": [
+  {
+   "id": "get-ready-to-raise-money",
+   "name": "Get ready to raise money",
+   "when": "You think about raising a pre-seed, seed or Series A round and want to know if you are ready, how much to ask for and whom.",
+   "project": "emotixco/claude-skills-founder",
+   "author": "emotixco",
+   "license": "MIT",
+   "url": "https://github.com/emotixco/claude-skills-founder/tree/191d046bbf01e111bbd4e00201093c6fd12ebe5f/plugin/skills/fundraise-prep",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "see-how-long-your-money-lasts",
+   "name": "See how long your money lasts",
+   "when": "You want to know how many months of cash are left and when to raise or cut costs.",
+   "asks": [
+    "Calculate runway.",
+    "Model burn rate.",
+    "Decide when to raise.",
+    "Figure out if the company is default-alive.",
+    "Plan a scenario with hiring/cuts."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/runway-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-your-pitch-deck",
+   "name": "Plan your pitch deck",
+   "when": "You need slides for investors and want to know what each slide must prove.",
+   "asks": [
+    "Help me structure my Series A deck",
+    "What slides should my investor pitch have?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/investor-pitch-deck",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-your-pitch-deck-reviewed",
+   "name": "Get your pitch deck reviewed",
+   "when": "Your investor slides are written and you want honest scores, weak spots and fixes.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/pitch-deck-reviewer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-to-an-investor",
+   "name": "Write to an investor",
+   "when": "You want an email, a warm introduction or a follow-up that gets a reply from an investor.",
+   "asks": [
+    "Email an investor.",
+    "Write a fundraising outreach.",
+    "Request a warm intro.",
+    "Craft a forwardable blurb."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/investor-cold-email",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "prepare-for-hard-investor-questions",
+   "name": "Prepare for hard investor questions",
+   "when": "You have an investor meeting and want strong, honest answers ready.",
+   "asks": [
+    "Prep for investor Q&A.",
+    "Handle pushback on a raise.",
+    "Build a fundraising FAQ."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/fundraising-faq",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "understand-your-cap-table-and-dilution",
+   "name": "Understand your cap table and dilution",
+   "when": "You want to know who owns what after a round, a SAFE or an option pool.",
+   "asks": [
+    "Explain dilution.",
+    "Model a SAFE.",
+    "Size an option pool.",
+    "Understand a term sheet's economics.",
+    "Figure out who owns what after a raise."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/cap-table-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "practice-the-due-diligence-call",
+   "name": "Practice the due diligence call",
+   "when": "An investor or buyer will go through your numbers and you want to find the weak ones first.",
+   "asks": [
+    "Simulate due diligence on my startup.",
+    "Stress-test my metrics before the raise.",
+    "What will the acquirer's analyst ask?",
+    "Prep me for the DD call."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/the-due-diligence-call",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-an-investor-update",
+   "name": "Write an investor update",
+   "when": "You owe your investors a monthly or quarterly email.",
+   "asks": [
+    "Write our Series A investor newsletter"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/investor-update",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Are we ready to raise a seed round?",
+   "get-ready-to-raise-money"
+  ],
+  [
+   "How many months of cash do we have left?",
+   "see-how-long-your-money-lasts"
+  ],
+  [
+   "What slides should my pitch deck have?",
+   "plan-your-pitch-deck"
+  ],
+  [
+   "Review my pitch deck",
+   [
+    "get-your-pitch-deck-reviewed"
+   ]
+  ],
+  [
+   "Write a cold email to a venture investor",
+   "write-to-an-investor"
+  ],
+  [
+   "What hard questions will investors ask?",
+   "prepare-for-hard-investor-questions"
+  ],
+  [
+   "How much of the company do I lose with this SAFE?",
+   "understand-your-cap-table-and-dilution"
+  ],
+  [
+   "Practice due diligence on my metrics",
+   "practice-the-due-diligence-call"
+  ],
+  [
+   "Write the monthly update for our investors",
+   "write-an-investor-update"
+  ],
+  [
+   "How much money should we raise?",
+   [
+    "get-ready-to-raise-money",
+    "see-how-long-your-money-lasts"
+   ]
+  ]
+ ]
+}
