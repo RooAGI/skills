@@ -114,14 +114,13 @@ console.log("Generated " + catalog.length + " skills in " + path.relative(repoRo
 // Skills from the community/ projects, which nobody at RooAGI has reviewed. The
 // site lists them by name and links to GitHub; it never holds their instructions.
 const community = JSON.parse(await readFile(path.join(repoRoot, "community", "skills.json"), "utf8"));
-const licenses = new Map([...(await readFile(path.join(repoRoot, "community", "README.md"), "utf8"))
-  .matchAll(/^\| \[[^\]]+\]\(https:\/\/github\.com\/([^)]+)\) \|.*\| ([^|]+) \|$/gm)].map(match => [match[1], match[2]]));
+const licenses = new Map(JSON.parse(await readFile(path.join(repoRoot, "community", "projects.json"), "utf8")).map(({ repo, license }) => [repo, license]));
 const known = new Set(catalog.map(skill => skill.name.toLowerCase() + "\n" + skill.description.slice(0, 80)));
 const projects = {};
 const listed = [];
 for (const [project, { commit, skills }] of Object.entries(community)) {
   const license = licenses.get(project);
-  if (!license) throw new Error("community/README.md has no license for " + project);
+  if (!license) throw new Error("community/projects.json has no license for " + project);
   projects[project] = { commit, license };
   for (const skill of skills) {
     const key = skill.name.toLowerCase() + "\n" + skill.description.slice(0, 80);

@@ -16,14 +16,64 @@
    "icon": "M4 21V4h10v17M14 10h6v11M2 21h20M8 8h2M8 12h2M8 16h2"
   },
   {
-   "name": "Writing and design",
+   "name": "Marketing",
+   "tint": "#f7dcee",
+   "icon": "M3 10v4h4l9 5V5l-9 5zM19.500 9a4 4 0 0 1 0 6M7 14l1.500 6h3L10 15.500"
+  },
+  {
+   "name": "Money and law",
+   "tint": "#dfe3f3",
+   "icon": "M12 3v18M7 21h10M5 6h14M5 6l-3 8h6zM19 6l-3 8h6z"
+  },
+  {
+   "name": "Jobs",
+   "tint": "#d6eafa",
+   "icon": "M3 8h18v12H3zM9 8V4h6v4M3 13h18"
+  },
+  {
+   "name": "Writing",
    "tint": "#f3e9da",
    "icon": "M4 20l1-5L16 4l4 4L9 19zM13.500 6.500l4 4"
+  },
+  {
+   "name": "Design",
+   "tint": "#f7dcee",
+   "icon": "M12 3a9 9 0 1 0 0 18c1.500 0 2-1 1.500-2.200-.6-1.500.3-2.800 2-2.800H18a3 3 0 0 0 3-3c0-5.500-4-10-9-10zM7.500 11h.01M10.500 7h.01M15 7.500h.01"
+  },
+  {
+   "name": "Slides and documents",
+   "tint": "#d5efee",
+   "icon": "M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"
+  },
+  {
+   "name": "Video and music",
+   "tint": "#dfe3f3",
+   "icon": "M3 5h18v14H3zM10 9l5 3-5 3z"
+  },
+  {
+   "name": "Games",
+   "tint": "#fbeccb",
+   "icon": "M7 7h10a5 5 0 0 1 4.500 7l-1 3a2 2 0 0 1-3.500.5L15 15H9l-2 2.500A2 2 0 0 1 3.500 17l-1-3A5 5 0 0 1 7 7zM8 9.500v3M6.500 11h3M16 11h.01"
   },
   {
    "name": "Research",
    "tint": "#e2ecdf",
    "icon": "M12 6.500C10 5 7 4.500 3 5v14c4-.5 7 0 9 1.500 2-1.500 5-2 9-1.500V5c-4-.5-7 0-9 1.500zM12 6.500v14"
+  },
+  {
+   "name": "Learning",
+   "tint": "#d6eafa",
+   "icon": "M2 9l10-5 10 5-10 5zM6 11.500V17c3 2.500 9 2.500 12 0v-5.500M22 9v6"
+  },
+  {
+   "name": "Everyday life",
+   "tint": "#e2ecdf",
+   "icon": "M4 11l8-7 8 7v10h-5v-6H9v6H4z"
+  },
+  {
+   "name": "For developers",
+   "tint": "#dfe3f3",
+   "icon": "M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 5l-3 14"
   }
  ],
  "projects": {
@@ -276,7 +326,7 @@
   {
    "id": "office-hours",
    "name": "Six questions for founders",
-   "cat": "Decisions",
+   "cat": "Business",
    "about": "Makes you think an idea through before it gives advice",
    "inside": [
     "Whose problem it is, in their words",
@@ -295,7 +345,7 @@
   {
    "id": "business-investment-advisor",
    "name": "Is it worth the money?",
-   "cat": "Decisions",
+   "cat": "Money and law",
    "about": "Works out if a business purchase will pay off",
    "inside": [
     "How long until it pays for itself",
@@ -548,7 +598,7 @@
   {
    "id": "social-content",
    "name": "Write social posts",
-   "cat": "Business",
+   "cat": "Marketing",
    "about": "Posts for LinkedIn, X, Instagram, TikTok and Facebook",
    "inside": [
     "Opening lines that get read",
@@ -570,7 +620,7 @@
   {
    "id": "marketing-ideas",
    "name": "139 marketing ideas",
-   "cat": "Business",
+   "cat": "Marketing",
    "about": "Picks the few that fit your product and budget",
    "inside": [
     "Ideas for every stage and budget",
@@ -592,7 +642,7 @@
   {
    "id": "marketing-psychology",
    "name": "Why people buy",
-   "cat": "Business",
+   "cat": "Marketing",
    "about": "Applies psychology to a page, price or offer",
    "inside": [
     "Over 70 ideas about how people decide",
@@ -617,7 +667,7 @@
   {
    "id": "popup-cro",
    "name": "Better website popups",
-   "cat": "Business",
+   "cat": "Marketing",
    "about": "Popups that work without annoying visitors",
    "inside": [
     "When to show one",
@@ -639,7 +689,7 @@
   {
    "id": "paywall-upgrade-cro",
    "name": "Better upgrade screens",
-   "cat": "Business",
+   "cat": "Marketing",
    "about": "Helps free users see why it’s worth paying",
    "inside": [
     "The right moment to ask",
@@ -661,7 +711,7 @@
   {
    "id": "marketing-strategy-pmm",
    "name": "Position your product",
-   "cat": "Business",
+   "cat": "Marketing",
    "about": "Who it’s for, why it’s better and how to launch it",
    "inside": [
     "Describes your ideal customer",
@@ -680,7 +730,7 @@
   {
    "id": "video-content-strategist",
    "name": "Plan and script videos",
-   "cat": "Business",
+   "cat": "Marketing",
    "about": "For YouTube, Reels, TikTok and Shorts",
    "inside": [
     "What your channel should be about",
@@ -718,7 +768,7 @@
   {
    "id": "internal-comms",
    "name": "Write updates for your team",
-   "cat": "Writing and design",
+   "cat": "Writing",
    "about": "Status updates, newsletters and FAQs",
    "inside": [
     "Short progress, plans and problems updates",
@@ -737,7 +787,7 @@
   {
    "id": "contract-and-proposal-writer",
    "name": "Draft a contract or proposal",
-   "cat": "Writing and design",
+   "cat": "Money and law",
    "about": "A first draft to take to a lawyer",
    "inside": [
     "Fixed-price and monthly agreements",
@@ -756,7 +806,7 @@
   {
    "id": "theme-factory",
    "name": "Ten ready-made looks",
-   "cat": "Writing and design",
+   "cat": "Design",
    "about": "Matching colors and fonts for slides and documents",
    "inside": [
     "Ten themes with color codes",
@@ -775,7 +825,7 @@
   {
    "id": "frontend-design",
    "name": "Design a website that stands out",
-   "cat": "Writing and design",
+   "cat": "Design",
    "about": "Helps your assistant avoid the usual AI look",
    "inside": [
     "Colors and fonts that suit the subject",
@@ -794,7 +844,7 @@
   {
    "id": "brand-guidelines",
    "name": "Write brand guidelines",
-   "cat": "Writing and design",
+   "cat": "Design",
    "about": "Colors, fonts, logo and tone of voice in one place",
    "inside": [
     "A color and font system",
@@ -813,7 +863,7 @@
   {
    "id": "deepread",
    "name": "Read something deeply",
-   "cat": "Research",
+   "cat": "Learning",
    "about": "Helps you understand a book or article, not just skim it",
    "inside": [
     "The author’s main claim",
@@ -858,7 +908,7 @@
   {
    "id": "swedish-mentor",
    "name": "Learn Swedish",
-   "cat": "Research",
+   "cat": "Learning",
    "about": "Videos and podcasts that match your level",
    "inside": [
     "Finds your level with two questions",

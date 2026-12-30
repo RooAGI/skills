@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Lists the skills inside every community/ submodule in community/skills.json:
+// Lists the skills inside every project in community/projects.json in community/skills.json:
 // name, short description and path, never the instructions themselves.
 // Reads SKILL.md files through Git without checking anything out or running it.
 //
@@ -22,12 +22,27 @@ const MAX_DESCRIPTION = 300
 /** Folders whose skills are samples or test data, not something to use. */
 const SKIP = /(^|\/)(tests?|__tests__|fixtures?|evals?|node_modules|testdata)\//i
 
-const pinned = new Map(
+const readJson = (file) => JSON.parse(readFileSync(join(ROOT, file), 'utf8'))
+const links = new Map(
   execFileSync('git', ['ls-files', '--stage', 'community'], { cwd: ROOT, encoding: 'utf8' })
     .split('\n')
     .filter((line) => line.startsWith('160000 '))
     .map((line) => [line.split('\t')[1].slice('community/'.length), line.split(' ')[1]])
 )
+const sources = new Map(Object.values(readJson('sources.json').sources).map((source) => [source.repo, source.commit]))
+
+/** The exact version of each project: its submodule, its pin in sources.json, or its own `commit`. */
+const pinned = new Map()
+/** For a project where only one folder holds skills to list. */
+const folders = new Map()
+for (const { repo, commit, folder } of readJson('community/projects.json')) {
+  if (folder) folders.set(repo, `${folder}/`)
+  const version = links.get(repo) ?? commit ?? sources.get(repo)
+  if (!version) throw new Error(`${repo} is in community/projects.json but has no submodule`)
+  pinned.set(repo, version)
+}
+for (const repo of links.keys())
+  if (!pinned.has(repo)) throw new Error(`${repo} has a submodule but is not in community/projects.json`)
 
 /** A frontmatter field, on one line or several, without quotes. */
 function field(markdown, name) {
@@ -72,7 +87,7 @@ async function read(project, commit) {
     const files = stdout
       .split('\0')
       .map((line) => /^100\d{3} blob ([0-9a-f]{40})\t((?:.*\/)?SKILL\.md)$/s.exec(line))
-      .filter((match) => match && !SKIP.test(match[2]))
+      .filter((match) => match && !SKIP.test(match[2]) && match[2].startsWith(folders.get(project) ?? ''))
       .map(([, blob, path]) => ({ blob, path: path.replace(/\/?SKILL\.md$/, '') }))
       // The same skill is often copied for several assistants. Keep the plainest path.
       .sort((a, b) => /(^|\/)\./.test(a.path) - /(^|\/)\./.test(b.path) || a.path.length - b.path.length || (a.path < b.path ? -1 : 1))
