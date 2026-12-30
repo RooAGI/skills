@@ -1,0 +1,878 @@
+{
+ "topics": [
+  {
+   "name": "Planning",
+   "tint": "#d6eafa",
+   "icon": "M4 6h16v15H4zM4 11h16M8 3v5M16 3v5M9 16l2 2 4-4"
+  },
+  {
+   "name": "Decisions",
+   "tint": "#fbeccb",
+   "icon": "M12 21v-7M12 14 6 8M12 14l6-6M6 13V8h5M18 13V8h-5"
+  },
+  {
+   "name": "Business",
+   "tint": "#d5efee",
+   "icon": "M4 21V4h10v17M14 10h6v11M2 21h20M8 8h2M8 12h2M8 16h2"
+  },
+  {
+   "name": "Writing and design",
+   "tint": "#f3e9da",
+   "icon": "M4 20l1-5L16 4l4 4L9 19zM13.500 6.500l4 4"
+  },
+  {
+   "name": "Research",
+   "tint": "#e2ecdf",
+   "icon": "M12 6.500C10 5 7 4.500 3 5v14c4-.5 7 0 9 1.500 2-1.500 5-2 9-1.500V5c-4-.5-7 0-9 1.500zM12 6.500v14"
+  }
+ ],
+ "projects": {
+  "anthropic": {
+   "name": "Anthropic’s skills",
+   "url": "https://github.com/anthropics/skills",
+   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "license": "Apache License 2.0"
+  },
+  "hermes": {
+   "name": "Hermes Agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "commit": "0f602c5f6f18615632535251d62a2db74ce93b69",
+   "license": "MIT License"
+  },
+  "rezvani": {
+   "name": "claude-skills",
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "commit": "ea7b5ab8da93bbba8880152d9ccb8c9979f12252",
+   "license": "MIT License"
+  },
+  "haines": {
+   "name": "Marketing Skills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+   "license": "MIT License"
+  },
+  "pocock": {
+   "name": "Matt Pocock’s skills",
+   "url": "https://github.com/mattpocock/skills",
+   "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+   "license": "MIT License"
+  },
+  "socialpranker": {
+   "name": "claude-deep-research",
+   "url": "https://github.com/Socialpranker/claude-deep-research",
+   "commit": "ec53acdece2b996666b3082fb3586f191b746b5b",
+   "license": "MIT License"
+  }
+ },
+ "skills": [
+  {
+   "id": "meeting-action-items",
+   "name": "Meeting action items",
+   "cat": "Planning",
+   "about": "Turns meeting notes into decisions, owners and dates",
+   "inside": [
+    "Separates real decisions from ideas",
+    "Lists each task with its owner and due date",
+    "Marks anything missing instead of guessing",
+    "Drafts the follow-up message for you to approve"
+   ],
+   "ask": "Here are my notes from today’s meeting. What did we decide, and who does what?",
+   "words": "minutes notes transcript tasks follow-up meetings",
+   "author": "Ben Barclay, for Nous Research’s Hermes Agent",
+   "project": "hermes",
+   "path": "skills/productivity/meeting-action-items",
+   "changes": "We removed mentions of other skills that aren’t in the download, and rewrote the short description that tells an assistant when to use it.",
+   "note": ""
+  },
+  {
+   "id": "document-to-action-items",
+   "name": "Document to task list",
+   "cat": "Planning",
+   "about": "Finds the deadlines and duties inside a document",
+   "inside": [
+    "Lists deadlines, amounts and obligations",
+    "Shows the page each one came from",
+    "Keeps “may”, “should” and “must” apart",
+    "Flags unclear or unreadable parts"
+   ],
+   "ask": "Go through this contract and list everything we have to do, with dates.",
+   "words": "contract report deadlines obligations tasks pdf meetings",
+   "author": "Ben Barclay, for Nous Research’s Hermes Agent",
+   "project": "hermes",
+   "path": "skills/productivity/document-to-action-items",
+   "changes": "We removed mentions of other skills that aren’t in the download, and rewrote the short description that tells an assistant when to use it.",
+   "note": "This is not legal, tax or financial advice. Have a professional review anything you plan to sign or spend."
+  },
+  {
+   "id": "weekly-review-planning",
+   "name": "Weekly review",
+   "cat": "Planning",
+   "about": "Looks back at your week and plans the next one",
+   "inside": [
+    "Finds promises that are slipping",
+    "Spots projects with no next step",
+    "Checks what fits in your calendar",
+    "Asks before it changes anything"
+   ],
+   "ask": "Run my weekly review and help me plan next week.",
+   "words": "planning productivity tasks calendar to-do meetings",
+   "author": "Ben Barclay, for Nous Research’s Hermes Agent",
+   "project": "hermes",
+   "path": "skills/productivity/weekly-review-planning",
+   "changes": "We removed mentions of other skills that aren’t in the download, and rewrote the short description that tells an assistant when to use it.",
+   "note": "It works best when your assistant can see your calendar and task list. Otherwise, paste them in.",
+   "related": [
+    "franklin"
+   ]
+  },
+  {
+   "id": "meeting-analyzer",
+   "name": "Meeting coach",
+   "cat": "Planning",
+   "about": "Shows how you come across in meetings",
+   "inside": [
+    "How much you talk and listen",
+    "Filler words and hedging",
+    "Moments where you avoided a hard topic",
+    "What to try next time, with quotes"
+   ],
+   "ask": "Read this meeting transcript and tell me how I came across.",
+   "words": "transcript communication feedback speaking zoom coaching meetings",
+   "author": "maximcoding and Alireza Rezvani",
+   "project": "rezvani",
+   "path": "project-management/skills/meeting-analyzer",
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "It needs a transcript with speaker names. Make sure the other people agreed to be recorded."
+  },
+  {
+   "id": "decision-questionnaire",
+   "name": "Ask the right person",
+   "cat": "Planning",
+   "about": "Writes the questions when someone else has the answers",
+   "inside": [
+    "Works out who to ask and what you need back",
+    "One clear idea per question",
+    "Most important questions first",
+    "A document you can send as it is"
+   ],
+   "ask": "I need answers from our accountant before I can decide. Write the questions for me.",
+   "words": "questionnaire survey stakeholder expert interview meetings",
+   "author": "Matt Pocock, adapted for Nous Research’s Hermes Agent",
+   "project": "hermes",
+   "path": "optional-skills/productivity/decision-questionnaire",
+   "also": [
+    "pocock"
+   ],
+   "changes": "We rewrote the short description that tells an assistant when to use it.",
+   "note": ""
+  },
+  {
+   "id": "challenge",
+   "name": "Find the weak spots in a plan",
+   "cat": "Decisions",
+   "about": "Imagines your plan failed, then works out why",
+   "inside": [
+    "Lists what the plan takes for granted",
+    "Rates how sure you are of each point",
+    "Finds steps you can’t undo",
+    "Sets signs that tell you to stop"
+   ],
+   "ask": "Here’s my plan to open a second shop. Assume it failed a year from now. Why?",
+   "words": "pre-mortem premortem risk assumptions strategy",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/executive-mentor/skills/challenge",
+   "changes": "We removed a command that only works in the original package.",
+   "note": "",
+   "related": [
+    "munger"
+   ]
+  },
+  {
+   "id": "stress-test",
+   "name": "Stress-test an assumption",
+   "cat": "Decisions",
+   "about": "Tries to break one belief your plan depends on",
+   "inside": [
+    "Looks for evidence against it",
+    "Works out what happens if it’s 30%, 50% or 80% off",
+    "Shows how much the result depends on it",
+    "Suggests a backup plan"
+   ],
+   "ask": "I’m assuming we’ll double our customers this year. Stress-test that.",
+   "words": "forecast revenue market size risk model",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/executive-mentor/skills/stress-test",
+   "changes": "We removed a command that only works in the original package.",
+   "note": "The figures and benchmarks in it are the author’s rules of thumb. Check them before you rely on them.",
+   "related": [
+    "munger"
+   ]
+  },
+  {
+   "id": "hard-call",
+   "name": "Make a hard call",
+   "cat": "Decisions",
+   "about": "Helps when every option hurts",
+   "inside": [
+    "Checks whether you can undo the decision",
+    "Looks at it 10 minutes, 10 months and 10 years on",
+    "Maps who is affected and how",
+    "Plans what to tell people, and when"
+   ],
+   "ask": "We may have to close a product our customers love. Help me think it through.",
+   "words": "layoffs firing pivot regret difficult decision",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/executive-mentor/skills/hard-call",
+   "changes": "We removed a command that only works in the original package and links to a file that isn’t in the download.",
+   "note": "For decisions about people’s jobs, also get legal advice.",
+   "related": [
+    "munger"
+   ]
+  },
+  {
+   "id": "grill-me",
+   "name": "Grill me on my plan",
+   "cat": "Decisions",
+   "about": "Questions you until nothing is left vague",
+   "inside": [
+    "Asks in rounds, in a sensible order",
+    "Suggests an answer to every question",
+    "Looks up facts instead of asking you",
+    "Ends with a summary of what you decided"
+   ],
+   "ask": "Grill me on this plan before we start.",
+   "words": "interview questions plan review requirements",
+   "author": "Rafael Zendron and Matt Pocock, for Nous Research’s Hermes Agent",
+   "project": "hermes",
+   "path": "optional-skills/software-development/grill-me",
+   "also": [
+    "pocock"
+   ],
+   "changes": "We removed mentions of tools and skills that only exist in Hermes Agent, and rewrote the short description that tells an assistant when to use it.",
+   "note": "It was written for software projects, but works for other plans too."
+  },
+  {
+   "id": "postmortem",
+   "name": "Learn from what went wrong",
+   "cat": "Decisions",
+   "about": "Finds the real cause of a failure, without blame",
+   "inside": [
+    "Asks “why?” until it reaches the root cause",
+    "Finds warning signs that were missed",
+    "Separates bad luck from bad decisions",
+    "Lists fixes with an owner and a date"
+   ],
+   "ask": "Our launch flopped. Help me work out what really went wrong.",
+   "words": "post-mortem retrospective five whys root cause failure",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/executive-mentor/skills/postmortem",
+   "changes": "We removed a command that only works in the original package.",
+   "note": ""
+  },
+  {
+   "id": "office-hours",
+   "name": "Six questions for founders",
+   "cat": "Decisions",
+   "about": "Makes you think an idea through before it gives advice",
+   "inside": [
+    "Whose problem it is, in their words",
+    "Who would buy it today",
+    "How customers hear about you",
+    "What it costs and why you’re the right person"
+   ],
+   "ask": "I have a startup idea. Take me through the six questions.",
+   "words": "startup founder idea yc customer",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-agents/skills/office-hours",
+   "changes": "We removed commands and steps that only work in the original package.",
+   "note": "It is modeled on Y Combinator’s office hours, but not made or endorsed by them."
+  },
+  {
+   "id": "business-investment-advisor",
+   "name": "Is it worth the money?",
+   "cat": "Decisions",
+   "about": "Works out if a business purchase will pay off",
+   "inside": [
+    "How long until it pays for itself",
+    "Return on investment, with the math shown",
+    "Buy, build or lease",
+    "A best case and a worst case"
+   ],
+   "ask": "Should my bakery buy a $40,000 oven or lease one?",
+   "words": "roi npv irr payback lease buy hire capital budget",
+   "author": "chad848 and Alireza Rezvani",
+   "project": "rezvani",
+   "path": "finance/business-investment-advisor/skills/business-investment-advisor",
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "This is not legal, tax or financial advice. Have a professional review anything you plan to sign or spend. It doesn’t cover stocks.",
+   "related": [
+    "munger"
+   ]
+  },
+  {
+   "id": "ai-decision-authority",
+   "name": "What can AI do on its own?",
+   "cat": "Decisions",
+   "about": "Decides which AI work a person must check",
+   "inside": [
+    "Can a mistake be undone?",
+    "Who sees the result?",
+    "How often does it happen?",
+    "A clear rule for each kind of task"
+   ],
+   "ask": "Which of our marketing tasks can AI do without someone checking?",
+   "words": "ai policy governance review approval automation",
+   "author": "Kuber Sharma (framework) and Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/ai-decision-authority",
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "The author says the framework comes from watching one company, not from a controlled study."
+  },
+  {
+   "id": "discernment-nudge",
+   "name": "Double-check reminder",
+   "cat": "Decisions",
+   "about": "Reminds you what to check before you act on an answer",
+   "inside": [
+    "Points at facts worth checking",
+    "Questions the reasoning",
+    "Notices what the assistant had to guess",
+    "Appears at most once in a chat"
+   ],
+   "ask": "How much should I budget to renovate a small kitchen?",
+   "words": "fact check critical thinking verify assumptions",
+   "author": "Anthropic",
+   "project": "anthropic",
+   "path": "skills/discernment-nudge",
+   "changes": "",
+   "note": "You don’t need to ask for it. After advice you might act on, your assistant adds two or three questions to consider.",
+   "related": [
+    "munger"
+   ]
+  },
+  {
+   "id": "board-prep",
+   "name": "Prepare for a board meeting",
+   "cat": "Business",
+   "about": "Practises the hard questions before the board asks them",
+   "inside": [
+    "The numbers you should know by heart",
+    "Tough questions on every topic",
+    "How to share bad news early",
+    "A checklist for before and after"
+   ],
+   "ask": "I have a board meeting on Thursday and we missed our target. Prepare me.",
+   "words": "board investors ceo questions rehearsal company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/executive-mentor/skills/board-prep",
+   "changes": "We removed a command that only works in the original package.",
+   "note": ""
+  },
+  {
+   "id": "board-deck-builder",
+   "name": "Build a board deck",
+   "cat": "Business",
+   "about": "Plans slides that tell a clear, honest story",
+   "inside": [
+    "What goes on each slide",
+    "Which numbers to show",
+    "How to explain a miss",
+    "A fill-in template"
+   ],
+   "ask": "Outline a quarterly board deck for our small software company.",
+   "words": "presentation slides investor update quarterly review company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/board-deck-builder",
+   "changes": "",
+   "note": "The figures and benchmarks in it are the author’s rules of thumb. Check them before you rely on them."
+  },
+  {
+   "id": "change-management",
+   "name": "Roll out a change",
+   "cat": "Business",
+   "about": "Helps people accept a new tool, team or direction",
+   "inside": [
+    "Explains the why before the what",
+    "A week-by-week plan",
+    "What different kinds of pushback mean",
+    "Message templates"
+   ],
+   "ask": "We’re moving everyone to a new system next month. Plan the rollout.",
+   "words": "adkar reorganization reorg adoption resistance communication company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/change-management",
+   "changes": "",
+   "note": "ADKAR is a method by Prosci, which isn’t connected to this skill."
+  },
+  {
+   "id": "company-os",
+   "name": "Set up how your company runs",
+   "cat": "Business",
+   "about": "Goals, meetings and who owns what",
+   "inside": [
+    "One owner for every job",
+    "A short list of weekly numbers",
+    "Meetings that solve problems",
+    "Compares EOS, Scaling Up and OKRs"
+   ],
+   "ask": "We’re 20 people and everything feels chaotic. How should we run the company?",
+   "words": "eos okr scaling up operating system rocks meetings company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/company-os",
+   "changes": "",
+   "note": "EOS and Scaling Up are methods from other companies, which aren’t connected to this skill."
+  },
+  {
+   "id": "culture-architect",
+   "name": "Shape your company culture",
+   "cat": "Business",
+   "about": "Turns values into things people actually do",
+   "inside": [
+    "Writes values as clear behavior",
+    "A short staff survey",
+    "Habits that fit your company’s size",
+    "A culture document template"
+   ],
+   "ask": "Help us turn “be open” into something people can actually follow.",
+   "words": "values mission vision survey team hr company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/culture-architect",
+   "changes": "",
+   "note": "We haven’t checked what it says about other companies, such as Netflix."
+  },
+  {
+   "id": "founder-coach",
+   "name": "Coach for founders",
+   "cat": "Business",
+   "about": "Helps you let go, delegate and avoid burnout",
+   "inside": [
+    "What to delegate, and in what order",
+    "Where your time and energy go",
+    "Common blind spots",
+    "Templates for one-to-ones and weekly reflection"
+   ],
+   "ask": "I’m doing everything myself and I’m exhausted. What should I hand over first?",
+   "words": "delegation burnout ceo leadership time management company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/founder-coach",
+   "changes": "",
+   "note": "It isn’t medical or mental health care. If you’re struggling, please talk to a doctor or someone you trust."
+  },
+  {
+   "id": "internal-narrative",
+   "name": "Tell one consistent story",
+   "cat": "Business",
+   "about": "Keeps your message the same for staff, investors and customers",
+   "inside": [
+    "One core story for everyone",
+    "What each group wants to know",
+    "Finds places where you contradict yourself",
+    "What to say in a crisis"
+   ],
+   "ask": "We’re dropping a product. How do I tell staff, investors and customers?",
+   "words": "communication all-hands crisis messaging investors company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/internal-narrative",
+   "changes": "",
+   "note": ""
+  },
+  {
+   "id": "intl-expansion",
+   "name": "Expand to another country",
+   "cat": "Business",
+   "about": "Helps you pick a market and plan the first steps",
+   "inside": [
+    "Scores countries against each other",
+    "Ways to enter a market",
+    "What to adapt, from language to payments",
+    "Notes on Europe, the U.S., Asia and Latin America"
+   ],
+   "ask": "We sell in Germany. Should we go to France or Sweden next?",
+   "words": "international market entry localization global company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/intl-expansion",
+   "changes": "",
+   "note": "Rules and prices change. Check the details for each country with a local expert."
+  },
+  {
+   "id": "ma-playbook",
+   "name": "Buy or sell a company",
+   "cat": "Business",
+   "about": "What to check, agree and plan on either side",
+   "inside": [
+    "A checklist of what to look into",
+    "Ways to put a value on a company",
+    "Terms to watch out for",
+    "A plan for the first 100 days"
+   ],
+   "ask": "A bigger company wants to buy us. How do we get ready?",
+   "words": "mergers acquisitions exit due diligence valuation company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/ma-playbook",
+   "changes": "We replaced a section that needed programs from the original package.",
+   "note": "This is not legal, tax or financial advice. Have a professional review anything you plan to sign or spend."
+  },
+  {
+   "id": "competitive-intel",
+   "name": "Keep track of competitors",
+   "cat": "Business",
+   "about": "Shows what rivals are doing and why you win or lose",
+   "inside": [
+    "Who you really compete with",
+    "What to watch, and how often",
+    "Questions to ask customers you lost",
+    "A one-page summary for sales"
+   ],
+   "ask": "Build a one-page comparison of us and our main competitor.",
+   "words": "competitor analysis battlecard swot win loss company",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "c-level-advisor/skills/competitive-intel",
+   "changes": "We changed one line so it suggests reading public posts, not looking for leaks.",
+   "note": ""
+  },
+  {
+   "id": "social-content",
+   "name": "Write social posts",
+   "cat": "Business",
+   "about": "Posts for LinkedIn, X, Instagram, TikTok and Facebook",
+   "inside": [
+    "Opening lines that get read",
+    "The right length and style for each site",
+    "One idea turned into several posts",
+    "A weekly posting plan"
+   ],
+   "ask": "Turn this blog post into a LinkedIn post and a short X thread.",
+   "words": "social media twitter content calendar hooks marketing",
+   "author": "Corey Haines, adapted by Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/social-content",
+   "also": [
+    "haines"
+   ],
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "It suggests collecting many public posts to study. Check each site’s rules first. The figures and benchmarks in it are the author’s rules of thumb. Check them before you rely on them."
+  },
+  {
+   "id": "marketing-ideas",
+   "name": "139 marketing ideas",
+   "cat": "Business",
+   "about": "Picks the few that fit your product and budget",
+   "inside": [
+    "Ideas for every stage and budget",
+    "First steps for each idea",
+    "Low-cost options",
+    "Warns you when you’re spreading too thin"
+   ],
+   "ask": "I have an app, no budget and two hours a week. What marketing should I try?",
+   "words": "growth promotion advertising saas startup marketing",
+   "author": "Corey Haines, adapted by Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/marketing-ideas",
+   "also": [
+    "haines"
+   ],
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "A few ideas, such as engagement pods, can break the rules of social networks. Check before you use them."
+  },
+  {
+   "id": "marketing-psychology",
+   "name": "Why people buy",
+   "cat": "Business",
+   "about": "Applies psychology to a page, price or offer",
+   "inside": [
+    "Over 70 ideas about how people decide",
+    "Finds what puts buyers off",
+    "How prices are seen",
+    "Honest ways to persuade"
+   ],
+   "ask": "Why aren’t people signing up on this page?",
+   "words": "persuasion behavior bias pricing conversion marketing",
+   "author": "Corey Haines, adapted by Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/marketing-psychology",
+   "also": [
+    "haines"
+   ],
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "Research is mixed on some of these effects, so test before you rely on them.",
+   "related": [
+    "munger"
+   ]
+  },
+  {
+   "id": "popup-cro",
+   "name": "Better website popups",
+   "cat": "Business",
+   "about": "Popups that work without annoying visitors",
+   "inside": [
+    "When to show one",
+    "What it should say",
+    "How often is too often",
+    "Privacy and accessibility checks"
+   ],
+   "ask": "Write a newsletter popup for my shop that isn’t annoying.",
+   "words": "banner modal exit intent email signup conversion marketing",
+   "author": "Corey Haines, adapted by Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/popup-cro",
+   "also": [
+    "haines"
+   ],
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "The figures and benchmarks in it are the author’s rules of thumb. Check them before you rely on them."
+  },
+  {
+   "id": "paywall-upgrade-cro",
+   "name": "Better upgrade screens",
+   "cat": "Business",
+   "about": "Helps free users see why it’s worth paying",
+   "inside": [
+    "The right moment to ask",
+    "What the screen should show",
+    "An easy way to say no",
+    "Tricks to avoid"
+   ],
+   "ask": "Our free trial ends in three days. What should that screen say?",
+   "words": "paywall pricing freemium trial subscription app marketing",
+   "author": "Corey Haines, adapted by Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/paywall-upgrade-cro",
+   "also": [
+    "haines"
+   ],
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": ""
+  },
+  {
+   "id": "marketing-strategy-pmm",
+   "name": "Position your product",
+   "cat": "Business",
+   "about": "Who it’s for, why it’s better and how to launch it",
+   "inside": [
+    "Describes your ideal customer",
+    "Writes a positioning statement",
+    "Launch checklists",
+    "Answers to common sales objections"
+   ],
+   "ask": "Help me explain who our product is for and why they should pick it.",
+   "words": "product marketing launch go-to-market icp sales marketing",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/marketing-strategy-pmm",
+   "changes": "We removed mentions of other skills, and real company names from made-up examples.",
+   "note": "The figures and benchmarks in it are the author’s rules of thumb. Check them before you rely on them."
+  },
+  {
+   "id": "video-content-strategist",
+   "name": "Plan and script videos",
+   "cat": "Business",
+   "about": "For YouTube, Reels, TikTok and Shorts",
+   "inside": [
+    "What your channel should be about",
+    "Scripts for long and short videos",
+    "Titles people search for",
+    "Turning articles into videos"
+   ],
+   "ask": "Write a 60-second video script from this article.",
+   "words": "youtube tiktok reels script channel marketing",
+   "author": "chad848 and Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/video-content-strategist/skills/video-content-strategist",
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "The figures and benchmarks in it are the author’s rules of thumb. Check them before you rely on them."
+  },
+  {
+   "id": "business-name-fit",
+   "name": "Find a business name",
+   "cat": "Business",
+   "about": "Checks how a name works in other languages",
+   "inside": [
+    "Unwanted meanings abroad",
+    "Is it easy to say and spell?",
+    "Could you own it as a trademark?",
+    "Three to five better options"
+   ],
+   "ask": "Would the name “Framia” work for a company in the U.K. and Germany?",
+   "words": "naming brand trademark translation startup marketing",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/business-name-fit",
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "It can’t check trademarks or web addresses. Ask a native speaker, and search the trademark register, before you decide."
+  },
+  {
+   "id": "internal-comms",
+   "name": "Write updates for your team",
+   "cat": "Writing and design",
+   "about": "Status updates, newsletters and FAQs",
+   "inside": [
+    "Short progress, plans and problems updates",
+    "Company newsletters",
+    "Answers to common staff questions",
+    "Other messages to staff"
+   ],
+   "ask": "Write this week’s update for my team from these notes.",
+   "words": "internal communication status report newsletter faq",
+   "author": "Anthropic",
+   "project": "anthropic",
+   "path": "skills/internal-comms",
+   "changes": "",
+   "note": ""
+  },
+  {
+   "id": "contract-and-proposal-writer",
+   "name": "Draft a contract or proposal",
+   "cat": "Writing and design",
+   "about": "A first draft to take to a lawyer",
+   "inside": [
+    "Fixed-price and monthly agreements",
+    "A partnership agreement",
+    "Data protection terms for Europe",
+    "Common mistakes to avoid"
+   ],
+   "ask": "Draft a fixed-price contract for a website project in the U.K.",
+   "words": "freelance agreement nda legal sow",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "business-growth/skills/contract-and-proposal-writer",
+   "changes": "We removed commands for converting the draft to a Word file.",
+   "note": "This is not legal advice. Have a lawyer review the draft before anyone signs. It mostly describes German law for the German-speaking countries, and Austria and Switzerland differ. NDAs and statements of work have no ready-made template."
+  },
+  {
+   "id": "theme-factory",
+   "name": "Ten ready-made looks",
+   "cat": "Writing and design",
+   "about": "Matching colors and fonts for slides and documents",
+   "inside": [
+    "Ten themes with color codes",
+    "Font pairs for each one",
+    "A PDF that shows them all",
+    "Can make a new theme for you"
+   ],
+   "ask": "Show me the themes and use one for my slides.",
+   "words": "colors fonts presentation style design",
+   "author": "Anthropic",
+   "project": "anthropic",
+   "path": "skills/theme-factory",
+   "changes": "",
+   "note": ""
+  },
+  {
+   "id": "frontend-design",
+   "name": "Design a website that stands out",
+   "cat": "Writing and design",
+   "about": "Helps your assistant avoid the usual AI look",
+   "inside": [
+    "Colors and fonts that suit the subject",
+    "A plan before building",
+    "Clear wording for buttons and errors",
+    "Works on phones and for everyone"
+   ],
+   "ask": "Design a page for my pottery studio that doesn’t look like every other site.",
+   "words": "web design ui interface typography landing page",
+   "author": "Anthropic",
+   "project": "anthropic",
+   "path": "skills/frontend-design",
+   "changes": "",
+   "note": "Your assistant writes the page’s code. The skill itself is only written advice."
+  },
+  {
+   "id": "brand-guidelines",
+   "name": "Write brand guidelines",
+   "cat": "Writing and design",
+   "about": "Colors, fonts, logo and tone of voice in one place",
+   "inside": [
+    "A color and font system",
+    "Logo and picture rules",
+    "How you sound in different situations",
+    "A checklist to review a design"
+   ],
+   "ask": "Create simple brand guidelines for my coffee shop.",
+   "words": "brand identity logo style guide tone",
+   "author": "Alireza Rezvani",
+   "project": "rezvani",
+   "path": "marketing-skill/skills/brand-guidelines",
+   "changes": "We removed a section about Anthropic’s own brand, and mentions of other skills.",
+   "note": ""
+  },
+  {
+   "id": "deepread",
+   "name": "Read something deeply",
+   "cat": "Research",
+   "about": "Helps you understand a book or article, not just skim it",
+   "inside": [
+    "The author’s main claim",
+    "What is evidence and what is opinion",
+    "A map of the ideas",
+    "Questions to test what you remember"
+   ],
+   "ask": "Help me read this article closely and test me on it.",
+   "words": "reading book study summary feynman learning learning",
+   "author": "xiehuan123 and Alireza Rezvani",
+   "project": "rezvani",
+   "path": "research/deepread",
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "Try it on a book from this site.",
+   "related": [
+    "relativity",
+    "franklin"
+   ]
+  },
+  {
+   "id": "meta-research",
+   "name": "Research a big question",
+   "cat": "Research",
+   "about": "Careful research for when a wrong answer is costly",
+   "inside": [
+    "Several kinds of source for every claim",
+    "Looks for evidence against its own answer",
+    "Saves each source with quotes",
+    "Easy to update later"
+   ],
+   "ask": "Research whether electric delivery vans would save us money.",
+   "words": "sources evidence fact check market study learning",
+   "author": "Socialpranker, adapted by Alireza Rezvani",
+   "project": "rezvani",
+   "path": "research/meta-research/skills/meta-research",
+   "also": [
+    "socialpranker"
+   ],
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": "It takes a while and uses a lot of your assistant’s allowance. It works best in an assistant that can search the web and save files."
+  },
+  {
+   "id": "swedish-mentor",
+   "name": "Learn Swedish",
+   "cat": "Research",
+   "about": "Videos and podcasts that match your level",
+   "inside": [
+    "Finds your level with two questions",
+    "Easy news, podcasts and videos",
+    "Short daily practice sessions",
+    "Signs that you’re ready to move up"
+   ],
+   "ask": "I just moved to Stockholm and know a little Swedish. Where do I start?",
+   "words": "language sweden sfi podcast youtube beginner learning",
+   "author": "mh-mansouri and Alireza Rezvani",
+   "project": "rezvani",
+   "path": "productivity/swedish-mentor",
+   "changes": "We removed mentions of other skills that aren’t in the download.",
+   "note": ""
+  }
+ ]
+}
