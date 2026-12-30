@@ -3,12 +3,17 @@
 247 projects on GitHub with skills for AI agents, by other people. Each is a Git
 submodule: a link to one exact version, not a copy.
 
-**Nobody at RooAGI has reviewed these yet.** They are not in the catalog, not
+**Nobody at RooAGI has reviewed these yet.** The [skills site](https://rooagi.github.io/skills/)
+lists their skills by name, marked "Not reviewed", with a link to GitHub. They are not
 shipped with RooAGI Desktop, and not downloaded with this repository. Some
 include programs. The licenses are what each project stated on 2026-12-30.
 
 A weekly job moves the links to each project's newest version and opens a pull
-request. It also reports projects that have disappeared.
+request. It also updates `skills.json`, the list of skills in each project, and
+reports projects that have disappeared.
+
+To add or remove a project, change its submodule and its row below, then run
+`node scripts/index-community.mjs`. The site takes the license from the row.
 
 To look at one:
 

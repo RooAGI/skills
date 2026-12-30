@@ -110,3 +110,25 @@ for (const [source, counts] of [...sourceCounts].sort(([a], [b]) => a.localeComp
 totals.duplicatePaths = totalDuplicatePaths;
 console.log("Total: raw candidates " + totals.rawCandidates + ", included entries " + totals.includedEntries + ", duplicate paths " + totals.duplicatePaths + ", duplicate-content copies " + totals.duplicateContentCopies);
 console.log("Generated " + catalog.length + " skills in " + path.relative(repoRoot, output));
+
+// Skills from the community/ projects, which nobody at RooAGI has reviewed. The
+// site lists them by name and links to GitHub; it never holds their instructions.
+const community = JSON.parse(await readFile(path.join(repoRoot, "community", "skills.json"), "utf8"));
+const licenses = new Map([...(await readFile(path.join(repoRoot, "community", "README.md"), "utf8"))
+  .matchAll(/^\| \[[^\]]+\]\(https:\/\/github\.com\/([^)]+)\) \|.*\| ([^|]+) \|$/gm)].map(match => [match[1], match[2]]));
+const known = new Set(catalog.map(skill => skill.name.toLowerCase() + "\n" + skill.description.slice(0, 80)));
+const projects = {};
+const listed = [];
+for (const [project, { commit, skills }] of Object.entries(community)) {
+  const license = licenses.get(project);
+  if (!license) throw new Error("community/README.md has no license for " + project);
+  projects[project] = { commit, license };
+  for (const skill of skills) {
+    const key = skill.name.toLowerCase() + "\n" + skill.description.slice(0, 80);
+    if (known.has(key)) continue;
+    known.add(key);
+    listed.push({ ...skill, project });
+  }
+}
+await writeFile(path.join(siteRoot, "public", "community.json"), JSON.stringify({ projects, skills: listed }));
+console.log("Listed " + listed.length + " unreviewed skills from " + Object.keys(projects).length + " community projects");

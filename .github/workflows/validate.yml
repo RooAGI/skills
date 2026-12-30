@@ -21,6 +21,7 @@ jobs:
       # Re-syncs every pinned source and fails if vendor/ differs from it,
       # then checks each skill's frontmatter, license and name.
       - run: node scripts/sync.mjs --check
+      - run: node scripts/index-community.mjs --check
       - run: node site/scripts/build-catalog.mjs
       - run: node scripts/build-skill-packs.mjs --out dist-skills
       - run: node --test scripts/build-skill-packs.test.mjs
