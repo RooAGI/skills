@@ -70,6 +70,8 @@ add a RooAGI skill, create `rooagi/<name>/SKILL.md`.
 A skill is instructions a model follows with real tools, so every change,
 including an upstream update, is reviewed in a pull request before it ships.
 A weekly workflow opens that pull request when an upstream source has moved.
+Another weekly workflow does the same for the links in `community/`
+(`scripts/refresh-community.mjs`).
 
 ## License
 

@@ -7,6 +7,9 @@ submodule: a link to one exact version, not a copy.
 shipped with RooAGI Desktop, and not downloaded with this repository. Some
 include programs. The licenses are what each project stated on 2026-12-30.
 
+A weekly job moves the links to each project's newest version and opens a pull
+request. It also reports projects that have disappeared.
+
 To look at one:
 
 ```sh
