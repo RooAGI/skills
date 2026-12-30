@@ -14,6 +14,16 @@
 	path = upstream/cloudflare-skills
 	url = https://github.com/cloudflare/skills.git
 
+[submodule "upstream/cloudflare-security-audit"]
+	path = upstream/cloudflare-security-audit
+	url = https://github.com/cloudflare/security-audit-skill.git
+[submodule "upstream/vulnhunter"]
+	path = upstream/vulnhunter
+	url = https://github.com/capitalone/VulnHunter.git
+[submodule "upstream/playwright-cli"]
+	path = upstream/playwright-cli
+	url = https://github.com/microsoft/playwright-cli.git
+
 [submodule "community/0x0funky/agent-sprite-forge"]
 	path = community/0x0funky/agent-sprite-forge
 	url = https://github.com/0x0funky/agent-sprite-forge.git

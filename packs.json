@@ -1,0 +1,30 @@
+{
+  "$comment": "Skill packs Desktop downloads at runtime, like components. scripts/build-skill-packs.mjs turns rooagi/ and vendor/ into one tarball per pack and a skills.json manifest published on a RooAGI/skills release. A skill is placed in the pack whose `skills` lists its frontmatter name; every other skill goes to the pack marked `default`. Each pack is pinned by SHA-256. Bump a pack's version when its skills change.",
+  "packs": [
+    {
+      "id": "security",
+      "name": "Security",
+      "description": "Review code and web apps for vulnerabilities: source audit, dependency and web-app testing, threat modeling.",
+      "version": "1",
+      "skills": [
+        "security-audit",
+        "vulnhunt",
+        "vulnhunter-fix",
+        "vulnhunt-fix-verify",
+        "security-and-hardening",
+        "security-best-practices",
+        "security-ownership-map",
+        "security-threat-model",
+        "playwright-cli"
+      ]
+    },
+    {
+      "id": "general",
+      "name": "General",
+      "description": "Everyday skills: building, debugging, planning, research, documents, finance and more.",
+      "version": "1",
+      "default": true,
+      "skills": []
+    }
+  ]
+}

@@ -73,6 +73,29 @@ A weekly workflow opens that pull request when an upstream source has moved.
 Another weekly workflow does the same for the links in `community/`
 (`scripts/refresh-community.mjs`).
 
+## Skill packs
+
+RooAGI Desktop downloads skills at runtime as **packs**, the way it downloads
+components: `scripts/build-skill-packs.mjs` turns `rooagi/` and `vendor/` into
+one `.tar.gz` per pack plus a `skills.json` manifest, published on a release of
+this repository (`releases/latest/download`). Each pack is pinned by SHA-256.
+
+`packs.json` defines the packs. A skill is placed in the pack whose `skills`
+lists its frontmatter name; every other skill goes to the pack marked
+`default`. A pack's tarball holds its skills at their repository paths
+(`rooagi/<name>`, `vendor/<source>/<name>`) with each vendored source's
+`LICENSE` and `ATTRIBUTION.md`, so an installed pack drops straight into
+Desktop's skills folder. Catalog-only submodules (`upstream/`) are not shipped
+in packs; only `rooagi/` and `vendor/` skills are.
+
+```sh
+node scripts/build-skill-packs.mjs --out dist-skills   # build packs + skills.json
+node --test scripts/build-skill-packs.test.mjs         # coverage, determinism, licensing
+```
+
+Bump a pack's `version` in `packs.json` when its skills change, then publish a
+release with the new tarballs and `skills.json`.
+
 ## License
 
 MIT for RooAGI's own skills and the tooling (`LICENSE`). Vendored skills keep
