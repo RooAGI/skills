@@ -1,0 +1,240 @@
+{
+ "name": "Rent or buy a home",
+ "about": "Leases, inspections, mortgages and moving",
+ "topic": "Everyday life",
+ "lists": [
+  "real-estate"
+ ],
+ "ask": "What does this lease mean?",
+ "version": "1.0.0",
+ "care": "This is general information, not legal advice. Laws differ between countries and states, so check the local rules, and ask a lawyer about anything important.",
+ "skills": [
+  {
+   "id": "apply-for-a-rental",
+   "name": "Apply for a rental",
+   "when": "You want a letter to a landlord that helps you get the flat or house.",
+   "asks": [
+    "Write a rental application.",
+    "Write a letter to the landlord.",
+    "Write a renter cover letter.",
+    "Strengthen my application for a competitive rental."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/rental-application",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "understand-your-lease",
+   "name": "Understand your lease",
+   "when": "You have a lease or rental agreement and want to know what you are signing.",
+   "asks": [
+    "What am I signing?",
+    "Decode my lease.",
+    "Is this rental agreement normal?",
+    "Can my landlord really do this?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/lease-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "know-your-rights-as-a-renter",
+   "name": "Know your rights as a renter",
+   "when": "Your landlord will not fix something, keeps your deposit, enters without notice or wants you out.",
+   "asks": [
+    "My landlord won't fix the broken heating — what are my rights?",
+    "Is this rent increase even legal?",
+    "I got an eviction notice — is it valid and what do I do?",
+    "My landlord keeps entering without notice. Can they do that?",
+    "How do I get my deposit back when my landlord won't return it?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/tenant-rights-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "answer-a-rent-increase",
+   "name": "Answer a rent increase",
+   "when": "Your rent is going up and you want to know if it is allowed and how to negotiate.",
+   "asks": [
+    "My rent is going up what can I do.",
+    "Negotiate my rent increase.",
+    "Is this increase even legal?",
+    "Should I stay?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/rent-increase-response",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "understand-a-home-inspection",
+   "name": "Understand a home inspection",
+   "when": "You have a home inspection report and want to know what is serious.",
+   "asks": [
+    "Can you explain my home inspection report? Some of it sounds scary.",
+    "Is this foundation finding a dealbreaker or negotiable?",
+    "What should I ask the seller to fix or credit after inspection?",
+    "Which of these inspection items need a specialist?",
+    "Should I still buy this house given the inspection?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/home-inspection-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-to-the-seller",
+   "name": "Write to the seller",
+   "when": "You are making an offer on a home and want a short letter to go with it.",
+   "asks": [
+    "Write a real-estate offer letter.",
+    "Write a letter to the seller.",
+    "Write an offer cover note.",
+    "Make our home offer stand out."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/property-offer-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-your-closing-costs",
+   "name": "Check your closing costs",
+   "when": "You have a Closing Disclosure for a mortgage and want each fee explained.",
+   "asks": [
+    "Decode my closing disclosure.",
+    "Review my closing costs.",
+    "Why did my costs go up?",
+    "Which fees can I negotiate?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/closing-disclosure-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "appeal-your-property-tax",
+   "name": "Appeal your property tax",
+   "when": "Your property tax or assessed value looks too high.",
+   "asks": [
+    "I think my property taxes are too high — how do I appeal?",
+    "My home's assessed value went up a lot. Can I challenge it?",
+    "Help me find comparables to appeal my property assessment.",
+    "What evidence do I need to lower my property tax?",
+    "When's the deadline to appeal my assessment and how do I file?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/property-tax-appeal",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "answer-a-notice-from-your-hoa",
+   "name": "Answer a notice from your HOA",
+   "when": "Your homeowners or condo association sent a violation notice or a fine.",
+   "asks": [
+    "My HOA sent me a violation notice and a fine — how do I respond?",
+    "Is this HOA rule even enforceable?",
+    "They're fining me for something my neighbors do too.",
+    "Help me write an appeal to my homeowners association.",
+    "Can my condo association actually make me do this?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/hoa-violation-response",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-a-builder-s-quote",
+   "name": "Check a builder's quote",
+   "when": "You have a quote for a renovation or repair and want to know if it is fair and complete.",
+   "asks": [
+    "Is this contractor quote fair?",
+    "Decode this renovation bid.",
+    "What should be in a contractor contract?",
+    "Why do these three bids differ so much?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/home-contractor-quote-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-a-moving-company-s-quote",
+   "name": "Check a moving company's quote",
+   "when": "You are hiring movers and want to avoid hidden costs and scams.",
+   "asks": [
+    "Is this moving quote legit? It seems really low.",
+    "The mover wants a big deposit and never came to see my stuff — red flag?",
+    "Compare these two moving estimates for me.",
+    "How do I avoid getting scammed by a moving company?",
+    "What should I ask a mover before booking a long-distance move?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/moving-quote-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "What does this lease mean?",
+   "understand-your-lease"
+  ],
+  [
+   "Help me write to a landlord about a flat I want",
+   "apply-for-a-rental"
+  ],
+  [
+   "My landlord will not fix the heating",
+   "know-your-rights-as-a-renter"
+  ],
+  [
+   "My rent is going up by 12 percent",
+   "answer-a-rent-increase"
+  ],
+  [
+   "Is this foundation crack in the inspection report serious?",
+   "understand-a-home-inspection"
+  ],
+  [
+   "Write a letter to the seller of the house we love",
+   "write-to-the-seller"
+  ],
+  [
+   "What are all these closing costs?",
+   "check-your-closing-costs"
+  ],
+  [
+   "My property tax is too high",
+   "appeal-your-property-tax"
+  ],
+  [
+   "My HOA fined me for my fence",
+   "answer-a-notice-from-your-hoa"
+  ],
+  [
+   "Is this kitchen renovation quote fair?",
+   "check-a-builder-s-quote"
+  ],
+  [
+   "The movers want a big deposit. Is that normal?",
+   "check-a-moving-company-s-quote"
+  ]
+ ]
+}

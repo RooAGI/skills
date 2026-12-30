@@ -1,0 +1,166 @@
+{
+ "name": "Start a business",
+ "about": "Test an idea, name it and plan the first steps",
+ "topic": "Business",
+ "lists": [
+  "start-a-business"
+ ],
+ "ask": "Is my business idea any good?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "office-hours",
+   "guide": true,
+   "when": "You want someone to ask hard questions about your startup: does anyone actually want it, and who?"
+  },
+  {
+   "id": "founder-coach",
+   "guide": true,
+   "when": "You run a young company and are stuck on delegating, burnout or how you spend your time."
+  },
+  {
+   "id": "business-name-fit",
+   "guide": true,
+   "when": "You have some names for a business and want to know which one fits."
+  },
+  {
+   "id": "business-investment-advisor",
+   "guide": true,
+   "when": "You must decide whether equipment, property or a hire is worth the money for your business."
+  },
+  {
+   "id": "is-my-business-idea-any-good",
+   "name": "Is my business idea any good?",
+   "when": "You have an idea for a business or side hustle and want to test it before you spend money.",
+   "asks": [
+    "Is this a good business idea? Help me validate it.",
+    "I want to start a side hustle doing X — is there demand?",
+    "How do I test my business idea cheaply before committing?",
+    "Pressure-test my startup idea honestly.",
+    "Should I actually start this, or am I kidding myself?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/business-idea-validator",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-the-business-on-one-page",
+   "name": "Plan the business on one page",
+   "when": "You want the whole business on one page: customers, value, costs and income.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/startup-canvas",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "how-big-is-the-market",
+   "name": "How big is the market?",
+   "when": "You need a market size (TAM, SAM, SOM) for a plan or for investors.",
+   "project": "wshobson/agents",
+   "author": "wshobson",
+   "license": "MIT",
+   "url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/startup-business-analyst/skills/market-sizing-analysis",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "decide-what-to-build-first",
+   "name": "Decide what to build first",
+   "when": "You have too many feature ideas and want the smallest first version (MVP).",
+   "project": "emotixco/claude-skills-founder",
+   "author": "emotixco",
+   "license": "MIT",
+   "url": "https://github.com/emotixco/claude-skills-founder/tree/191d046bbf01e111bbd4e00201093c6fd12ebe5f/plugin/skills/mvp-scope",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "describe-it-on-one-page",
+   "name": "Describe it on one page",
+   "when": "You need a one-pager about your startup, product or project to hand to someone.",
+   "asks": [
+    "Make a one-pager.",
+    "Write a one-page summary of the startup.",
+    "Write a leave-behind for the meeting.",
+    "Give me a tl;dr brief of this product."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/one-pager",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "why-you-are-the-right-founder",
+   "name": "Why you are the right founder",
+   "when": "You need your founder story for investors or an accelerator application.",
+   "asks": [
+    "Write the founder story.",
+    "Draft YC / accelerator application answers.",
+    "Explain founder-market fit."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/founder-market-fit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "strengths-weaknesses-opportunities-threats",
+   "name": "Strengths, weaknesses, opportunities, threats",
+   "when": "You want a SWOT analysis of a product or business.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/swot-analysis",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Is my business idea any good?",
+   "is-my-business-idea-any-good"
+  ],
+  [
+   "Fill in a canvas for my startup",
+   "plan-the-business-on-one-page"
+  ],
+  [
+   "How big is the market for pet insurance?",
+   "how-big-is-the-market"
+  ],
+  [
+   "Which features should be in the first version?",
+   "decide-what-to-build-first"
+  ],
+  [
+   "Make a one-pager about my startup",
+   "describe-it-on-one-page"
+  ],
+  [
+   "Write my founder story for an accelerator application",
+   "why-you-are-the-right-founder"
+  ],
+  [
+   "Do a SWOT analysis of my cafe",
+   "strengths-weaknesses-opportunities-threats"
+  ],
+  [
+   "Which of these names fits my shop?",
+   "business-name-fit"
+  ],
+  [
+   "Should I buy a second delivery van?",
+   "business-investment-advisor"
+  ],
+  [
+   "I am a founder and I am burning out",
+   "founder-coach"
+  ],
+  [
+   "Ask me hard questions about demand for my startup",
+   "office-hours"
+  ]
+ ]
+}

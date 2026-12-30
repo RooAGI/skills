@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "move-to-a-new-country",
+  "description": "Papers, housing, schools and first weeks. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/move-to-a-new-country/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "move-to-a-new-country:get-your-visa-papers-ready",
+    "move-to-a-new-country:practice-for-a-visa-interview",
+    "move-to-a-new-country:plan-the-move",
+    "move-to-a-new-country:first-weeks-after-you-arrive",
+    "move-to-a-new-country:use-the-health-system",
+    "move-to-a-new-country:build-credit-in-a-new-country",
+    "move-to-a-new-country:where-do-you-owe-tax",
+    "move-to-a-new-country:use-your-degree-or-license-abroad",
+    "move-to-a-new-country:write-a-cv-for-another-country",
+    "move-to-a-new-country:understand-an-official-form",
+    "move-to-a-new-country:learn-the-language",
+    "move-to-a-new-country:live-between-two-cultures"
+  ],
+  "tags": [
+    "skills",
+    "move-to-a-new-country"
+  ]
+}

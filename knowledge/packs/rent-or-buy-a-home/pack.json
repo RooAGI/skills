@@ -1,0 +1,28 @@
+{
+  "format": "membrick-pack/1",
+  "name": "rent-or-buy-a-home",
+  "description": "Leases, inspections, mortgages and moving. 11 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/rent-or-buy-a-home/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 11,
+  "sequence": [
+    "rent-or-buy-a-home:apply-for-a-rental",
+    "rent-or-buy-a-home:understand-your-lease",
+    "rent-or-buy-a-home:know-your-rights-as-a-renter",
+    "rent-or-buy-a-home:answer-a-rent-increase",
+    "rent-or-buy-a-home:understand-a-home-inspection",
+    "rent-or-buy-a-home:write-to-the-seller",
+    "rent-or-buy-a-home:check-your-closing-costs",
+    "rent-or-buy-a-home:appeal-your-property-tax",
+    "rent-or-buy-a-home:answer-a-notice-from-your-hoa",
+    "rent-or-buy-a-home:check-a-builder-s-quote",
+    "rent-or-buy-a-home:check-a-moving-company-s-quote"
+  ],
+  "tags": [
+    "skills",
+    "rent-or-buy-a-home"
+  ]
+}

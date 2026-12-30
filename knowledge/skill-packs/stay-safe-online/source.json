@@ -1,0 +1,186 @@
+{
+ "name": "Stay safe online",
+ "about": "Passwords, scams and stolen accounts",
+ "topic": "Everyday life",
+ "lists": [
+  "stay-safe"
+ ],
+ "ask": "Is this message a scam?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "is-this-message-a-scam",
+   "name": "Is this message a scam?",
+   "when": "You got a strange text, email, call or message and want to know if it is a scam or phishing.",
+   "asks": [
+    "Is this a scam?",
+    "Decode this suspicious text.",
+    "My 'bank' just called me.",
+    "My parent got a weird message."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/scam-message-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "is-this-online-shop-real",
+   "name": "Is this online shop real?",
+   "when": "You want to check a website or seller before you pay, or you already paid.",
+   "asks": [
+    "Is this website legit? The prices seem too good.",
+    "I found a store through an Instagram ad — is it a scam?",
+    "Should I buy from this site? They only take bank transfer.",
+    "How do I check an online seller before I pay?",
+    "I paid a site that now looks fake — can I get my money back?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/safe-online-shopping",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "set-up-strong-passwords",
+   "name": "Set up strong passwords",
+   "when": "You use the same password everywhere, or want a password manager and two-step login (2FA).",
+   "asks": [
+    "Help me set up better password security — I reuse the same one everywhere.",
+    "How do I set up a password manager?",
+    "Walk me through enabling 2FA on my important accounts.",
+    "Which is safer, SMS codes or an authenticator app?",
+    "I want to secure my accounts without locking myself out."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/password-and-2fa-setup",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-back-into-a-locked-or-hacked-account",
+   "name": "Get back into a locked or hacked account",
+   "when": "You are locked out, or someone took over your email, bank or social account.",
+   "asks": [
+    "I'm locked out of my email and lost my 2FA — how do I get back in?",
+    "My Instagram got hacked, help me recover it.",
+    "Someone changed my account's password and recovery email.",
+    "I forgot my password and don't have my authenticator anymore.",
+    "Got back into my account — how do I make sure they can't return?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/account-recovery-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "your-data-was-leaked",
+   "name": "Your data was leaked",
+   "when": "You got a letter or email saying your data was in a breach.",
+   "asks": [
+    "My data was in a breach what do I do.",
+    "I got a breach notification letter.",
+    "My SSN/ID number leaked.",
+    "Should I freeze my credit?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/data-breach-response",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "someone-stole-your-identity",
+   "name": "Someone stole your identity",
+   "when": "Someone opened an account, took a loan or paid for things in your name.",
+   "asks": [
+    "Someone opened a credit card in my name — what do I do?",
+    "I think my identity's been stolen, help me recover.",
+    "There are fraudulent charges and a loan I never took out.",
+    "My details were used to file something fraudulently — where do I start?",
+    "How do I dispute accounts opened by an identity thief?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/identity-theft-recovery",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "back-up-your-photos-and-files",
+   "name": "Back up your photos and files",
+   "when": "You do not want to lose your photos and files if your phone or computer breaks.",
+   "asks": [
+    "How should I back up my photos and files properly?",
+    "Set me up a backup system for my laptop and phone.",
+    "I don't want to lose my photos if my phone dies — what do I do?",
+    "Is my current backup actually safe from ransomware?",
+    "What's the 3-2-1 backup rule and how do I set it up?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/backup-strategy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "what-am-i-agreeing-to",
+   "name": "What am I agreeing to?",
+   "when": "You want terms of service or a privacy policy explained before you click accept.",
+   "asks": [
+    "Decode this privacy policy.",
+    "Is this ToS bad?",
+    "Should I click accept?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/tos-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Is this message a scam?",
+   "is-this-message-a-scam"
+  ],
+  [
+   "My bank called and wants me to move my money",
+   "is-this-message-a-scam"
+  ],
+  [
+   "Is this website legit?",
+   "is-this-online-shop-real"
+  ],
+  [
+   "I use the same password everywhere",
+   "set-up-strong-passwords"
+  ],
+  [
+   "My Instagram was hacked",
+   "get-back-into-a-locked-or-hacked-account"
+  ],
+  [
+   "My data was in a breach. What do I do?",
+   "your-data-was-leaked"
+  ],
+  [
+   "Someone opened a credit card in my name",
+   "someone-stole-your-identity"
+  ],
+  [
+   "How should I back up my photos?",
+   "back-up-your-photos-and-files"
+  ],
+  [
+   "Explain this privacy policy",
+   "what-am-i-agreeing-to"
+  ],
+  [
+   "I paid an online shop that looks fake",
+   "is-this-online-shop-real"
+  ]
+ ]
+}

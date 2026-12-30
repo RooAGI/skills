@@ -1,0 +1,31 @@
+{
+  "format": "membrick-pack/1",
+  "name": "grow-your-career",
+  "description": "Raises, promotions, new directions and layoffs. 14 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/grow-your-career/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 14,
+  "sequence": [
+    "grow-your-career:ask-for-a-raise",
+    "grow-your-career:negotiate-a-job-offer",
+    "grow-your-career:keep-a-list-of-your-wins",
+    "grow-your-career:write-your-self-review",
+    "grow-your-career:see-what-the-next-level-needs",
+    "grow-your-career:make-the-case-for-a-promotion",
+    "grow-your-career:change-careers",
+    "grow-your-career:meet-people-without-working-the-room",
+    "grow-your-career:your-first-90-days-as-a-manager",
+    "grow-your-career:write-a-resignation-letter",
+    "grow-your-career:should-you-take-the-counteroffer",
+    "grow-your-career:hand-over-your-work-before-you-leave",
+    "grow-your-career:what-to-do-after-a-layoff",
+    "grow-your-career:write-a-reference-letter"
+  ],
+  "tags": [
+    "skills",
+    "grow-your-career"
+  ]
+}

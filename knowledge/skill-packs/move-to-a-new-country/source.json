@@ -1,0 +1,242 @@
+{
+ "name": "Move to a new country",
+ "about": "Papers, housing, schools and first weeks",
+ "topic": "Everyday life",
+ "lists": [],
+ "ask": "What do I need to do after I arrive?",
+ "version": "1.0.0",
+ "care": "This is general information, not legal advice. Laws differ between countries and states, so check the local rules, and ask a lawyer about anything important.",
+ "skills": [
+  {
+   "id": "get-your-visa-papers-ready",
+   "name": "Get your visa papers ready",
+   "when": "You are applying for a visa, work permit or residency and need to gather documents.",
+   "asks": [
+    "Build a document checklist for my work visa application.",
+    "Help me organise the paperwork for a green card.",
+    "What do I need to gather for this residency application, and in what order?",
+    "Prepare my immigration documents and flag the common rejection mistakes."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/immigration-document-checklist",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "practice-for-a-visa-interview",
+   "name": "Practice for a visa interview",
+   "when": "You have an interview at an embassy or consulate.",
+   "asks": [
+    "Prep me for my visa interview.",
+    "Simulate the consular interview.",
+    "Why might my visa be denied?",
+    "Practice my student visa questions."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/the-visa-interview",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-the-move",
+   "name": "Plan the move",
+   "when": "You are moving home, in the same city or to another country, and want everything in the right order.",
+   "asks": [
+    "Help me plan my move.",
+    "I'm moving in six weeks what do I do.",
+    "Move to another country logistics."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/relocation-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "first-weeks-after-you-arrive",
+   "name": "First weeks after you arrive",
+   "when": "You just arrived and need to know what to do first: registration, tax number, bank, phone and address.",
+   "asks": [
+    "I just moved to a new country.",
+    "What do I do first after arriving?",
+    "I can't open a bank account without an address but can't rent without a bank."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/arrival-setup",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "use-the-health-system",
+   "name": "Use the health system",
+   "when": "You moved and want to see a doctor or know if you need health insurance.",
+   "asks": [
+    "I just moved and need to see a doctor."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/healthcare-system-primer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "build-credit-in-a-new-country",
+   "name": "Build credit in a new country",
+   "when": "You have no credit history in your new country and get rejected for cards, loans or rentals.",
+   "asks": [
+    "Build credit as a newcomer/immigrant.",
+    "Why was I rejected with a great score back home?",
+    "How do I get a credit card/loan as a new arrival?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/credit-from-scratch",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "where-do-you-owe-tax",
+   "name": "Where do you owe tax?",
+   "when": "You moved between countries and wonder where you pay tax.",
+   "asks": [
+    "Do I pay tax in two countries?",
+    "What about tax?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/tax-residency-primer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "use-your-degree-or-license-abroad",
+   "name": "Use your degree or license abroad",
+   "when": "You want your foreign degree, qualification or professional license accepted.",
+   "asks": [
+    "Get my degree recognised abroad.",
+    "Is my foreign license valid here?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/credential-recognition",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-cv-for-another-country",
+   "name": "Write a CV for another country",
+   "when": "You are applying for a job in another country and need the right resume format.",
+   "asks": [
+    "Convert my US resume into a UK CV.",
+    "What should a German Lebenslauf look like? Do I need a photo?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/country-cv-format",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "understand-an-official-form",
+   "name": "Understand an official form",
+   "when": "You have a tax, benefits, immigration or other official form and do not know what to put in each box.",
+   "asks": [
+    "I got a P45 from my old job, what do I do with it?",
+    "Help me fill in a W-4, I don't understand the dependants part",
+    "What is Form 16 and why does my employer give it to me?",
+    "I photographed this benefits form, can you explain each box?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/form-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "learn-the-language",
+   "name": "Learn the language",
+   "when": "You want a realistic plan to learn a new language.",
+   "asks": [
+    "Help me learn Spanish for a trip in three months.",
+    "Make me a plan to get conversational in French.",
+    "I keep doing language apps but can't actually speak — help.",
+    "How do I study Japanese efficiently for work?",
+    "Realistic plan to learn a language from scratch."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/language-learning-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "live-between-two-cultures",
+   "name": "Live between two cultures",
+   "when": "Your family and your partner, or your old and new home, expect different things from you.",
+   "asks": [
+    "My partner doesn't understand my family.",
+    "I'm caught between two cultures.",
+    "Help me explain this to my parents.",
+    "Is a first/second-gen immigrant?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/two-worlds-translator",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "What do I need to do after I arrive?",
+   "first-weeks-after-you-arrive"
+  ],
+  [
+   "Which documents do I need for my work visa?",
+   "get-your-visa-papers-ready"
+  ],
+  [
+   "Prepare me for my visa interview at the embassy",
+   "practice-for-a-visa-interview"
+  ],
+  [
+   "We are moving in six weeks. What do I do first?",
+   "plan-the-move"
+  ],
+  [
+   "I just moved here. How do I register with a doctor?",
+   "use-the-health-system"
+  ],
+  [
+   "I have no credit history here",
+   "build-credit-in-a-new-country"
+  ],
+  [
+   "Do I pay tax in two countries?",
+   "where-do-you-owe-tax"
+  ],
+  [
+   "Can I work as a nurse here with my foreign license?",
+   "use-your-degree-or-license-abroad"
+  ],
+  [
+   "Does a German CV need a photo?",
+   "write-a-cv-for-another-country"
+  ],
+  [
+   "What do I write in this box on the form?",
+   "understand-an-official-form"
+  ],
+  [
+   "How do I learn Dutch before we move?",
+   "learn-the-language"
+  ],
+  [
+   "My partner does not understand my parents",
+   "live-between-two-cultures"
+  ]
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "name": "Get your money back",
+ "about": "Complaints, refunds, disputes and lower bills",
+ "topic": "Everyday life",
+ "lists": [],
+ "ask": "How do I get a refund for this?",
+ "version": "1.0.0",
+ "care": "This is general information, not legal advice. Laws differ between countries and states, so check the local rules, and ask a lawyer about anything important.",
+ "skills": [
+  {
+   "id": "complain-and-ask-for-a-refund",
+   "name": "Complain and ask for a refund",
+   "when": "A product or service let you down and you want a refund, replacement or apology.",
+   "asks": [
+    "Write a complaint letter.",
+    "Escalate poor service.",
+    "Demand a refund/replacement."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/complaint-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "dispute-a-wrong-charge",
+   "name": "Dispute a wrong charge",
+   "when": "There is a wrong charge, bill or credit report entry and you want it corrected.",
+   "asks": [
+    "Dispute a credit-card charge.",
+    "Contest a bill.",
+    "Challenge a credit-report error."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/dispute-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "lower-a-bill",
+   "name": "Lower a bill",
+   "when": "Your internet, phone, insurance or gym bill went up and you want to pay less.",
+   "asks": [
+    "My internet bill jumped from £35 to £52 — help me get it back down.",
+    "How do I negotiate my phone bill? I've been with them six years.",
+    "Write me a script to lower my insurance renewal.",
+    "The gym keeps raising prices — what do I actually say to get a discount?",
+    "My cable promo ended and the bill doubled. Can you help me call and fix it?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/lower-my-bill",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-a-bank-fee-refunded",
+   "name": "Get a bank fee refunded",
+   "when": "Your bank charged an overdraft, late or monthly fee and you want it back.",
+   "asks": [
+    "The bank hit me with a $35 overdraft fee — how do I get it refunded?",
+    "Can I get a late fee waived? First time it's happened.",
+    "They charged me a monthly maintenance fee I didn't know about.",
+    "Write me a message to ask the bank to reverse a charge.",
+    "I keep getting overdraft fees — how do I stop them for good?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/bank-fee-refund",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "claim-for-a-delayed-or-cancelled-flight",
+   "name": "Claim for a delayed or cancelled flight",
+   "when": "Your flight was late, cancelled or overbooked and you want to know if you are owed money.",
+   "asks": [
+    "My flight from Paris landed 4 hours late — am I owed EU261 compensation?",
+    "Airline cancelled my flight with one day's notice. What can I claim?",
+    "I got bumped off an overbooked flight — write me the claim.",
+    "Missed my connection because the first leg was delayed. Am I entitled to anything?",
+    "They blamed 'operational reasons' for a 5-hour delay — does that count?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/flight-delay-compensation",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "ask-for-a-price-match",
+   "name": "Ask for a price match",
+   "when": "You found it cheaper somewhere else, or the price dropped after you bought it.",
+   "asks": [
+    "I bought a TV last week and it just dropped $150 — can I get the difference back?",
+    "Competitor has the same headphones $30 cheaper. Write me a price-match request.",
+    "Does this store do price adjustments, and am I still in the window?",
+    "The price fell right after I ordered — what do I say to get it refunded?",
+    "They won't match a marketplace seller — what are my options?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/price-match-request",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-a-medical-bill",
+   "name": "Check a medical bill",
+   "when": "A hospital or doctor sent a big bill and you want to know what is wrong or can be reduced.",
+   "asks": [
+    "Why is my medical bill so high?",
+    "Decode my hospital bill.",
+    "What is this EOB saying?",
+    "Can I negotiate this bill?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/medical-bill-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "answer-a-debt-collector",
+   "name": "Answer a debt collector",
+   "when": "A debt collector contacted you and you want to know your rights and what to write.",
+   "asks": [
+    "A debt collector is calling about a debt I don't recognize — what do I do?",
+    "How do I make a collection agency prove I owe this?",
+    "I got a collections letter for an old debt — should I pay it?",
+    "Can debt collectors call me at work / threaten me?",
+    "Write me a debt validation letter."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/debt-collector-response",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "claim-from-a-class-action",
+   "name": "Claim from a class action",
+   "when": "You heard you may be owed money from a settlement and want to check and claim.",
+   "asks": [
+    "I got an email saying I'm owed money from a settlement — is it real?",
+    "Was I part of that data-breach settlement, and how do I claim?",
+    "How do I file a class-action claim before the deadline?",
+    "I heard about a refund program for a company I used — do I qualify?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/class-action-claim-finder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "How do I get a refund for this?",
+   "complain-and-ask-for-a-refund"
+  ],
+  [
+   "There is a charge on my card I did not make",
+   "dispute-a-wrong-charge"
+  ],
+  [
+   "My internet bill went up. How do I get it down?",
+   "lower-a-bill"
+  ],
+  [
+   "The bank charged me an overdraft fee",
+   "get-a-bank-fee-refunded"
+  ],
+  [
+   "My flight landed five hours late. Am I owed money?",
+   "claim-for-a-delayed-or-cancelled-flight"
+  ],
+  [
+   "It got cheaper the week after I bought it",
+   "ask-for-a-price-match"
+  ],
+  [
+   "Why is my hospital bill so high?",
+   "check-a-medical-bill"
+  ],
+  [
+   "A debt collector is calling me",
+   "answer-a-debt-collector"
+  ],
+  [
+   "Is this settlement email real, and can I claim?",
+   "claim-from-a-class-action"
+  ],
+  [
+   "Write a complaint about a broken washing machine",
+   "complain-and-ask-for-a-refund"
+  ]
+ ]
+}

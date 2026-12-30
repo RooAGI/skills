@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "find-the-right-words",
+  "description": "Apologies, condolences, speeches and hard conversations. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/find-the-right-words/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "find-the-right-words:say-sorry-or-ask-a-friend-for-money-back",
+    "find-the-right-words:have-a-hard-conversation",
+    "find-the-right-words:write-a-condolence-message",
+    "find-the-right-words:support-a-friend-in-a-crisis",
+    "find-the-right-words:write-a-eulogy",
+    "find-the-right-words:write-a-wedding-speech",
+    "find-the-right-words:write-a-love-letter",
+    "find-the-right-words:write-a-letter-to-be-read-later",
+    "find-the-right-words:sort-out-a-problem-with-a-neighbor",
+    "find-the-right-words:reply-in-the-same-tone"
+  ],
+  "tags": [
+    "skills",
+    "find-the-right-words"
+  ]
+}

@@ -19,7 +19,7 @@ Prepare, run and follow up on meetings.
 
 ## How-tos
 
-- [Meeting action items](references/meeting-action-items.md): You have meeting notes or a transcript and want decisions, tasks, owners and a follow-up message.
+- [Meeting action items](references/meeting-action-items.md): You have meeting notes or a transcript and want to know what you decided, who does what by when, and a follow-up message.
 - [Meeting coach](references/meeting-analyzer.md): You want to know how you come across in meetings: do you interrupt people, talk too much or avoid conflict?
 - [Does this meeting need to happen?](references/does-this-meeting-need-to-happen.md): You want a short agenda, or a polite way to cancel a meeting that has none.
 - [Prepare for a one-on-one](references/prepare-for-a-one-on-one.md): You have a 1:1 with your manager or someone on your team.

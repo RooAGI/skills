@@ -1,0 +1,21 @@
+{
+  "format": "membrick-pack/1",
+  "name": "plan-a-trip",
+  "description": "Itineraries, group trips and problems on the way. 4 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/plan-a-trip/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 4,
+  "sequence": [
+    "plan-a-trip:plan-a-trip-day-by-day",
+    "plan-a-trip:plan-a-trip-with-friends",
+    "plan-a-trip:plan-an-accessible-trip",
+    "plan-a-trip:prepare-a-business-trip"
+  ],
+  "tags": [
+    "skills",
+    "plan-a-trip"
+  ]
+}

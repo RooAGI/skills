@@ -1,0 +1,28 @@
+{
+  "format": "membrick-pack/1",
+  "name": "start-a-business",
+  "description": "Test an idea, name it and plan the first steps. 11 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/start-a-business/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 11,
+  "sequence": [
+    "start-a-business:office-hours",
+    "start-a-business:founder-coach",
+    "start-a-business:business-name-fit",
+    "start-a-business:business-investment-advisor",
+    "start-a-business:is-my-business-idea-any-good",
+    "start-a-business:plan-the-business-on-one-page",
+    "start-a-business:how-big-is-the-market",
+    "start-a-business:decide-what-to-build-first",
+    "start-a-business:describe-it-on-one-page",
+    "start-a-business:why-you-are-the-right-founder",
+    "start-a-business:strengths-weaknesses-opportunities-threats"
+  ],
+  "tags": [
+    "skills",
+    "start-a-business"
+  ]
+}

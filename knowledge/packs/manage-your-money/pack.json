@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "manage-your-money",
+  "description": "Budget, save, pay off debt and plan big purchases. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/manage-your-money/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "manage-your-money:what-to-do-with-your-money-first",
+    "manage-your-money:make-a-monthly-budget",
+    "manage-your-money:pay-off-your-debts",
+    "manage-your-money:save-for-something",
+    "manage-your-money:yearly-money-checkup",
+    "manage-your-money:how-small-amounts-grow",
+    "manage-your-money:understand-your-401-k",
+    "manage-your-money:what-are-my-job-benefits-worth",
+    "manage-your-money:when-to-buy-something-big",
+    "manage-your-money:buy-a-car-for-a-fair-price"
+  ],
+  "tags": [
+    "skills",
+    "manage-your-money"
+  ]
+}

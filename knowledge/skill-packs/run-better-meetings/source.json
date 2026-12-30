@@ -5,13 +5,13 @@
  "lists": [
   "meetings"
  ],
- "ask": "What did we decide, and who does what?",
+ "ask": "Here are my meeting notes. What did we decide, and who does what?",
  "version": "1.0.0",
  "skills": [
   {
    "id": "meeting-action-items",
    "guide": true,
-   "when": "You have meeting notes or a transcript and want decisions, tasks, owners and a follow-up message."
+   "when": "You have meeting notes or a transcript and want to know what you decided, who does what by when, and a follow-up message."
   },
   {
    "id": "meeting-analyzer",
@@ -105,7 +105,7 @@
  ],
  "questions": [
   [
-   "What did we decide, and who does what?",
+   "Here are my meeting notes. What did we decide, and who does what?",
    "meeting-action-items"
   ],
   [

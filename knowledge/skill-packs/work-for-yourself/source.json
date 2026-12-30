@@ -1,0 +1,238 @@
+{
+ "name": "Work for yourself",
+ "about": "Quotes, contracts, difficult clients and late payments",
+ "topic": "Business",
+ "lists": [],
+ "ask": "What should I charge?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "work-out-your-rate",
+   "name": "Work out your rate",
+   "when": "You are a freelancer or consultant and do not know what to charge per hour or day.",
+   "asks": [
+    "Set freelance/consulting rates.",
+    "Build a rate card.",
+    "Decide what to charge.",
+    "Move off hourly billing."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/rate-card",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "package-and-price-your-services",
+   "name": "Package and price your services",
+   "when": "You know your rate and want fixed prices, packages or a retainer, and the words to say it.",
+   "asks": [
+    "How should I price my freelance services?",
+    "Build my pricing packages.",
+    "Hourly, day rate or retainer?",
+    "Help me quote without flinching."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/pricing-your-services",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "is-this-client-a-red-flag",
+   "name": "Is this client a red flag?",
+   "when": "A new client feels off and you wonder whether to take the project.",
+   "asks": [
+    "Is this client a red flag? They're haggling before we've even started.",
+    "Should I take this project? Something feels off about the client.",
+    "How do I screen out bad clients?",
+    "This prospect can't tell me what they want — should I be worried?",
+    "Help me decline a client politely."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/client-red-flags",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-proposal-that-wins-the-client",
+   "name": "Write a proposal that wins the client",
+   "when": "A client asked for a proposal or quote for a project.",
+   "asks": [
+    "Write a consulting proposal.",
+    "Write a project proposal for this client.",
+    "Pitch this engagement.",
+    "Respond to an RFP."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/consulting-proposal",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-down-what-the-project-includes",
+   "name": "Write down what the project includes",
+   "when": "You want a scope of work so there is no argument about what is included.",
+   "asks": [
+    "Write a SOW.",
+    "Write the scope of work for this project.",
+    "Turn what we agreed into a project agreement.",
+    "Stop this project creeping in scope."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/statement-of-work",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-your-first-client-contract",
+   "name": "Write your first client contract",
+   "when": "A client wants to start and you need a simple agreement.",
+   "asks": [
+    "Write my first client contract.",
+    "What should a freelance agreement include?",
+    "My client wants to start without a contract.",
+    "Review this simple services agreement."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/first-client-contract",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "start-a-new-client-well",
+   "name": "Start a new client well",
+   "when": "A client said yes and you want a welcome message, a list of what you need and a kickoff meeting.",
+   "asks": [
+    "Help me create a client onboarding process.",
+    "Build me a welcome packet and kickoff flow for new clients.",
+    "What should I gather from a new client before starting?",
+    "My projects start chaotically — help me onboard clients better.",
+    "Give me a kickoff meeting agenda for a new client project."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/client-onboarding-kit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "when-a-client-keeps-asking-for-more",
+   "name": "When a client keeps asking for more",
+   "when": "Your client adds extra requests that you did not agree to.",
+   "asks": [
+    "My client keeps adding requests.",
+    "Is this scope creep?",
+    "How do I say that's out of scope nicely?",
+    "Write a change order email."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/scope-creep-response",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-an-invoice",
+   "name": "Write an invoice",
+   "when": "You need to bill a client.",
+   "asks": [
+    "Write an invoice.",
+    "Create a bill.",
+    "Draft a freelance/contractor invoice.",
+    "Set up an invoice template."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/invoice-generator",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-a-late-invoice-paid",
+   "name": "Get a late invoice paid",
+   "when": "A client has not paid you.",
+   "asks": [
+    "A client is 3 weeks late on a £2,000 invoice — write me the reminders.",
+    "How do I chase an unpaid invoice without losing the client?",
+    "They keep promising to pay and don't. What's my next message?",
+    "Invoice is 45 days overdue and they've gone silent — what now?",
+    "Write a firm final notice before I take this to small claims."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/late-invoice-chaser",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "set-money-aside-for-tax",
+   "name": "Set money aside for tax",
+   "when": "You are self-employed or have side income and want to be ready for the tax bill.",
+   "asks": [
+    "How do taxes work for my side income?",
+    "How much should I set aside?",
+    "What are estimated quarterly payments?",
+    "Set up my freelance tax system."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/quarterly-tax-rhythm",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "What should I charge per day as a freelancer?",
+   "work-out-your-rate"
+  ],
+  [
+   "Hourly or fixed price?",
+   [
+    "package-and-price-your-services",
+    "work-out-your-rate"
+   ]
+  ],
+  [
+   "This client haggles before we even start",
+   "is-this-client-a-red-flag"
+  ],
+  [
+   "Write a proposal for this client",
+   "write-a-proposal-that-wins-the-client"
+  ],
+  [
+   "What should my freelance contract say?",
+   "write-your-first-client-contract"
+  ],
+  [
+   "My client keeps adding requests",
+   "when-a-client-keeps-asking-for-more"
+  ],
+  [
+   "Write an invoice for 2,000 dollars",
+   "write-an-invoice"
+  ],
+  [
+   "My client has not paid me for three weeks",
+   "get-a-late-invoice-paid"
+  ],
+  [
+   "How much of my income do I save for tax?",
+   "set-money-aside-for-tax"
+  ],
+  [
+   "Kickoff meeting agenda for a new client",
+   "start-a-new-client-well"
+  ],
+  [
+   "Write a scope of work",
+   "write-down-what-the-project-includes"
+  ]
+ ]
+}

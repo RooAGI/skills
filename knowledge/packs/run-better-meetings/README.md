@@ -1,6 +1,6 @@
 # Run better meetings
 
-Prepare, run and follow up on meetings. Then ask: *What did we decide, and who does what?*
+Prepare, run and follow up on meetings. Then ask: *Here are my meeting notes. What did we decide, and who does what?*
 
 ## What's inside, and who wrote it
 

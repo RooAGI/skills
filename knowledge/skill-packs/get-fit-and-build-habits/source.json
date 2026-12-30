@@ -1,0 +1,193 @@
+{
+ "name": "Get fit and build habits",
+ "about": "Exercise, sleep and routines that last",
+ "topic": "Everyday life",
+ "lists": [
+  "habits"
+ ],
+ "ask": "Help me start running",
+ "version": "1.0.0",
+ "care": "This is general information, not medical advice. Ask a doctor or pharmacist about your own situation, and call emergency services in an emergency.",
+ "books": [
+  "franklin"
+ ],
+ "skills": [
+  {
+   "id": "start-running",
+   "name": "Start running",
+   "when": "You are a beginner and want to run your first mile, 5K or 10K.",
+   "asks": [
+    "I want to go from couch to 5K — build me a plan.",
+    "Help me start running, I can barely jog a minute.",
+    "Train me for a 10K in 12 weeks.",
+    "Beginner running plan, 3 days a week, bad knees.",
+    "I want to run a nonstop mile — where do I start?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/couch-to-goal-runner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "work-out-at-home",
+   "name": "Work out at home",
+   "when": "You want a weekly workout plan for home with the equipment you have.",
+   "asks": [
+    "Build me a home workout — dumbbells only, 3 days a week, 30 minutes.",
+    "I want to build muscle at home with just bodyweight.",
+    "Make me a beginner exercise routine, no equipment.",
+    "Upper/lower split I can do at home with bands and a bench.",
+    "Full-body workout plan, 20 minutes, bad knees."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/home-workout-builder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "stretch-what-feels-tight",
+   "name": "Stretch what feels tight",
+   "when": "Your back, hips, neck or legs feel stiff and you want a short routine.",
+   "asks": [
+    "My hips are so tight from sitting all day — give me stretches.",
+    "Post-run routine for tight hamstrings and calves.",
+    "Mobility warm-up before I lift.",
+    "My neck and shoulders are stiff — a quick daily routine.",
+    "Lower-back tightness stretches I can do in the morning."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/stretching-routine",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "sleep-better",
+   "name": "Sleep better",
+   "when": "You cannot fall asleep, wake up at night or wake up tired.",
+   "asks": [
+    "I can't fall asleep at night — help me fix my sleep.",
+    "I keep waking up at 3am and can't get back to sleep.",
+    "Build me a bedtime routine.",
+    "My sleep schedule is a mess, how do I reset it?",
+    "I sleep 8 hours but still feel exhausted — what should I check?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sleep-reset-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "build-a-habit-that-lasts",
+   "name": "Build a habit that lasts",
+   "when": "You want to start a habit, or keep giving up on one.",
+   "asks": [
+    "Help me build a daily reading habit — I always quit after a week.",
+    "I want to start flossing and actually stick to it.",
+    "How do I make working out a real habit?",
+    "I keep failing to meditate. Design it so it sticks.",
+    "Help me break the habit of checking my phone first thing."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/habit-builder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "spend-less-time-on-your-phone",
+   "name": "Spend less time on your phone",
+   "when": "Your screen time is too high and you want your attention back.",
+   "asks": [
+    "My screen time is 7 hours.",
+    "I want a dumbphone.",
+    "I can't read books anymore.",
+    "My attention span is gone."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/attention-reset",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "start-a-journal",
+   "name": "Start a journal",
+   "when": "You want to write a journal and do not know what to write about.",
+   "asks": [
+    "Give me journaling prompts to help me decide about a job offer.",
+    "I want to start journaling but never know what to write.",
+    "Prompts for processing a breakup.",
+    "Morning journaling prompts for motivation and goals.",
+    "Help me reflect on a stressful week."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/journaling-prompts",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "recover-from-burnout",
+   "name": "Recover from burnout",
+   "when": "You are exhausted by work, dread it, and rest does not help.",
+   "asks": [
+    "I'm completely burnt out at work — help me recover.",
+    "I dread every workday and I'm exhausted all the time.",
+    "How do I recover from burnout without quitting?",
+    "What do I even say to my manager about my workload?",
+    "I rested but the burnout came right back — what am I missing?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/burnout-recovery-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Help me start running",
+   "start-running"
+  ],
+  [
+   "Make me a workout with two dumbbells",
+   "work-out-at-home"
+  ],
+  [
+   "My lower back is tight in the morning",
+   "stretch-what-feels-tight"
+  ],
+  [
+   "I keep waking up at 3am",
+   "sleep-better"
+  ],
+  [
+   "I always quit new habits after a week",
+   "build-a-habit-that-lasts"
+  ],
+  [
+   "My screen time is seven hours a day",
+   "spend-less-time-on-your-phone"
+  ],
+  [
+   "What should I write in my journal?",
+   "start-a-journal"
+  ],
+  [
+   "I am burned out at work",
+   "recover-from-burnout"
+  ],
+  [
+   "Build me a bedtime routine",
+   "sleep-better"
+  ],
+  [
+   "Train me for a 10K in 12 weeks",
+   "start-running"
+  ]
+ ]
+}

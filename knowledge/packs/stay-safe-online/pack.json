@@ -1,0 +1,25 @@
+{
+  "format": "membrick-pack/1",
+  "name": "stay-safe-online",
+  "description": "Passwords, scams and stolen accounts. 8 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/stay-safe-online/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 8,
+  "sequence": [
+    "stay-safe-online:is-this-message-a-scam",
+    "stay-safe-online:is-this-online-shop-real",
+    "stay-safe-online:set-up-strong-passwords",
+    "stay-safe-online:get-back-into-a-locked-or-hacked-account",
+    "stay-safe-online:your-data-was-leaked",
+    "stay-safe-online:someone-stole-your-identity",
+    "stay-safe-online:back-up-your-photos-and-files",
+    "stay-safe-online:what-am-i-agreeing-to"
+  ],
+  "tags": [
+    "skills",
+    "stay-safe-online"
+  ]
+}

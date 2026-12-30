@@ -1,0 +1,25 @@
+{
+  "format": "membrick-pack/1",
+  "name": "help-your-child-at-school",
+  "description": "School choice, meetings, homework and online safety. 8 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/help-your-child-at-school/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 8,
+  "sequence": [
+    "help-your-child-at-school:prepare-for-a-parent-teacher-meeting",
+    "help-your-child-at-school:choose-a-school",
+    "help-your-child-at-school:choose-childcare",
+    "help-your-child-at-school:appeal-a-school-place",
+    "help-your-child-at-school:get-support-for-special-needs-iep-or-504",
+    "help-your-child-at-school:start-school-in-a-new-country",
+    "help-your-child-at-school:keep-your-child-safe-online",
+    "help-your-child-at-school:write-to-your-co-parent"
+  ],
+  "tags": [
+    "skills",
+    "help-your-child-at-school"
+  ]
+}

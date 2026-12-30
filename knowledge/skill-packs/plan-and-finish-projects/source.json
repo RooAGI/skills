@@ -1,0 +1,180 @@
+{
+ "name": "Plan and finish projects",
+ "about": "Goals, plans, priorities and status reports",
+ "topic": "Planning",
+ "lists": [
+  "project-plans"
+ ],
+ "ask": "Turn this document into a plan",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "document-to-action-items",
+   "guide": true,
+   "when": "You have a long document and want to know what you need to do."
+  },
+  {
+   "id": "weekly-review-planning",
+   "guide": true,
+   "when": "You want to look back at your week and plan the next one."
+  },
+  {
+   "id": "propose-a-change-and-get-a-yes",
+   "name": "Propose a change and get a yes",
+   "when": "You want your boss or team to approve a new tool, process, hire or project.",
+   "asks": [
+    "Write a proposal for the new tool.",
+    "How do I pitch this internally?",
+    "Structure my case for the change.",
+    "My proposals keep dying in review."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/proposal-skeleton",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "set-goals-you-can-measure",
+   "name": "Set goals you can measure",
+   "when": "You want quarterly goals (OKRs) with numbers.",
+   "asks": [
+    "Write OKRs.",
+    "Set quarterly goals.",
+    "Define key results.",
+    "Review existing OKRs."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/okr-builder",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "decide-what-to-do-first",
+   "name": "Decide what to do first",
+   "when": "You have too many ideas or tasks and need to rank them (RICE, ICE, Eisenhower and more).",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/prioritization-frameworks",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "agree-who-does-what",
+   "name": "Agree who does what",
+   "when": "Nobody knows who decides and who does the work. This makes a RACI table.",
+   "asks": [
+    "Build a RACI matrix for our product launch",
+    "Create a responsibility matrix for our new cross-functional project",
+    "Who owns what on this initiative? Help me build a RACI",
+    "Map out decision rights for our engineering and product teams"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/raci-matrix",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "start-a-project-with-another-team",
+   "name": "Start a project with another team",
+   "when": "Two teams must work together and keep getting in each other's way.",
+   "asks": [
+    "Kick off this cross-team project right.",
+    "Our two teams keep colliding.",
+    "Define how we'll work with the other team.",
+    "Set up the partnership before we start."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/collaboration-contract",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "hand-a-task-to-someone-else",
+   "name": "Hand a task to someone else",
+   "when": "You want to delegate a task and get back what you wanted.",
+   "asks": [
+    "Hand this off properly.",
+    "My delegations come back wrong.",
+    "Write a brief for this task I'm giving away.",
+    "How much detail do I give?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/delegation-brief",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "list-what-could-go-wrong",
+   "name": "List what could go wrong",
+   "when": "You want a risk register: the risks, how bad they are and who watches them.",
+   "asks": [
+    "Build a risk register for our product launch",
+    "What risks should I document for a data migration project?",
+    "Generate a risk register for our steering committee",
+    "Help me identify and score risks for our Q3 delivery plan"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/risk-register",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-project-status-report",
+   "name": "Write a project status report",
+   "when": "You must tell your boss or sponsor how the project is going.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/project-status-report",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "What do I need to do from this 20 page document?",
+   "document-to-action-items"
+  ],
+  [
+   "Plan my week",
+   "weekly-review-planning"
+  ],
+  [
+   "Convince my boss to buy a new tool",
+   "propose-a-change-and-get-a-yes"
+  ],
+  [
+   "Write goals for next quarter",
+   "set-goals-you-can-measure"
+  ],
+  [
+   "Which of these ten ideas should we do first?",
+   "decide-what-to-do-first"
+  ],
+  [
+   "Who is responsible for each task in our project?",
+   "agree-who-does-what"
+  ],
+  [
+   "Our two teams keep colliding",
+   "start-a-project-with-another-team"
+  ],
+  [
+   "Delegate this task to a colleague",
+   "hand-a-task-to-someone-else"
+  ],
+  [
+   "What could go wrong with our launch?",
+   "list-what-could-go-wrong"
+  ],
+  [
+   "Write a project update for the sponsor",
+   "write-a-project-status-report"
+  ]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "format": "membrick-pack/1",
+  "name": "tame-your-inbox",
+  "description": "Sort, answer and reduce email. 8 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/tame-your-inbox/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 8,
+  "sequence": [
+    "tame-your-inbox:get-your-inbox-under-control",
+    "tame-your-inbox:let-your-assistant-sort-your-email",
+    "tame-your-inbox:stop-newsletters-and-junk-email",
+    "tame-your-inbox:turn-an-email-into-a-to-do-list",
+    "tame-your-inbox:write-an-email-in-your-own-style",
+    "tame-your-inbox:chase-someone-who-has-not-replied",
+    "tame-your-inbox:go-away-without-coming-back-to-chaos",
+    "tame-your-inbox:make-room-in-your-calendar"
+  ],
+  "tags": [
+    "skills",
+    "tame-your-inbox"
+  ]
+}
