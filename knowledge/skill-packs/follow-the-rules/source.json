@@ -1,0 +1,194 @@
+{
+ "name": "Follow the rules",
+ "about": "Privacy, security and AI rules for small firms",
+ "topic": "Money and law",
+ "lists": [
+  "compliance"
+ ],
+ "ask": "What does GDPR mean for us?",
+ "version": "1.0.0",
+ "care": "This is general information, not legal advice. Laws differ between countries and states, so check the local rules, and ask a lawyer about anything important.",
+ "skills": [
+  {
+   "id": "write-a-privacy-policy",
+   "name": "Write a privacy policy",
+   "when": "Your website or app collects personal data and visitors need to know what you do with it.",
+   "asks": [
+    "Write a privacy policy.",
+    "Draft a data-protection notice.",
+    "Create a GDPR/CCPA-aware privacy statement."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/privacy-policy-drafter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "handle-personal-data-under-gdpr",
+   "name": "Handle personal data under GDPR",
+   "when": "You store data about people in Europe and must handle consent, deletion requests and limits.",
+   "project": "wshobson/agents",
+   "author": "wshobson",
+   "license": "MIT",
+   "url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/hr-legal-compliance/skills/gdpr-data-handling",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-compliance-checklist",
+   "name": "Make a compliance checklist",
+   "when": "You must meet a standard such as ISO 27001, HIPAA or PCI and want to know what you need and where the gaps are.",
+   "asks": [
+    "Create a GDPR compliance checklist for our SaaS",
+    "Generate a SOC 2 Type II readiness checklist",
+    "What do we need for ISO 27001 certification?",
+    "FCA compliance checklist for a fintech startup",
+    "HIPAA gap analysis for a healthtech scaleup"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/compliance-checklist",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "prepare-for-a-soc-2-audit",
+   "name": "Prepare for a SOC 2 audit",
+   "when": "A customer asks for a SOC 2 report, or the audit period has started and you want no surprises.",
+   "project": "alirezarezvani/claude-skills",
+   "author": "alirezarezvani",
+   "license": "MIT",
+   "url": "https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/compliance-os/skills/soc2-audit-prep",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "follow-employment-rules",
+   "name": "Follow employment rules",
+   "when": "You hire staff or contractors and want to avoid costly mistakes about overtime, contracts and records.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/people/skills/employment-compliance",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "set-rules-for-using-ai-at-work",
+   "name": "Set rules for using AI at work",
+   "when": "Staff use ChatGPT, Claude or Copilot and need to know what they may paste into it.",
+   "asks": [
+    "Write a company AI policy.",
+    "What are our rules for using ChatGPT and Claude at work?",
+    "Write acceptable-use rules for Copilot.",
+    "Fix an AI policy nobody reads."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/ai-usage-policy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "decide-when-to-say-you-used-ai",
+   "name": "Decide when to say you used AI",
+   "when": "You publish content or run a chatbot made with AI and wonder if you must label it.",
+   "asks": [
+    "Do we have to label AI content?",
+    "Write our AI disclosure policy.",
+    "Are we covered for the AI Act?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/ai-disclosure-policy",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-company-policy-people-follow",
+   "name": "Write a company policy people follow",
+   "when": "People keep asking what is allowed, for example about remote work, and you want one clear page of rules.",
+   "asks": [
+    "Write our expense/remote-work/AI-use/security policy.",
+    "Turn this incident into a policy.",
+    "Our policy doc is unreadable."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/policy-drafter",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-if-your-ads-could-get-you-in-trouble",
+   "name": "Check if your ads could get you in trouble",
+   "when": "You want to say you are the best, the fastest or number one in an ad or on your website, and wonder if you can prove it.",
+   "asks": [
+    "Check my marketing claims.",
+    "Read this like a regulator.",
+    "Audit my landing page for claim risk.",
+    "Is this ad compliant?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/regulator-eyes",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-your-green-claims",
+   "name": "Check your green claims",
+   "when": "You say a product is sustainable, eco-friendly or carbon neutral and want to be able to prove it.",
+   "asks": [
+    "Review sustainability claims.",
+    "Check marketing copy for greenwash.",
+    "Audit environmental claims on a website."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/greenwashing-self-audit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Do I need a privacy policy for my website?",
+   "write-a-privacy-policy"
+  ],
+  [
+   "A user in Germany wants all personal data deleted",
+   "handle-personal-data-under-gdpr"
+  ],
+  [
+   "What do we need for ISO 27001?",
+   "make-a-compliance-checklist"
+  ],
+  [
+   "A big customer wants a SOC 2 report",
+   "prepare-for-a-soc-2-audit"
+  ],
+  [
+   "Is this person a contractor or an employee?",
+   "follow-employment-rules"
+  ],
+  [
+   "Can staff paste customer emails into ChatGPT?",
+   "set-rules-for-using-ai-at-work"
+  ],
+  [
+   "Must we label images made with AI?",
+   "decide-when-to-say-you-used-ai"
+  ],
+  [
+   "Write a remote work policy",
+   "write-a-company-policy-people-follow"
+  ],
+  [
+   "Can we say our product is the number one in this ad?",
+   "check-if-your-ads-could-get-you-in-trouble"
+  ],
+  [
+   "Can we call our packaging eco-friendly?",
+   "check-your-green-claims"
+  ]
+ ]
+}

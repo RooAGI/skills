@@ -1,0 +1,202 @@
+{
+ "name": "Plan a product",
+ "about": "Decide what to build and explain it",
+ "topic": "Business",
+ "lists": [
+  "product-management",
+  "user-research"
+ ],
+ "ask": "Write a product plan",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "write-a-product-vision",
+   "name": "Write a product vision",
+   "when": "You want one inspiring sentence that says where the product is going.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/product-vision",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "talk-to-customers-before-you-build",
+   "name": "Talk to customers before you build",
+   "when": "You plan user interviews and want questions that do not lead people to the answer.",
+   "asks": [
+    "Plan user interviews.",
+    "Write a customer discovery interview guide.",
+    "Plan Jobs-to-be-Done interviews.",
+    "Help me validate this problem with customers."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/discovery-interview-guide",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "find-out-why-customers-use-your-product",
+   "name": "Find out why customers use your product",
+   "when": "You want to know why customers use your product at all: what customers use your product for and what job it does for them.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-research/skills/jobs-to-be-done",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "connect-customer-problems-to-ideas",
+   "name": "Connect customer problems to ideas",
+   "when": "You have a goal, many customer problems and many ideas, and want to see how they fit together.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/opportunity-solution-tree",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "find-the-riskiest-guesses-in-an-idea",
+   "name": "Find the riskiest guesses in an idea",
+   "when": "You have a new product idea and want to know which assumptions could sink it, and how to test them.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/identify-assumptions-new",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-product-requirements-document",
+   "name": "Write a product requirements document",
+   "when": "You need a PRD that says what to build, for whom, why and how success is measured.",
+   "asks": [
+    "Write a PRD.",
+    "Write a product spec for this feature.",
+    "Write the feature specification.",
+    "Write a requirements document for a new feature."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/prd-template",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-user-stories",
+   "name": "Write user stories",
+   "when": "Developers need small, clear stories with acceptance criteria.",
+   "asks": [
+    "Break this PRD section into user stories with acceptance criteria",
+    "Convert these feature requirements into Jira tickets",
+    "Decompose this epic into individual stories ready for sprint planning"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/user-story-writer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "choose-which-features-come-first",
+   "name": "Choose which features come first",
+   "when": "You have many feature ideas, maybe 40, and must decide which to build first.",
+   "asks": [
+    "Prioritise features.",
+    "Build a priority matrix.",
+    "Decide what to build next with multiple competing initiatives."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/rice-impact-matrix",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "explain-your-roadmap",
+   "name": "Explain your roadmap",
+   "when": "You have a list of planned work and want leaders or customers to understand the story behind it.",
+   "asks": [
+    "Write a roadmap narrative.",
+    "Explain the product roadmap to non-technical stakeholders.",
+    "Produce an exec-shareable roadmap story."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/roadmap-narrative",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-if-you-are-ready-to-launch",
+   "name": "Check if you are ready to launch",
+   "when": "The launch date is close and you must decide go or no-go.",
+   "asks": [
+    "Are we ready to launch?",
+    "Run a pre-launch review.",
+    "Give me a go or no-go for this release.",
+    "Is this release safe to ship?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/launch-readiness",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-release-notes",
+   "name": "Write release notes",
+   "when": "You shipped an update and want to tell users what changed in plain words.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/release-notes",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Write a one sentence vision for our app",
+   "write-a-product-vision"
+  ],
+  [
+   "What should I ask users in an interview?",
+   "talk-to-customers-before-you-build"
+  ],
+  [
+   "Why do customers use our product at all?",
+   "find-out-why-customers-use-your-product"
+  ],
+  [
+   "Map our goal, customer problems and ideas in a tree",
+   "connect-customer-problems-to-ideas"
+  ],
+  [
+   "What could make this product idea fail?",
+   "find-the-riskiest-guesses-in-an-idea"
+  ],
+  [
+   "Write a PRD for a new feature",
+   "write-a-product-requirements-document"
+  ],
+  [
+   "Write user stories with acceptance criteria",
+   "write-user-stories"
+  ],
+  [
+   "We have 40 feature ideas, which do we build first?",
+   "choose-which-features-come-first"
+  ],
+  [
+   "Explain our roadmap to the board",
+   "explain-your-roadmap"
+  ],
+  [
+   "Are we ready to launch next week?",
+   "check-if-you-are-ready-to-launch"
+  ],
+  [
+   "Tell users what changed in this update",
+   "write-release-notes"
+  ]
+ ]
+}

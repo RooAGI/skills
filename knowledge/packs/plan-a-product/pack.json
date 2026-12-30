@@ -1,0 +1,28 @@
+{
+  "format": "membrick-pack/1",
+  "name": "plan-a-product",
+  "description": "Decide what to build and explain it. 11 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/plan-a-product/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 11,
+  "sequence": [
+    "plan-a-product:write-a-product-vision",
+    "plan-a-product:talk-to-customers-before-you-build",
+    "plan-a-product:find-out-why-customers-use-your-product",
+    "plan-a-product:connect-customer-problems-to-ideas",
+    "plan-a-product:find-the-riskiest-guesses-in-an-idea",
+    "plan-a-product:write-a-product-requirements-document",
+    "plan-a-product:write-user-stories",
+    "plan-a-product:choose-which-features-come-first",
+    "plan-a-product:explain-your-roadmap",
+    "plan-a-product:check-if-you-are-ready-to-launch",
+    "plan-a-product:write-release-notes"
+  ],
+  "tags": [
+    "skills",
+    "plan-a-product"
+  ]
+}

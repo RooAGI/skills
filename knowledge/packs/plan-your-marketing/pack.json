@@ -1,0 +1,30 @@
+{
+  "format": "membrick-pack/1",
+  "name": "plan-your-marketing",
+  "description": "Position, plan and launch. 13 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/plan-your-marketing/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 13,
+  "sequence": [
+    "plan-your-marketing:marketing-ideas",
+    "plan-your-marketing:marketing-strategy-pmm",
+    "plan-your-marketing:marketing-psychology",
+    "plan-your-marketing:plan-your-marketing-budget-for-the-year",
+    "plan-your-marketing:find-where-you-lose-customers",
+    "plan-your-marketing:map-the-customer-journey",
+    "plan-your-marketing:compare-yourself-with-competitors",
+    "plan-your-marketing:reward-people-for-inviting-friends",
+    "plan-your-marketing:grow-without-paying-for-ads",
+    "plan-your-marketing:team-up-with-another-brand",
+    "plan-your-marketing:decide-how-big-a-launch-should-be",
+    "plan-your-marketing:get-results-from-events-and-webinars",
+    "plan-your-marketing:learn-from-a-finished-campaign"
+  ],
+  "tags": [
+    "skills",
+    "plan-your-marketing"
+  ]
+}

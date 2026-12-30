@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "follow-the-rules",
+  "description": "Privacy, security and AI rules for small firms. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/follow-the-rules/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "follow-the-rules:write-a-privacy-policy",
+    "follow-the-rules:handle-personal-data-under-gdpr",
+    "follow-the-rules:make-a-compliance-checklist",
+    "follow-the-rules:prepare-for-a-soc-2-audit",
+    "follow-the-rules:follow-employment-rules",
+    "follow-the-rules:set-rules-for-using-ai-at-work",
+    "follow-the-rules:decide-when-to-say-you-used-ai",
+    "follow-the-rules:write-a-company-policy-people-follow",
+    "follow-the-rules:check-if-your-ads-could-get-you-in-trouble",
+    "follow-the-rules:check-your-green-claims"
+  ],
+  "tags": [
+    "skills",
+    "follow-the-rules"
+  ]
+}

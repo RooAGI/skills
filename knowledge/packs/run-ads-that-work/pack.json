@@ -1,0 +1,26 @@
+{
+  "format": "membrick-pack/1",
+  "name": "run-ads-that-work",
+  "description": "Plan, write, test and check ads. 9 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/run-ads-that-work/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 9,
+  "sequence": [
+    "run-ads-that-work:decide-how-much-to-spend-on-ads",
+    "run-ads-that-work:write-a-campaign-brief",
+    "run-ads-that-work:plan-a-facebook-instagram-or-linkedin-campaign",
+    "run-ads-that-work:set-up-and-fix-an-ad-account",
+    "run-ads-that-work:write-the-ad-text",
+    "run-ads-that-work:make-ad-pictures-and-videos-that-get-clicks",
+    "run-ads-that-work:study-your-competitors-ads",
+    "run-ads-that-work:turn-a-good-post-into-an-ad",
+    "run-ads-that-work:work-with-an-influencer"
+  ],
+  "tags": [
+    "skills",
+    "run-ads-that-work"
+  ]
+}

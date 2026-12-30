@@ -1,0 +1,222 @@
+{
+ "name": "Grow on social media",
+ "about": "Posts, calendars and what to improve",
+ "topic": "Marketing",
+ "lists": [
+  "social-media"
+ ],
+ "ask": "Plan a month of posts",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "social-content",
+   "guide": true,
+   "when": "You want ideas and drafts for posts on LinkedIn, X, Instagram, TikTok or Facebook."
+  },
+  {
+   "id": "plan-your-social-media",
+   "name": "Plan your social media",
+   "when": "You want to know which social platforms your business or shop should use, for whom and how often to post.",
+   "asks": [
+    "Create a LinkedIn content strategy for our B2B SaaS",
+    "Help me define content pillars and posting cadence for our startup",
+    "What should our social media strategy be for a product launch?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/social-media-strategy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "decide-what-your-account-is-about",
+   "name": "Decide what your account is about",
+   "when": "Your feed feels random and you want three to five themes to post about.",
+   "project": "Ootto-AI/claude-content-skills",
+   "author": "Ootto-AI",
+   "license": "MIT",
+   "url": "https://github.com/Ootto-AI/claude-content-skills/tree/b0331c0ca52afe040176bc635e94e8665a50751a/skills/content-pillar-builder",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-how-your-accounts-are-doing",
+   "name": "Check how your accounts are doing",
+   "when": "You want a review of your Instagram, Facebook or other accounts: what works and what to fix.",
+   "asks": [
+    "Audit our social media presence",
+    "Review our Instagram and LinkedIn performance",
+    "How are we doing on social compared to competitors?",
+    "What's working and what isn't on our social channels?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/social-media-audit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-first-line-that-stops-people",
+   "name": "Write a first line that stops people",
+   "when": "You need a stronger opening line for a post, thread, video or email.",
+   "asks": [
+    "Write a hook.",
+    "Write the first line of this post.",
+    "Write a cold open for this video.",
+    "Make this thread starter more clickable."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/hook-writer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "script-a-short-video",
+   "name": "Script a short video",
+   "when": "You want a 15 to 60 second script for TikTok, Reels or Shorts.",
+   "asks": [
+    "Script a Reel.",
+    "Write a TikTok script.",
+    "Write a YouTube Short about this.",
+    "Write a 30-second vertical video script."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/short-form-script",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-an-instagram-carousel",
+   "name": "Make an Instagram carousel",
+   "when": "You have steps or a list and want swipeable slides for Instagram.",
+   "project": "Jakeschincariol/instagram-agent-skill",
+   "author": "Jakeschincariol",
+   "license": "MIT",
+   "url": "https://github.com/Jakeschincariol/instagram-agent-skill/tree/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-carousel",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-linkedin-post",
+   "name": "Write a LinkedIn post",
+   "when": "You want a LinkedIn post about your idea, story or lesson.",
+   "project": "ognjengt/founder-skills",
+   "author": "ognjengt",
+   "license": "MIT",
+   "url": "https://github.com/ognjengt/founder-skills/tree/a45931cad934dc6243a68f905485467935a4ad9a/skills/linkedin-writer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-linkedin-carousel",
+   "name": "Make a LinkedIn carousel",
+   "when": "You want a document post with slides for LinkedIn.",
+   "project": "Jakeschincariol/linkedin-agent-skill",
+   "author": "Jakeschincariol",
+   "license": "MIT",
+   "url": "https://github.com/Jakeschincariol/linkedin-agent-skill/tree/add2c23882fe79180737d242ff80a5da205eda6a/skills/li-carousel",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-caption-and-pick-hashtags",
+   "name": "Write a caption and pick hashtags",
+   "when": "Your picture or video is ready and needs a caption with a few good hashtags.",
+   "project": "Ootto-AI/claude-content-skills",
+   "author": "Ootto-AI",
+   "license": "MIT",
+   "url": "https://github.com/Ootto-AI/claude-content-skills/tree/b0331c0ca52afe040176bc635e94e8665a50751a/skills/caption-and-hashtags",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "turn-one-piece-into-many-posts",
+   "name": "Turn one piece into many posts",
+   "when": "You have a blog post, video or talk and want a week of posts from it.",
+   "asks": [
+    "Atomize a blog post.",
+    "Turn one idea into many posts.",
+    "Get more mileage from a piece."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/content-repurposer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "answer-comments-and-messages",
+   "name": "Answer comments and messages",
+   "when": "You want rules and ready replies for comments, complaints, trolls and direct messages.",
+   "asks": [
+    "Create social media response guidelines for our team",
+    "Write community management templates and escalation procedures",
+    "How should we handle negative comments on social media?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/community-management-playbook",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "review-the-week-and-plan-the-next-posts",
+   "name": "Review the week and plan the next posts",
+   "when": "You want to know which posts worked this week and what to post next week.",
+   "asks": [
+    "Do my Sunday review",
+    "What worked on Instagram this week?",
+    "Review my week and plan next week's three posts",
+    "Rank this week's posts by saves and shares"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/creator-weekly-review",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "Which social platforms should our small shop use?",
+   "plan-your-social-media"
+  ],
+  [
+   "My feed feels random, what should I post about?",
+   "decide-what-your-account-is-about"
+  ],
+  [
+   "Review our Instagram and Facebook accounts",
+   "check-how-your-accounts-are-doing"
+  ],
+  [
+   "Give me a stronger opening line for this thread",
+   "write-a-first-line-that-stops-people"
+  ],
+  [
+   "Script a 30 second TikTok",
+   "script-a-short-video"
+  ],
+  [
+   "Instagram slides about five packing tips",
+   "make-an-instagram-carousel"
+  ],
+  [
+   "Write a LinkedIn post about my first failed startup",
+   "write-a-linkedin-post"
+  ],
+  [
+   "Caption and hashtags for this photo",
+   "write-a-caption-and-pick-hashtags"
+  ],
+  [
+   "Turn my blog post into a week of posts",
+   "turn-one-piece-into-many-posts"
+  ],
+  [
+   "How do we reply to angry comments and trolls?",
+   "answer-comments-and-messages"
+  ],
+  [
+   "Which posts worked best this week?",
+   "review-the-week-and-plan-the-next-posts"
+  ]
+ ]
+}
