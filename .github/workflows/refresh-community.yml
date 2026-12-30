@@ -17,13 +17,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      # No submodules: only the links change, so nothing needs downloading.
+      # No submodules: the scripts read the few files they need through Git.
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Move the links to the newest commits
+        shell: bash # stops if the script fails, even though tee succeeds
         run: node scripts/refresh-community.mjs | tee "$RUNNER_TEMP/summary.md" "$GITHUB_STEP_SUMMARY"
+      - name: List the skills in the projects that moved
+        shell: bash
+        run: |
+          node scripts/index-community.mjs | tee -a "$RUNNER_TEMP/summary.md" "$GITHUB_STEP_SUMMARY"
+          git add community/skills.json
       # One pull request, updated each week until someone merges it.
       - name: Open or update the pull request
         env:

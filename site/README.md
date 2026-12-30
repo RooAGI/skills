@@ -28,6 +28,10 @@ The generated static catalog is the source for browsing, immediate local full-te
 
 The Node API uses the official Membrick package server-side. Set `MEMBRICK_PROJECT_ROOT` to the skills checkout and `MEMBRICK_PROVIDER` to the connected agent provider (defaults to `codex`) when running the optional adapter. Keep the resident, index, workspace path, and provider credentials on a trusted Node host. **GitHub Pages serves static files only**: it cannot run `site/server/index.mjs` or `site/server/api.mjs`, and no Membrick credentials or index are shipped to the browser. Search on Pages and in the site client always uses the local catalog. A separately built integration may call the Node endpoint through a same-origin proxy; a public API also needs access controls, CORS, rate limits, and monitoring.
 
+## Skills nobody has reviewed
+
+The build also writes `public/community.json` from `community/skills.json`: names, short descriptions and links for the projects in `community/`. The site marks them "Not reviewed" and links to GitHub. It never holds their instructions, and the search API doesn't return them.
+
 ## GitHub Pages deployment
 
 `.github/workflows/deploy-site.yml` builds and publishes `site/dist` on pushes to `main` and manual workflow dispatch. Project Pages uses the `/skills/` Vite base. Hash-based detail navigation works on static hosting.

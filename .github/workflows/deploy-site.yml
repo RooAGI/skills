@@ -11,6 +11,7 @@ on:
       - ".gitmodules"
       - "rooagi/**"
       - "vendor/**"
+      - "community/**"
       - "sources.json"
       - ".github/workflows/deploy-site.yml"
   workflow_dispatch:
