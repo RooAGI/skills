@@ -12,6 +12,7 @@ RooAGI Desktop gives its workers the skills from this repository.
 | `rooagi/` | Skills RooAGI writes, under the MIT license in `LICENSE`. |
 | `vendor/<source>/` | Skills copied from other public repositories, each under its own license (see `ATTRIBUTION.md` in each source folder). Do not edit these by hand. |
 | `upstream/<source>/` | Pinned Git submodules. Catalog roots in `sources.json` bound discovery to these repositories; every `SKILL.md` beneath each root is cataloged. |
+| `community/<owner>/<project>/` | Links to skill projects nobody has reviewed yet, as Git submodules that are not downloaded by default. See [`community/README.md`](community/README.md). |
 | `notes/<source>/<skill>.md` | RooAGI-specific notes appended to a vendored skill when it is synced, for example how to reach GitHub without network access in commands. |
 | `sources.json` | Which upstream skills are vendored, each source pinned to a commit. |
 | `scripts/sync.mjs` | Copies the listed skills into `vendor/` and checks every skill. |
