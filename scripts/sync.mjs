@@ -149,7 +149,73 @@ function validateSubmoduleSource(name, source) {
   }
 }
 
-/** Copies the listed downloaded skills into vendorRoot; submodule skills stay upstream. */
+/**
+ * Copies a source's selected skills from an already-unpacked `upstream` tree
+ * into `vendorRoot/<name>/`, stamping each with the source license and origin,
+ * appending any `notes/`, and writing an ATTRIBUTION.md. Shared by downloaded
+ * sources and by vendored submodule sources.
+ */
+function vendorFrom(name, source, upstream, vendorRoot, taken) {
+  const target = join(vendorRoot, name)
+  mkdirSync(target, { recursive: true })
+  const perSkill = source.licenseFile?.startsWith('per-skill:')
+    ? source.licenseFile.slice('per-skill:'.length)
+    : undefined
+  if (!perSkill) {
+    const licensePath = join(upstream, source.licenseFile ?? 'LICENSE')
+    if (!existsSync(licensePath)) fail(`${name}: ${source.licenseFile ?? 'LICENSE'} not found upstream`)
+    checkLicenseText(name, licensePath, source.license)
+    cpSync(licensePath, join(target, 'LICENSE'))
+  }
+  const copied = []
+  const skipped = []
+  for (const { path: skillPath, explicit } of expandSkills(upstream, source)) {
+    const from = join(upstream, skillPath)
+    if (!existsSync(join(from, 'SKILL.md'))) fail(`${name}: ${skillPath}/SKILL.md not found at ${source.commit}`)
+    if (perSkill) {
+      const licensePath = join(from, perSkill)
+      const ok = existsSync(licensePath) && LICENSE_MARKERS[source.license].test(readFileSync(licensePath, 'utf8'))
+      if (!ok) {
+        // A listed skill must be permissive; one found under a folder is skipped.
+        if (explicit) fail(`${name}/${basename(skillPath)}: ${perSkill} missing or not ${source.license}`)
+        skipped.push(`${skillPath} (no ${source.license} ${perSkill})`)
+        continue
+      }
+    }
+    const upstreamName =
+      frontmatterValue(splitFrontmatter(readFileSync(join(from, 'SKILL.md'), 'utf8'))?.lines ?? [], 'name') ??
+      basename(skillPath)
+    const skill = taken.has(upstreamName) ? `${name}-${upstreamName}` : upstreamName
+    if (taken.has(skill)) {
+      skipped.push(`${skillPath} (name ${upstreamName} already taken)`)
+      continue
+    }
+    taken.add(skill)
+    const to = join(target, skill)
+    cpSync(from, to, { recursive: true })
+    stampFrontmatter(
+      join(to, 'SKILL.md'),
+      source.license,
+      `https://github.com/${source.repo}/tree/${source.commit}/${skillPath}`,
+      skill === upstreamName ? undefined : skill
+    )
+    const notes = join(ROOT, 'notes', name, `${skill}.md`)
+    if (existsSync(notes)) {
+      const skillFile = join(to, 'SKILL.md')
+      writeFileSync(skillFile, `${readFileSync(skillFile, 'utf8').trimEnd()}\n\n${readFileSync(notes, 'utf8').trim()}\n`)
+    }
+    copied.push({ skill, skillPath })
+  }
+  if (skipped.length) console.log(`${name}: skipped ${skipped.length}:\n  ${skipped.join('\n  ')}`)
+  console.log(`${name}: ${copied.length} skills`)
+  writeFileSync(join(target, 'ATTRIBUTION.md'), attribution(name, source, copied, perSkill))
+}
+
+/**
+ * Copies the listed skills into vendorRoot. A downloaded source is fetched; a
+ * submodule source is validated in place and copied only when it sets
+ * `vendor: true` (otherwise it is catalog-only, discovered from upstream/).
+ */
 function sync(manifest, vendorRoot) {
   rmSync(vendorRoot, { recursive: true, force: true })
   mkdirSync(vendorRoot, { recursive: true })
@@ -159,65 +225,16 @@ function sync(manifest, vendorRoot) {
   for (const [name, source] of Object.entries(manifest.sources)) {
     if (source.submodule) {
       validateSubmoduleSource(name, source)
-      console.log(`${name}: ${expandSkills(join(ROOT, source.submodule), source).length} selected submodule skills`)
+      if (!source.vendor) {
+        console.log(`${name}: ${expandSkills(join(ROOT, source.submodule), source).length} selected submodule skills`)
+        continue
+      }
+      vendorFrom(name, source, join(ROOT, source.submodule), vendorRoot, taken)
       continue
     }
     const work = mkdtempSync(join(tmpdir(), `rooagi-skills-${name}-`))
     try {
-      const upstream = download(source.repo, source.commit, work)
-      const target = join(vendorRoot, name)
-      mkdirSync(target, { recursive: true })
-      const perSkill = source.licenseFile?.startsWith('per-skill:')
-        ? source.licenseFile.slice('per-skill:'.length)
-        : undefined
-      if (!perSkill) {
-        const licensePath = join(upstream, source.licenseFile ?? 'LICENSE')
-        if (!existsSync(licensePath)) fail(`${name}: ${source.licenseFile ?? 'LICENSE'} not found upstream`)
-        checkLicenseText(name, licensePath, source.license)
-        cpSync(licensePath, join(target, 'LICENSE'))
-      }
-      const copied = []
-      const skipped = []
-      for (const { path: skillPath, explicit } of expandSkills(upstream, source)) {
-        const from = join(upstream, skillPath)
-        if (!existsSync(join(from, 'SKILL.md'))) fail(`${name}: ${skillPath}/SKILL.md not found at ${source.commit}`)
-        if (perSkill) {
-          const licensePath = join(from, perSkill)
-          const ok = existsSync(licensePath) && LICENSE_MARKERS[source.license].test(readFileSync(licensePath, 'utf8'))
-          if (!ok) {
-            // A listed skill must be permissive; one found under a folder is skipped.
-            if (explicit) fail(`${name}/${basename(skillPath)}: ${perSkill} missing or not ${source.license}`)
-            skipped.push(`${skillPath} (no ${source.license} ${perSkill})`)
-            continue
-          }
-        }
-        const upstreamName =
-          frontmatterValue(splitFrontmatter(readFileSync(join(from, 'SKILL.md'), 'utf8'))?.lines ?? [], 'name') ??
-          basename(skillPath)
-        const skill = taken.has(upstreamName) ? `${name}-${upstreamName}` : upstreamName
-        if (taken.has(skill)) {
-          skipped.push(`${skillPath} (name ${upstreamName} already taken)`)
-          continue
-        }
-        taken.add(skill)
-        const to = join(target, skill)
-        cpSync(from, to, { recursive: true })
-        stampFrontmatter(
-          join(to, 'SKILL.md'),
-          source.license,
-          `https://github.com/${source.repo}/tree/${source.commit}/${skillPath}`,
-          skill === upstreamName ? undefined : skill
-        )
-        const notes = join(ROOT, 'notes', name, `${skill}.md`)
-        if (existsSync(notes)) {
-          const skillFile = join(to, 'SKILL.md')
-          writeFileSync(skillFile, `${readFileSync(skillFile, 'utf8').trimEnd()}\n\n${readFileSync(notes, 'utf8').trim()}\n`)
-        }
-        copied.push({ skill, skillPath })
-      }
-      if (skipped.length) console.log(`${name}: skipped ${skipped.length}:\n  ${skipped.join('\n  ')}`)
-      console.log(`${name}: ${copied.length} skills`)
-      writeFileSync(join(target, 'ATTRIBUTION.md'), attribution(name, source, copied, perSkill))
+      vendorFrom(name, source, download(source.repo, source.commit, work), vendorRoot, taken)
     } finally {
       rmSync(work, { recursive: true, force: true })
     }
@@ -291,7 +308,10 @@ function validate(manifest) {
   for (const source of Object.values(manifest.sources ?? {})) {
     if (source.submodule) {
       validateSubmoduleSource('submodule source', source)
-      for (const { path: skill } of expandSkills(join(ROOT, source.submodule), source)) visit(join(ROOT, source.submodule, skill))
+      // A vendored submodule ships its stamped copy under vendor/, already
+      // visited above; a catalog-only one is checked in place.
+      if (!source.vendor)
+        for (const { path: skill } of expandSkills(join(ROOT, source.submodule), source)) visit(join(ROOT, source.submodule, skill))
     }
   }
   if (problems.length) fail(`\n  ${problems.join('\n  ')}`)

@@ -72,7 +72,9 @@
       "licenseFile": "LICENSE",
       "noticeFile": "NOTICE",
       "catalogRoot": "skills",
-      "skills": ["skills/*"]
+      "skills": [
+        "skills/*"
+      ]
     },
     "cloudflare": {
       "repo": "cloudflare/skills",
@@ -81,7 +83,47 @@
       "license": "Apache-2.0",
       "licenseFile": "LICENSE",
       "catalogRoot": "skills",
-      "skills": ["skills/*"]
+      "skills": [
+        "skills/*"
+      ]
+    },
+    "cloudflare-security-audit": {
+      "repo": "cloudflare/security-audit-skill",
+      "catalogName": "Cloudflare / security-audit-skill",
+      "submodule": "upstream/cloudflare-security-audit",
+      "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "vendor": true,
+      "skills": [
+        "skills/security-audit"
+      ]
+    },
+    "vulnhunter": {
+      "repo": "capitalone/VulnHunter",
+      "catalogName": "Capital One / VulnHunter",
+      "submodule": "upstream/vulnhunter",
+      "commit": "4bf8b0deaf94c4d756c0cdd263268ab45dd85a74",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSE",
+      "vendor": true,
+      "skills": [
+        "vulnhunt",
+        "vulnhunter-fix",
+        "vulnhunt-fix-verify"
+      ]
+    },
+    "playwright-cli": {
+      "repo": "microsoft/playwright-cli",
+      "catalogName": "Microsoft / playwright-cli",
+      "submodule": "upstream/playwright-cli",
+      "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSE",
+      "vendor": true,
+      "skills": [
+        "skills/playwright-cli"
+      ]
     },
     "alireza-claude-skills": {
       "repo": "alirezarezvani/claude-skills",
