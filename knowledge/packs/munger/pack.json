@@ -1,0 +1,38 @@
+{
+  "format": "membrick-pack/1",
+  "name": "munger",
+  "description": "20 of Charlie Munger's ideas, each summarized in our own words with a link to the original talk. Not his text.",
+  "author": "RooAGI",
+  "source": "https://knowledge.rooagi.com/munger/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-28T00:00:00Z",
+  "document_count": 20,
+  "sequence": [
+    "munger:0001",
+    "munger:0002",
+    "munger:0003",
+    "munger:0004",
+    "munger:0005",
+    "munger:0006",
+    "munger:0007",
+    "munger:0008",
+    "munger:0009",
+    "munger:0010",
+    "munger:0011",
+    "munger:0012",
+    "munger:0013",
+    "munger:0014",
+    "munger:0015",
+    "munger:0016",
+    "munger:0017",
+    "munger:0018",
+    "munger:0019",
+    "munger:0020"
+  ],
+  "tags": [
+    "great-minds",
+    "munger",
+    "guide"
+  ]
+}
