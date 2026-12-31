@@ -1,0 +1,205 @@
+{
+ "name": "Make music",
+ "about": "Songs, albums, sets and release",
+ "topic": "Video and music",
+ "lists": [
+  "music-audio"
+ ],
+ "ask": "Help me finish these lyrics",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "write-a-song",
+   "name": "Write a song",
+   "when": "You want to write song lyrics, or describe a song for an AI music tool such as Suno.",
+   "project": "NousResearch/hermes-agent",
+   "author": "NousResearch",
+   "license": "MIT",
+   "url": "https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/creative/songwriting-and-ai-music",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "polish-your-song-lyrics",
+   "name": "Polish your song lyrics",
+   "when": "The lyrics are written and you want them tighter, clearer and easier to sing.",
+   "project": "bitwize-music-studio/claude-ai-music-skills",
+   "author": "bitwize-music-studio",
+   "license": "CC0",
+   "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/9776c4cd31b9c43470ed660b27febb57f4b65b3f/skills/lyric-refiner",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-an-album",
+   "name": "Plan an album",
+   "when": "You have several songs or a theme and want an album or EP with a good order.",
+   "project": "bitwize-music-studio/claude-ai-music-skills",
+   "author": "bitwize-music-studio",
+   "license": "CC0",
+   "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/9776c4cd31b9c43470ed660b27febb57f4b65b3f/skills/album-conceptualizer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "release-a-song-or-ep",
+   "name": "Release a song or EP",
+   "when": "Your song is finished and you want a plan for the weeks before release day.",
+   "asks": [
+    "I'm releasing a single/EP.",
+    "Should I submit to playlists?",
+    "Plan my release."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/release-day-countdown",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-a-press-kit-for-your-band",
+   "name": "Make a press kit for your band",
+   "when": "Venues, festivals or blogs need to know who you are.",
+   "asks": [
+    "I need an EPK.",
+    "Write my band bio.",
+    "What do I send festivals?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/press-kit-epk",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "agree-how-your-band-splits-money-and-songs",
+   "name": "Agree how your band splits money and songs",
+   "when": "You play in a band and nobody has decided who owns the songs or the name.",
+   "asks": [
+    "How should we split money?",
+    "Who owns our songs?",
+    "Our drummer quit.",
+    "What happens?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/band-agreement",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-a-dj-set",
+   "name": "Plan a DJ set",
+   "when": "You play a DJ set and need the right order and timing for your tracks.",
+   "project": "jdadahan/soonos-dj-skills",
+   "author": "jdadahan",
+   "license": "CC BY 4.0",
+   "url": "https://github.com/jdadahan/soonos-dj-skills/tree/efd0f11bcba660bd40ea2541782e9d60c45fbb14/skills/dj-set-planner",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "fix-a-dj-transition",
+   "name": "Fix a DJ transition",
+   "when": "Two tracks sound messy when you mix from one to the other.",
+   "project": "jdadahan/soonos-dj-skills",
+   "author": "jdadahan",
+   "license": "CC BY 4.0",
+   "url": "https://github.com/jdadahan/soonos-dj-skills/tree/efd0f11bcba660bd40ea2541782e9d60c45fbb14/skills/dj-transition-coach",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "turn-a-recorded-mix-into-practice",
+   "name": "Turn a recorded mix into practice",
+   "when": "You recorded a DJ mix, heard mistakes and want to practice them.",
+   "project": "jdadahan/soonos-dj-skills",
+   "author": "jdadahan",
+   "license": "CC BY 4.0",
+   "url": "https://github.com/jdadahan/soonos-dj-skills/tree/efd0f11bcba660bd40ea2541782e9d60c45fbb14/skills/dj-mix-review",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "find-new-tracks-for-your-dj-sets",
+   "name": "Find new tracks for your DJ sets",
+   "when": "You need a track that fits between two others and do not know where to look.",
+   "project": "jdadahan/soonos-dj-skills",
+   "author": "jdadahan",
+   "license": "CC BY 4.0",
+   "url": "https://github.com/jdadahan/soonos-dj-skills/tree/efd0f11bcba660bd40ea2541782e9d60c45fbb14/skills/dj-digging",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "clean-up-your-dj-music-library",
+   "name": "Clean up your DJ music library",
+   "when": "Your Rekordbox library is full of duplicates and missing details.",
+   "project": "jdadahan/soonos-dj-skills",
+   "author": "jdadahan",
+   "license": "CC BY 4.0",
+   "url": "https://github.com/jdadahan/soonos-dj-skills/tree/efd0f11bcba660bd40ea2541782e9d60c45fbb14/skills/dj-crate-cleanup",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "pick-a-karaoke-song",
+   "name": "Pick a karaoke song",
+   "when": "You sing karaoke tonight and want a song that fits your voice.",
+   "asks": [
+    "What karaoke song should I sing? I've got a low voice and I'm not a great singer.",
+    "Pick me something to impress at a work party.",
+    "A fun duet for me and my partner.",
+    "Something everyone will sing along to.",
+    "I always pick songs too high — give me safe options."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/karaoke-song-picker",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Help me write a song about my hometown",
+   "write-a-song"
+  ],
+  [
+   "Prompt for a jazz song in Suno",
+   "write-a-song"
+  ],
+  [
+   "Make my lyrics better",
+   "polish-your-song-lyrics"
+  ],
+  [
+   "Which order should the songs on my album be in?",
+   "plan-an-album"
+  ],
+  [
+   "I am releasing a single in March",
+   "release-a-song-or-ep"
+  ],
+  [
+   "Venues ignore my band emails",
+   "make-a-press-kit-for-your-band"
+  ],
+  [
+   "Who owns the songs in our band?",
+   "agree-how-your-band-splits-money-and-songs"
+  ],
+  [
+   "Plan a one hour DJ set",
+   "plan-a-dj-set"
+  ],
+  [
+   "My transition between two tracks sounds bad",
+   "fix-a-dj-transition"
+  ],
+  [
+   "I recorded my mix and want to practice",
+   "turn-a-recorded-mix-into-practice"
+  ],
+  [
+   "Duplicate tracks in Rekordbox",
+   "clean-up-your-dj-music-library"
+  ],
+  [
+   "Karaoke song for a low voice",
+   "pick-a-karaoke-song"
+  ]
+ ]
+}

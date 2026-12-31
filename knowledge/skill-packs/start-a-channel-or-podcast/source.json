@@ -1,0 +1,306 @@
+{
+ "name": "Start a channel or podcast",
+ "about": "Ideas, scripts, titles and growth",
+ "topic": "Video and music",
+ "lists": [
+  "youtube"
+ ],
+ "ask": "Write a script for my first video",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "video-content-strategist",
+   "guide": true,
+   "when": "You want to plan a video channel: topics, series and how each video helps your goal."
+  },
+  {
+   "id": "start-a-new-podcast",
+   "name": "Start a new podcast",
+   "when": "You want to start a podcast, a new show about something you love, and need a clear idea, a listener, a name and a format.",
+   "asks": [
+    "Help me plan my podcast",
+    "Sharpen my show concept",
+    "Write a show description",
+    "Can I sustain a weekly show?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-show-concept",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-a-season-of-episodes",
+   "name": "Plan a season of episodes",
+   "when": "You want a list of episodes in a good order, with recording and release dates.",
+   "asks": [
+    "Plan my next season",
+    "Map out the episodes",
+    "Build a production calendar",
+    "What order should these episodes go in?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-season-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "ask-someone-to-be-a-guest",
+   "name": "Ask someone to be a guest",
+   "when": "You want to ask someone to be a guest on your podcast, or offer yourself as a guest to another show.",
+   "asks": [
+    "Write a guest invitation",
+    "Pitch a guest for my podcast",
+    "Pitch myself to this podcast",
+    "Write a polite follow-up"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-guest-pitch",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "prepare-to-interview-a-guest",
+   "name": "Prepare to interview a guest",
+   "when": "A guest is coming and you want good questions and background.",
+   "asks": [
+    "Prep for my interview with this guest",
+    "Write questions for this guest",
+    "Write the pre-interview email",
+    "What should I verify before recording?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-guest-prep-brief",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "outline-a-podcast-episode",
+   "name": "Outline a podcast episode",
+   "when": "You have a topic for one episode and need a running order.",
+   "asks": [
+    "Outline this episode",
+    "Structure my interview episode",
+    "Write the cold open and intro",
+    "Plan a solo episode on this topic"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-episode-outline",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "decide-what-to-cut-from-a-recording",
+   "name": "Decide what to cut from a recording",
+   "when": "A recording is too long and you want notes on what to keep, cut and move.",
+   "asks": [
+    "Write edit notes for my editor",
+    "Cut this recording to 30 minutes",
+    "Mark up this transcript for the edit",
+    "What pickups do I need to record?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-edit-notes",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-podcast-show-notes",
+   "name": "Write podcast show notes",
+   "when": "An episode is ready and needs a summary, time stamps and links.",
+   "asks": [
+    "Write show notes for this episode.",
+    "Pull timestamps and chapters from this transcript.",
+    "Give me five quotes from this interview for social.",
+    "Write the episode description for the podcast apps."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-show-notes",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-podcast-trailer",
+   "name": "Write a podcast trailer",
+   "when": "You want a one minute trailer for a new show or season.",
+   "asks": [
+    "Write my podcast trailer",
+    "Script a season teaser",
+    "Write a 60 second promo",
+    "Cut a trailer from these clips"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-trailer-script",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-youtube-video-script",
+   "name": "Write a YouTube video script",
+   "when": "You want a full script for a YouTube video of five minutes or more.",
+   "asks": [
+    "Write a YouTube script about my personal productivity system.",
+    "Help me script a 10-minute video explaining inflation to college students.",
+    "I need a YouTube outline and script for a tutorial on clean code in Python.",
+    "Draft a retention-optimized YouTube script on how to build a SaaS in 2026."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/youtube-script-writer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-youtube-titles-and-descriptions",
+   "name": "Write YouTube titles and descriptions",
+   "when": "Your video is ready to upload and needs a title, description and chapters.",
+   "asks": [
+    "Write the title and description for this video.",
+    "Add chapters to this transcript.",
+    "What tags should I use?",
+    "Fill in the YouTube upload form for me."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/youtube-title-and-description",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "cut-long-videos-into-short-clips",
+   "name": "Cut long videos into short clips",
+   "when": "You have a long video or podcast and want the best short clips for TikTok, Reels or Shorts.",
+   "asks": [
+    "Clip this podcast.",
+    "Make shorts from my video.",
+    "What's clippable here?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/clip-factory",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "publish-a-video-well",
+   "name": "Publish a video well",
+   "when": "You are about to publish a video and want a checklist and a plan for the first two days.",
+   "asks": [
+    "What should I do before I hit publish?",
+    "Plan the launch of this video.",
+    "Give me a first 48 hours plan for this upload.",
+    "What numbers should I look at after publishing, and when?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/video-release-plan",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "pitch-your-channel-to-sponsors",
+   "name": "Pitch your channel to sponsors",
+   "when": "You want sponsors and need a media kit, prices and an email to brands.",
+   "asks": [
+    "Make a media kit.",
+    "Pitch a brand.",
+    "Land a sponsorship.",
+    "Write a brand-deal email.",
+    "Set creator rates."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/creator-media-kit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-a-sponsor-deal-before-you-sign",
+   "name": "Check a sponsor deal before you sign",
+   "when": "A brand sent you a contract and you want to know if the deal is fair.",
+   "asks": [
+    "Is this brand deal fair?",
+    "What does perpetual usage mean?",
+    "Should I sign this collab agreement?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/creator-deal-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-sponsor-message",
+   "name": "Write a sponsor message",
+   "when": "A sponsor pays for a mention and you need words that sound like you.",
+   "asks": [
+    "Write a 60 second sponsor read from this brief.",
+    "Make this ad read sound like me.",
+    "Draft the sponsored segment for this week's episode.",
+    "What in this brief should I not say on air?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sponsor-read-script",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "Help me start a new podcast",
+   "start-a-new-podcast"
+  ],
+  [
+   "Put ten episodes in a good order with release dates",
+   "plan-a-season-of-episodes"
+  ],
+  [
+   "Ask an author to be a guest on my podcast",
+   "ask-someone-to-be-a-guest"
+  ],
+  [
+   "Questions for my interview with a chef",
+   "prepare-to-interview-a-guest"
+  ],
+  [
+   "Cut my 90 minute recording to 30 minutes",
+   "decide-what-to-cut-from-a-recording"
+  ],
+  [
+   "Show notes with time stamps for this episode",
+   "write-podcast-show-notes"
+  ],
+  [
+   "Script for a ten minute YouTube video",
+   "write-a-youtube-video-script"
+  ],
+  [
+   "A better title and chapters for my video",
+   "write-youtube-titles-and-descriptions"
+  ],
+  [
+   "Find the best short clips in this podcast",
+   "cut-long-videos-into-short-clips"
+  ],
+  [
+   "What should I check before I publish my video?",
+   "publish-a-video-well"
+  ],
+  [
+   "How do I get sponsors for my channel?",
+   "pitch-your-channel-to-sponsors"
+  ],
+  [
+   "Is this brand contract fair?",
+   "check-a-sponsor-deal-before-you-sign"
+  ]
+ ]
+}

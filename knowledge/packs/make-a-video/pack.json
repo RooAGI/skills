@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "make-a-video",
+  "description": "Ideas, scripts, shots and editing notes. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/make-a-video/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "make-a-video:plan-an-explainer-video",
+    "make-a-video:plan-a-short-product-demo-clip",
+    "make-a-video:list-the-extra-shots-to-film",
+    "make-a-video:write-a-photo-shot-list",
+    "make-a-video:check-a-filming-location",
+    "make-a-video:make-a-budget-for-a-shoot",
+    "make-a-video:write-a-quote-for-photo-or-video-work",
+    "make-a-video:get-permission-from-people-you-film",
+    "make-a-video:write-a-call-sheet-for-the-shoot-day",
+    "make-a-video:hand-your-footage-to-an-editor",
+    "make-a-video:write-subtitles-and-captions",
+    "make-a-video:send-finished-photos-or-films-to-a-client"
+  ],
+  "tags": [
+    "skills",
+    "make-a-video"
+  ]
+}

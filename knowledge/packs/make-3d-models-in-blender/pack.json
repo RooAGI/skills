@@ -1,0 +1,32 @@
+{
+  "format": "membrick-pack/1",
+  "name": "make-3d-models-in-blender",
+  "description": "Shape, light, materials and export. 15 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/make-3d-models-in-blender/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 15,
+  "sequence": [
+    "make-3d-models-in-blender:start-a-blender-model",
+    "make-3d-models-in-blender:model-machines-and-vehicles",
+    "make-3d-models-in-blender:sculpt-a-character-or-creature",
+    "make-3d-models-in-blender:turn-a-sculpt-into-a-clean-mesh",
+    "make-3d-models-in-blender:unwrap-a-model-for-textures-uv",
+    "make-3d-models-in-blender:make-materials-metal-wood-glass",
+    "make-3d-models-in-blender:light-a-scene",
+    "make-3d-models-in-blender:place-the-camera",
+    "make-3d-models-in-blender:render-the-final-picture",
+    "make-3d-models-in-blender:add-bones-to-a-character-rigging",
+    "make-3d-models-in-blender:animate-a-walk-or-a-movement",
+    "make-3d-models-in-blender:scatter-and-generate-with-geometry-nodes",
+    "make-3d-models-in-blender:make-a-low-poly-retro-look",
+    "make-3d-models-in-blender:make-a-model-lighter-for-games",
+    "make-3d-models-in-blender:export-a-model-to-unity-unreal-or-the-web"
+  ],
+  "tags": [
+    "skills",
+    "make-3d-models-in-blender"
+  ]
+}

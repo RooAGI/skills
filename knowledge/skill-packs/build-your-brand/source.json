@@ -1,0 +1,152 @@
+{
+ "name": "Build your brand",
+ "about": "Voice, position and a consistent look",
+ "topic": "Marketing",
+ "lists": [
+  "brand-copy",
+  "logos-images"
+ ],
+ "ask": "How should our brand sound?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "brand-guidelines",
+   "guide": true,
+   "when": "You want one page with your colors, fonts, logo rules and voice, or want new work to follow them."
+  },
+  {
+   "id": "find-out-what-your-brand-stands-for",
+   "name": "Find out what your brand stands for",
+   "when": "You are starting a brand or changing one and do not know yet what it should stand for.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/brand-discovery",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "choose-your-place-in-the-market",
+   "name": "Choose your place in the market",
+   "when": "You need to decide who you are for and why people should pick you.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/marketing/skills/positioning-and-messaging",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-customer-profile",
+   "name": "Make a customer profile",
+   "when": "You want a customer profile: who buys from you, what they need and what stops them.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-research/skills/user-persona",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "get-everyone-to-describe-the-company-the-same-way",
+   "name": "Get everyone to describe the company the same way",
+   "when": "Marketing, sales and the website all say something different about you.",
+   "asks": [
+    "Create our messaging.",
+    "Write our value proposition.",
+    "Build a message house.",
+    "Make marketing, sales and product say the same thing."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/messaging-framework",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-if-your-positioning-is-clear",
+   "name": "Check if your positioning is clear",
+   "when": "Your profile or website sounds like everyone else.",
+   "project": "Ootto-AI/claude-content-skills",
+   "author": "Ootto-AI",
+   "license": "MIT",
+   "url": "https://github.com/Ootto-AI/claude-content-skills/tree/b0331c0ca52afe040176bc635e94e8665a50751a/skills/positioning-audit",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "find-a-name-for-a-product-or-company",
+   "name": "Find a name for a product or company",
+   "when": "You need name ideas and a way to choose between them.",
+   "asks": [
+    "Name this product.",
+    "Brainstorm names for our feature.",
+    "Choose between these name candidates.",
+    "Name our company."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/product-naming",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "choose-your-brand-s-tone-of-voice",
+   "name": "Choose your brand's tone of voice",
+   "when": "You want to choose the tone and words your brand should use.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/brand-voice",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "choose-logo-rules-colors-and-fonts",
+   "name": "Choose logo rules, colors and fonts",
+   "when": "You are setting up the look of a brand or it looks different everywhere.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/product/skills/brand-identity",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "We are starting a brand, what should it stand for?",
+   "find-out-what-your-brand-stands-for"
+  ],
+  [
+   "Why should people choose us over competitors?",
+   "choose-your-place-in-the-market"
+  ],
+  [
+   "Make a customer profile for my bakery",
+   "make-a-customer-profile"
+  ],
+  [
+   "Sales and marketing describe our company differently",
+   "get-everyone-to-describe-the-company-the-same-way"
+  ],
+  [
+   "Our website sounds like everyone else",
+   "check-if-your-positioning-is-clear"
+  ],
+  [
+   "Name ideas for my new company",
+   "find-a-name-for-a-product-or-company"
+  ],
+  [
+   "What tone and words should our brand use?",
+   "choose-your-brand-s-tone-of-voice"
+  ],
+  [
+   "Choose colors and fonts for our brand",
+   "choose-logo-rules-colors-and-fonts"
+  ],
+  [
+   "Our logo looks different everywhere",
+   "choose-logo-rules-colors-and-fonts"
+  ],
+  [
+   "Make brand guidelines from our website",
+   "brand-guidelines"
+  ]
+ ]
+}

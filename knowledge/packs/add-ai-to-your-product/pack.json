@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "add-ai-to-your-product",
+  "description": "Search, prompts and testing. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/add-ai-to-your-product/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "add-ai-to-your-product:plan-an-ai-feature",
+    "add-ai-to-your-product:work-out-what-the-ai-will-cost",
+    "add-ai-to-your-product:fix-a-prompt-that-does-not-work",
+    "add-ai-to-your-product:let-the-ai-answer-from-your-documents",
+    "add-ai-to-your-product:choose-embeddings-and-cut-up-documents",
+    "add-ai-to-your-product:test-if-your-ai-feature-really-works",
+    "add-ai-to-your-product:connect-your-product-to-ai-agents-mcp",
+    "add-ai-to-your-product:decide-what-the-agent-may-do-alone",
+    "add-ai-to-your-product:design-a-phone-or-voice-assistant",
+    "add-ai-to-your-product:see-what-your-ai-does-after-launch",
+    "add-ai-to-your-product:decide-if-you-should-fine-tune-a-model",
+    "add-ai-to-your-product:describe-a-dataset-so-others-can-trust-it"
+  ],
+  "tags": [
+    "skills",
+    "add-ai-to-your-product"
+  ]
+}

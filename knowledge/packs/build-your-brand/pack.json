@@ -1,0 +1,26 @@
+{
+  "format": "membrick-pack/1",
+  "name": "build-your-brand",
+  "description": "Voice, position and a consistent look. 9 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/build-your-brand/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 9,
+  "sequence": [
+    "build-your-brand:brand-guidelines",
+    "build-your-brand:find-out-what-your-brand-stands-for",
+    "build-your-brand:choose-your-place-in-the-market",
+    "build-your-brand:make-a-customer-profile",
+    "build-your-brand:get-everyone-to-describe-the-company-the-same-way",
+    "build-your-brand:check-if-your-positioning-is-clear",
+    "build-your-brand:find-a-name-for-a-product-or-company",
+    "build-your-brand:choose-your-brand-s-tone-of-voice",
+    "build-your-brand:choose-logo-rules-colors-and-fonts"
+  ],
+  "tags": [
+    "skills",
+    "build-your-brand"
+  ]
+}

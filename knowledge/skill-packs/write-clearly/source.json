@@ -1,0 +1,173 @@
+{
+ "name": "Write clearly",
+ "about": "Edit, simplify and make text sound like you",
+ "topic": "Writing",
+ "lists": [
+  "natural-writing",
+  "edit-clearly",
+  "translate"
+ ],
+ "ask": "Make this sound less like AI",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "outline-before-you-write",
+   "name": "Outline before you write",
+   "when": "You need to start a report, memo or article and want the structure right first.",
+   "asks": [
+    "Help me start this document.",
+    "Outline before I write.",
+    "Why do my docs get rewritten from scratch in review?",
+    "Get sign-off before drafting."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/outline-before-prose",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "put-it-in-plain-words",
+   "name": "Put it in plain words",
+   "when": "A text is full of jargon and you want it easier to understand.",
+   "asks": [
+    "Make this readable.",
+    "Translate this for non-experts.",
+    "De-jargon this announcement.",
+    "Rewrite this so my parents/customers/new hires understand it."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/plain-language-rewrite",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-it-sound-human",
+   "name": "Make it sound human",
+   "when": "A text sounds like AI wrote it and you want it to sound like you.",
+   "project": "Ootto-AI/claude-content-skills",
+   "author": "Ootto-AI",
+   "license": "MIT",
+   "url": "https://github.com/Ootto-AI/claude-content-skills/tree/b0331c0ca52afe040176bc635e94e8665a50751a/skills/humanizer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "fix-the-tone-of-a-message",
+   "name": "Fix the tone of a message",
+   "when": "A message sounds rude, cold, unsure or too long.",
+   "asks": [
+    "Rewrite this so I sound more confident, not apologetic.",
+    "Soften this message to my landlord but keep it firm.",
+    "Make this shorter and warmer."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/tone-fixer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "proofread-grammar-and-flow",
+   "name": "Proofread grammar and flow",
+   "when": "You want an article, letter or essay proofread, with mistakes found and explained.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-toolkit/skills/grammar-check",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "summarize-a-long-report-for-a-busy-reader",
+   "name": "Summarize a long report for a busy reader",
+   "when": "Your boss, board or client needs one page they can act on.",
+   "asks": [
+    "Create a one-pager from this proposal for the CEO",
+    "Turn these findings into an exec summary"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/executive-summary",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "translate-a-text",
+   "name": "Translate a text",
+   "when": "You need a document or email in another language that reads naturally.",
+   "asks": [
+    "Translate this document.",
+    "Translate this email into Spanish.",
+    "Improve this machine translation.",
+    "Translate this keeping the tone."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/professional-translator",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-style-guide",
+   "name": "Write a style guide",
+   "when": "Several people write for you and it should sound like one voice.",
+   "asks": [
+    "Write a content style guide.",
+    "Write a voice and tone guide.",
+    "Set editorial guidelines for the team.",
+    "Write our UX-writing standards."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/content-style-guide",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Make this easier to understand",
+   "put-it-in-plain-words"
+  ],
+  [
+   "This sounds like ChatGPT",
+   "make-it-sound-human"
+  ],
+  [
+   "Does this email sound rude?",
+   "fix-the-tone-of-a-message"
+  ],
+  [
+   "Check my grammar",
+   "proofread-grammar-and-flow"
+  ],
+  [
+   "Summarize this report for my boss",
+   "summarize-a-long-report-for-a-busy-reader"
+  ],
+  [
+   "Translate this letter into Spanish",
+   "translate-a-text"
+  ],
+  [
+   "Help me start writing this report",
+   "outline-before-you-write"
+  ],
+  [
+   "We need a voice and tone guide",
+   "write-a-style-guide"
+  ],
+  [
+   "Explain this insurance text without jargon",
+   "put-it-in-plain-words"
+  ],
+  [
+   "Make me sound more confident",
+   "fix-the-tone-of-a-message"
+  ],
+  [
+   "Proofread this article",
+   "proofread-grammar-and-flow"
+  ]
+ ]
+}

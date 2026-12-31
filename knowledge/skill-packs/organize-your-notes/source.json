@@ -1,0 +1,189 @@
+{
+ "name": "Organize your notes",
+ "about": "Turn loose notes into something you can use",
+ "topic": "Planning",
+ "lists": [
+  "notes"
+ ],
+ "ask": "How should I organize my notes?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "set-up-notes-you-will-use",
+   "name": "Set up notes you will use",
+   "when": "Your notes are a mess, or you never open them again.",
+   "asks": [
+    "Help me set up a note-taking system that I'll actually use.",
+    "My notes are a mess — how should I organize them?",
+    "What's a good note system for studying?",
+    "I take notes but never look at them again. Fix that.",
+    "Set me up a simple notes system, not an elaborate one."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/note-taking-system",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "turn-a-voice-note-into-a-document",
+   "name": "Turn a voice note into a document",
+   "when": "You talked instead of typing and want clean text.",
+   "asks": [
+    "Clean up this voice note into an email.",
+    "I am dictating. Write this up properly.",
+    "Turn this recording of me thinking aloud into notes.",
+    "Make a brief from what I just said."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/voice-note-to-document",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "draw-a-mind-map",
+   "name": "Draw a mind map",
+   "when": "You want to see a topic or a pile of ideas as branches.",
+   "asks": [
+    "Organize ideas.",
+    "Break a topic into branches.",
+    "Summarize something as a mind map."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/mind-map",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "build-a-second-brain",
+   "name": "Build a second brain",
+   "when": "You keep a folder of notes, for example in Obsidian, and want your assistant to file, link and answer from them.",
+   "project": "coreyhaines31/makerskills",
+   "author": "coreyhaines31",
+   "license": "MIT",
+   "url": "https://github.com/coreyhaines31/makerskills/tree/d1ca17e61d017b2c68570e7b5261546efcda88d2/skills/second-brain",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "clean-up-a-notion-database",
+   "name": "Clean up a Notion database",
+   "when": "Your Notion tracker has old, empty or double entries.",
+   "asks": [
+    "Clean up my Notion projects database in Cowork.",
+    "Find the stale and duplicate entries in my tracker and fix them.",
+    "My Notion CRM is a mess — audit it and show me the plan.",
+    "Tidy my tasks DB: fill blanks, archive dead rows, fix statuses."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/notion-db-hygiene",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "organize-files-into-folders",
+   "name": "Organize files into folders",
+   "when": "You do not know where files should go.",
+   "asks": [
+    "Organize our shared drive.",
+    "Design a folder structure for the project.",
+    "Where should things live?",
+    "Our files are chaos."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/folder-structure-designer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "clean-up-a-shared-drive",
+   "name": "Clean up a shared drive",
+   "when": "Your team drive is full of old files and nobody dares to delete anything.",
+   "asks": [
+    "Our shared drive is a disaster.",
+    "Clean up the team drive.",
+    "Who owns all these folders?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/shared-drive-cleanup",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "move-old-work-out-of-the-way",
+   "name": "Move old work out of the way",
+   "when": "Finished projects clutter the place where you work.",
+   "asks": [
+    "Set up an archiving system.",
+    "Our workspace is drowning in old projects.",
+    "Make history findable without cluttering today."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/archive-strategy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "keep-a-team-wiki-alive",
+   "name": "Keep a team wiki alive",
+   "when": "Your wiki or knowledge base is out of date and nobody looks after it.",
+   "asks": [
+    "Our wiki is a graveyard.",
+    "Who maintains the knowledge base?",
+    "Set up knowledge management that lasts."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/knowledge-gardening",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "My notes are a mess",
+   "set-up-notes-you-will-use"
+  ],
+  [
+   "Clean up this voice memo into text",
+   "turn-a-voice-note-into-a-document"
+  ],
+  [
+   "Make a mind map of this topic",
+   "draw-a-mind-map"
+  ],
+  [
+   "Save this article to my Obsidian vault",
+   "build-a-second-brain"
+  ],
+  [
+   "Find duplicates in my Notion tracker",
+   "clean-up-a-notion-database"
+  ],
+  [
+   "How should I name and sort my folders?",
+   "organize-files-into-folders"
+  ],
+  [
+   "Our team drive is a disaster",
+   "clean-up-a-shared-drive"
+  ],
+  [
+   "Where do I put old projects?",
+   "move-old-work-out-of-the-way"
+  ],
+  [
+   "Nobody updates our wiki",
+   "keep-a-team-wiki-alive"
+  ],
+  [
+   "I take notes but never read them again",
+   "set-up-notes-you-will-use"
+  ]
+ ]
+}

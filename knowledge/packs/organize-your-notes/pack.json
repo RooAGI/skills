@@ -1,0 +1,26 @@
+{
+  "format": "membrick-pack/1",
+  "name": "organize-your-notes",
+  "description": "Turn loose notes into something you can use. 9 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/organize-your-notes/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 9,
+  "sequence": [
+    "organize-your-notes:set-up-notes-you-will-use",
+    "organize-your-notes:turn-a-voice-note-into-a-document",
+    "organize-your-notes:draw-a-mind-map",
+    "organize-your-notes:build-a-second-brain",
+    "organize-your-notes:clean-up-a-notion-database",
+    "organize-your-notes:organize-files-into-folders",
+    "organize-your-notes:clean-up-a-shared-drive",
+    "organize-your-notes:move-old-work-out-of-the-way",
+    "organize-your-notes:keep-a-team-wiki-alive"
+  ],
+  "tags": [
+    "skills",
+    "organize-your-notes"
+  ]
+}

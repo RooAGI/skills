@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "keep-software-safe",
+  "description": "Threats, settings and code checks. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/keep-software-safe/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "keep-software-safe:check-your-app-before-you-share-it",
+    "keep-software-safe:find-how-your-app-could-be-attacked",
+    "keep-software-safe:review-code-for-security-holes",
+    "keep-software-safe:protect-logins-forms-and-uploads",
+    "keep-software-safe:check-the-packages-you-use",
+    "keep-software-safe:decide-which-security-alerts-to-fix-first",
+    "keep-software-safe:make-github-actions-safe",
+    "keep-software-safe:spot-text-that-tries-to-trick-your-ai",
+    "keep-software-safe:respond-when-you-have-been-hacked",
+    "keep-software-safe:write-a-security-test-report"
+  ],
+  "tags": [
+    "skills",
+    "keep-software-safe"
+  ]
+}

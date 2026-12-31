@@ -1,0 +1,25 @@
+{
+  "format": "membrick-pack/1",
+  "name": "care-for-an-older-relative",
+  "description": "Plan care, share the work and look after yourself. 8 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/care-for-an-older-relative/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 8,
+  "sequence": [
+    "care-for-an-older-relative:share-the-caring",
+    "care-for-an-older-relative:hold-a-family-meeting-about-care",
+    "care-for-an-older-relative:choose-the-right-kind-of-care",
+    "care-for-an-older-relative:check-a-care-home-contract",
+    "care-for-an-older-relative:understand-power-of-attorney",
+    "care-for-an-older-relative:put-your-affairs-in-order",
+    "care-for-an-older-relative:protect-older-parents-from-scams",
+    "care-for-an-older-relative:are-you-burning-out-as-a-carer"
+  ],
+  "tags": [
+    "skills",
+    "care-for-an-older-relative"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+ "name": "Review a contract",
+ "about": "Understand and question an agreement before you sign it",
+ "topic": "Money and law",
+ "lists": [
+  "contracts-law"
+ ],
+ "ask": "What should worry me in this contract?",
+ "version": "1.0.0",
+ "care": "This is general information, not legal advice. Laws differ between countries and states, so check the local rules, and ask a lawyer about anything important.",
+ "skills": [
+  {
+   "id": "contract-and-proposal-writer",
+   "guide": true,
+   "when": "You need a first draft of a contract or business proposal to take to a lawyer."
+  },
+  {
+   "id": "what-should-worry-me-in-this-contract",
+   "name": "What should worry me in this contract?",
+   "when": "You are about to sign a contract and want the risky parts explained in plain words.",
+   "asks": [
+    "Check this freelance contract before I sign it.",
+    "What am I actually agreeing to in this lease?",
+    "Are there red flags in this employment offer's fine print?",
+    "Explain the risky clauses in this service agreement.",
+    "This NDA feels one-sided — what should I push back on?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/contract-red-flags",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "explain-one-clause",
+   "name": "Explain one clause",
+   "when": "You want to know what one clause means, such as indemnity, liability, arbitration or termination, and what to ask for instead.",
+   "asks": [
+    "Decode legal language.",
+    "Explain a term in a contract.",
+    "Assess whether a provision is standard."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/clause-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-an-nda",
+   "name": "Check an NDA",
+   "when": "You were asked to sign a non-disclosure or confidentiality agreement (NDA).",
+   "asks": [
+    "Analyse this NDA",
+    "Review this confidentiality agreement",
+    "Is this NDA standard or unusual?",
+    "What should I negotiate in this mutual NDA?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/nda-analyser",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-a-supplier-or-software-contract",
+   "name": "Check a supplier or software contract",
+   "when": "Your business is about to buy software (SaaS) or a service, and you want the agreement checked before you buy.",
+   "asks": [
+    "Review a vendor contract.",
+    "Check a SaaS/MSA/subscription agreement.",
+    "Prepare negotiation points before signing."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/vendor-contract-checklist",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "understand-a-severance-offer",
+   "name": "Understand a severance offer",
+   "when": "You lost your job and were offered a severance or separation agreement to sign.",
+   "asks": [
+    "Decode my severance.",
+    "Is this severance offer normal?",
+    "Review my separation agreement.",
+    "Should I sign this release?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/severance-agreement-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "understand-a-timeshare-contract",
+   "name": "Understand a timeshare contract",
+   "when": "You are buying, or want to get out of, a timeshare or vacation ownership.",
+   "asks": [
+    "Review this timeshare.",
+    "Decode my timeshare contract.",
+    "Can I get out of a timeshare?",
+    "Is this vacation ownership worth it?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/timeshare-contract-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-a-wedding-supplier-contract",
+   "name": "Check a wedding supplier contract",
+   "when": "You are about to sign with a wedding venue, photographer, caterer or band.",
+   "asks": [
+    "Review this venue contract.",
+    "Is this photographer contract normal?",
+    "What if we have to postpone?",
+    "Decode this caterer agreement."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/wedding-vendor-contract-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "keep-track-of-contract-renewals",
+   "name": "Keep track of contract renewals",
+   "when": "You want to stop contracts from renewing automatically and know the date to cancel by.",
+   "asks": [
+    "Track our contracts and renewals.",
+    "We got auto-renewed again.",
+    "Do we have to decide on this vendor?",
+    "Set up renewal management."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/contract-renewal-tracker",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-demand-letter",
+   "name": "Write a demand letter",
+   "when": "Someone owes you money or broke an agreement, and you want to write formally before legal action.",
+   "asks": [
+    "Write a demand letter.",
+    "Send a formal demand for payment.",
+    "Draft a cease-and-desist."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/demand-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "What should worry me in this contract?",
+   "what-should-worry-me-in-this-contract"
+  ],
+  [
+   "What does this indemnity clause mean?",
+   "explain-one-clause"
+  ],
+  [
+   "Is this NDA normal?",
+   "check-an-nda"
+  ],
+  [
+   "Check this SaaS agreement before we buy",
+   "check-a-supplier-or-software-contract"
+  ],
+  [
+   "Should I sign this severance agreement?",
+   "understand-a-severance-offer"
+  ],
+  [
+   "Can I get out of my timeshare?",
+   "understand-a-timeshare-contract"
+  ],
+  [
+   "Is this photographer contract okay for our wedding?",
+   "check-a-wedding-supplier-contract"
+  ],
+  [
+   "We got auto-renewed again. How do we stop that?",
+   "keep-track-of-contract-renewals"
+  ],
+  [
+   "Write a formal letter demanding payment",
+   "write-a-demand-letter"
+  ],
+  [
+   "Draft a freelance contract for a client",
+   "contract-and-proposal-writer"
+  ],
+  [
+   "Are there red flags in this lease?",
+   "what-should-worry-me-in-this-contract"
+  ]
+ ]
+}

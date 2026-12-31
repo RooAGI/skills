@@ -1,0 +1,202 @@
+{
+ "name": "Get found in search",
+ "about": "Google and AI search",
+ "topic": "Marketing",
+ "lists": [
+  "seo"
+ ],
+ "ask": "Why isn't my website on Google?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "find-keywords-people-search-for",
+   "name": "Find keywords people search for",
+   "when": "You want to know which keywords to write about: the words your customers type into Google.",
+   "project": "Ryze-AI-Adgent/seo-skills",
+   "author": "Ryze-AI-Adgent",
+   "license": "MIT",
+   "url": "https://github.com/Ryze-AI-Adgent/seo-skills/tree/b7e0448f31903070159fcc072d2bf340926583d6/skills/seo-keyword-research",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-why-google-does-not-show-your-pages",
+   "name": "Check why Google does not show your pages",
+   "when": "Your pages are missing from Google or dropped, and you want the technical problems in order of importance.",
+   "asks": [
+    "Run a technical SEO audit on this crawl export.",
+    "Why is this page not indexed?",
+    "Organic traffic dropped after our migration. What should I check?",
+    "Review my robots file and sitemap."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/technical-seo-audit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-an-article-that-can-rank",
+   "name": "Plan an article that can rank",
+   "when": "You want to write an article or page for one keyword and need an outline of what it must cover.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/seo-content-brief",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "find-old-pages-that-need-an-update",
+   "name": "Find old pages that need an update",
+   "when": "Old blog posts are losing visitors and you want to know which posts to refresh first.",
+   "project": "Affitor/affiliate-skills",
+   "author": "Affitor",
+   "license": "MIT",
+   "url": "https://github.com/Affitor/affiliate-skills/tree/f4cb063a0ee83b1b9e5167e396ab46cc9123dadc/skills/blog/content-decay-detector",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "show-up-in-local-searches-and-maps",
+   "name": "Show up in local searches and maps",
+   "when": "You run a shop, clinic or restaurant and want people nearby to find you on Google Maps.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/local-seo-optimizer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-your-google-business-profile",
+   "name": "Write your Google Business Profile",
+   "when": "You need the description, services and posts for your Google or Apple business listing.",
+   "asks": [
+    "Write my business profile description",
+    "Improve my listing",
+    "Write plain service descriptions",
+    "Draft answers to common customer questions"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/local-listing-profile-copy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-mentioned-by-ai-assistants",
+   "name": "Get mentioned by AI assistants",
+   "when": "You want ChatGPT, Gemini or Perplexity to mention your business in their answers.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/demand-generation/skills/ai-search-optimization",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-page-ai-assistants-can-read",
+   "name": "Make a page AI assistants can read",
+   "when": "You want one page with prices, hours and facts that AI assistants can read correctly.",
+   "asks": [
+    "Why does the AI give the wrong hours for my shop?",
+    "Write a facts page so assistants describe our business correctly",
+    "Make our small business ready for customers who use agents",
+    "What should our site say so AI answers are right?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/agent-ready-business-page",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "add-structured-data-to-a-page",
+   "name": "Add structured data to a page",
+   "when": "You want stars, prices or questions to show in search results and need the schema code.",
+   "asks": [
+    "Add schema markup to this page.",
+    "Write JSON-LD for our product pages.",
+    "Get rich snippets for our FAQ.",
+    "Make this page eligible for star ratings in search."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/schema-markup",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "ask-other-sites-to-link-to-you",
+   "name": "Ask other sites to link to you",
+   "when": "You want links from other websites and need honest emails that do not look like spam.",
+   "project": "Illyism/seo-skills",
+   "author": "Illyism",
+   "license": "MIT",
+   "url": "https://github.com/Illyism/seo-skills/tree/2a9cbc690e88c286841500484602b854fc593de1/seo/honest-link-outreach",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "move-a-website-without-losing-visitors",
+   "name": "Move a website without losing visitors",
+   "when": "You change your domain name or web addresses and want to keep your place in Google.",
+   "project": "Illyism/seo-skills",
+   "author": "Illyism",
+   "license": "MIT",
+   "url": "https://github.com/Illyism/seo-skills/tree/2a9cbc690e88c286841500484602b854fc593de1/seo/domain-migration",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-many-pages-from-one-template",
+   "name": "Make many pages from one template",
+   "when": "You want a page for every city, product or use case without Google seeing them as thin copies.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/demand-generation/skills/programmatic-seo",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "Which keywords should we write about?",
+   "find-keywords-people-search-for"
+  ],
+  [
+   "My site does not show up on Google",
+   "check-why-google-does-not-show-your-pages"
+  ],
+  [
+   "Outline an article that can rank for a keyword",
+   "plan-an-article-that-can-rank"
+  ],
+  [
+   "Old blog posts are losing visitors",
+   "find-old-pages-that-need-an-update"
+  ],
+  [
+   "People nearby cannot find my bakery on Google Maps",
+   "show-up-in-local-searches-and-maps"
+  ],
+  [
+   "Write the description for our Google Business Profile",
+   "write-your-google-business-profile"
+  ],
+  [
+   "ChatGPT never mentions our company",
+   "get-mentioned-by-ai-assistants"
+  ],
+  [
+   "We are changing our domain name",
+   "move-a-website-without-losing-visitors"
+  ],
+  [
+   "How do we get other websites to link to us?",
+   "ask-other-sites-to-link-to-you"
+  ],
+  [
+   "Show star ratings in search results",
+   "add-structured-data-to-a-page"
+  ],
+  [
+   "Create a page for every city we serve",
+   "make-many-pages-from-one-template"
+  ]
+ ]
+}

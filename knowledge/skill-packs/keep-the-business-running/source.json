@@ -1,0 +1,235 @@
+{
+ "name": "Keep the business running",
+ "about": "Procedures, suppliers, bookkeeping and cash",
+ "topic": "Business",
+ "lists": [
+  "run-operations",
+  "accounting-tax"
+ ],
+ "ask": "Write down how we do this job",
+ "version": "1.0.0",
+ "care": "This is general information, not financial or tax advice. Rules and numbers differ between countries and change every year, so check them first.",
+ "skills": [
+  {
+   "id": "write-down-how-a-task-is-done",
+   "name": "Write down how a task is done",
+   "when": "Only one person knows how to do a job, for example how to close the shop, and you want clear steps anyone can follow.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/process-documentation",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-the-staff-schedule",
+   "name": "Make the staff schedule",
+   "when": "You need a weekly rota that covers the busy hours, fits when people can work and stays within the wage budget.",
+   "asks": [
+    "Build a shift schedule.",
+    "Staff a rota.",
+    "Plan coverage for a restaurant/retail/shift-based team."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/shift-schedule-builder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "forecast-your-cash",
+   "name": "Forecast your cash",
+   "when": "You worry about running out of cash and want to see money in and out for the next 13 weeks.",
+   "asks": [
+    "Build a cash flow forecast.",
+    "Make me a 13-week cash flow.",
+    "Can we cover payroll next month?",
+    "Plan around a cash crunch."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/cash-flow-forecast",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "sort-your-bookkeeping",
+   "name": "Sort your bookkeeping",
+   "when": "Your bank transactions are a mess and you want them in clear categories for your accountant.",
+   "asks": [
+    "How to categorize expenses/transactions?",
+    "Set up a chart of accounts.",
+    "Organize bookkeeping.",
+    "Sort bank transactions into the right buckets."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/bookkeeping-categorization",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "compare-budget-with-actual-spending",
+   "name": "Compare budget with actual spending",
+   "when": "You spent more or less than the budget and must explain why.",
+   "asks": [
+    "Write the variance commentary for our finance review"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/budget-variance-analysis",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-an-expense-policy",
+   "name": "Write an expense policy",
+   "when": "Staff ask what they can claim back and you want simple rules for travel, meals and receipts.",
+   "asks": [
+    "Write an expense policy.",
+    "Write a reimbursement policy.",
+    "Write our travel and expense policy.",
+    "Set spending guidelines for the team."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/expense-policy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-payroll-before-payday",
+   "name": "Check payroll before payday",
+   "when": "Payroll runs tomorrow and you want to catch wrong salaries, leavers still being paid or missing money.",
+   "asks": [
+    "Check payroll before it runs tomorrow",
+    "Have my agent review Gusto before payday",
+    "Pre-payroll checklist",
+    "Tell me if this month's payroll looks wrong"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/payroll-eve-check",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "ask-suppliers-for-offers",
+   "name": "Ask suppliers for offers",
+   "when": "You want several suppliers to send offers you can compare fairly.",
+   "asks": [
+    "Write an RFP.",
+    "Write a request for quotes.",
+    "Write a tender for this project.",
+    "Solicit and compare vendor proposals."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/rfp-writer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "choose-a-supplier-or-software",
+   "name": "Choose a supplier or software",
+   "when": "You compare vendors, tools or agencies and want to pick one and agree fair terms.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/vendor-evaluation",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "score-a-supplier-you-already-use",
+   "name": "Score a supplier you already use",
+   "when": "You have a supplier and want to check quality, delivery and cost before a review meeting.",
+   "asks": [
+    "Review supplier performance.",
+    "Prepare a quarterly business review for a vendor.",
+    "Score a supplier on OTIF and quality.",
+    "Decide whether to escalate.",
+    "Exit a supplier."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/supplier-scorecard",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-for-when-things-go-wrong",
+   "name": "Plan for when things go wrong",
+   "when": "You want the business to keep going if the office burns down or floods, systems fail or a key person or supplier is lost.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/operations/skills/business-continuity-and-resilience",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "know-which-papers-to-keep",
+   "name": "Know which papers to keep",
+   "when": "You want to know how long to keep tax papers, contracts and receipts, and what you can shred.",
+   "asks": [
+    "How long do I keep tax documents?",
+    "Can I shred this?",
+    "Set up a document retention system.",
+    "What papers does my small business need to keep?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/document-retention-map",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Only Maria knows how to close the shop at night. Write it down",
+   "write-down-how-a-task-is-done"
+  ],
+  [
+   "Make a staff rota for our cafe",
+   "make-the-staff-schedule"
+  ],
+  [
+   "Will we run out of cash next month?",
+   "forecast-your-cash"
+  ],
+  [
+   "Put my bank transactions into categories",
+   "sort-your-bookkeeping"
+  ],
+  [
+   "Why did we go over budget this month?",
+   "compare-budget-with-actual-spending"
+  ],
+  [
+   "Rules for travel and meal expenses",
+   "write-an-expense-policy"
+  ],
+  [
+   "Check payroll before it runs tomorrow",
+   "check-payroll-before-payday"
+  ],
+  [
+   "Get comparable offers from three suppliers",
+   "ask-suppliers-for-offers"
+  ],
+  [
+   "Which software vendor should we choose?",
+   "choose-a-supplier-or-software"
+  ],
+  [
+   "Our supplier keeps delivering late",
+   "score-a-supplier-you-already-use"
+  ],
+  [
+   "What if the office burns down or floods?",
+   "plan-for-when-things-go-wrong"
+  ],
+  [
+   "How long must I keep receipts and tax papers?",
+   "know-which-papers-to-keep"
+  ]
+ ]
+}

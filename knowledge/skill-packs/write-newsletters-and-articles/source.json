@@ -1,0 +1,217 @@
+{
+ "name": "Write newsletters and articles",
+ "about": "Plan, write and reuse content",
+ "topic": "Writing",
+ "lists": [
+  "blogs-content",
+  "email-marketing"
+ ],
+ "ask": "Turn this article into a newsletter",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "write-a-newsletter-issue",
+   "name": "Write a newsletter issue",
+   "when": "You want to write this week's newsletter or email issue, for example on Substack.",
+   "asks": [
+    "Write a newsletter.",
+    "Write this week's Substack issue.",
+    "Turn these notes into a sendable newsletter.",
+    "Write a subject line and hook for my email issue."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/newsletter-writer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-and-grow-a-newsletter",
+   "name": "Plan and grow a newsletter",
+   "when": "You are starting a newsletter, or readers are leaving and you want to know why.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/marketing/skills/newsletter-writer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-better-headline",
+   "name": "Write a better headline",
+   "when": "An article, post or email needs a title or subject line people want to open.",
+   "asks": [
+    "Write headline options for this page.",
+    "Give me subject lines for this email.",
+    "Improve this weak headline.",
+    "Write a hook for this ad."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/headline-options",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-a-content-calendar",
+   "name": "Plan a content calendar",
+   "when": "You need a plan of what to publish each week or month.",
+   "asks": [
+    "Give me a monthly editorial calendar for my newsletter",
+    "Plan my LinkedIn content for the next month"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/content-calendar",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "update-an-old-article",
+   "name": "Update an old article",
+   "when": "An old blog post is out of date or gets fewer readers than before.",
+   "project": "Illyism/seo-skills",
+   "author": "Illyism",
+   "license": "MIT",
+   "url": "https://github.com/Illyism/seo-skills/tree/2a9cbc690e88c286841500484602b854fc593de1/seo/blog-refresher",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-series-of-emails",
+   "name": "Write a series of emails",
+   "when": "New people signed up and you want a welcome series or a set of emails that follow each other.",
+   "project": "emotixco/claude-skills-founder",
+   "author": "emotixco",
+   "license": "MIT",
+   "url": "https://github.com/emotixco/claude-skills-founder/tree/191d046bbf01e111bbd4e00201093c6fd12ebe5f/plugin/skills/email-sequence",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "keep-your-emails-out-of-spam",
+   "name": "Keep your emails out of spam",
+   "when": "Your emails land in the spam folder or few people open them.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/email-deliverability",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-press-release",
+   "name": "Write a press release",
+   "when": "You have news and want a press release for newspapers and websites.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/press-release",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "ask-a-journalist-to-cover-your-story",
+   "name": "Ask a journalist to cover your story",
+   "when": "You want to email a reporter about your news or idea.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/media-pitch",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "pitch-an-article-to-an-editor",
+   "name": "Pitch an article to an editor",
+   "when": "You are a writer and want a magazine or newspaper to accept your article idea.",
+   "asks": [
+    "Pitch this story to an editor.",
+    "Sell an editor on this angle.",
+    "Write a query letter to a publication.",
+    "Why now for this feature story?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/story-pitch",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "practice-for-a-press-interview",
+   "name": "Practice for a press interview",
+   "when": "A reporter will interview you and you want to practice hard questions.",
+   "asks": [
+    "Media-train me.",
+    "Simulate a press interview.",
+    "Prep me for a journalist call.",
+    "How will this announcement be covered?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/the-journalist-call",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "adapt-a-slogan-for-another-country",
+   "name": "Adapt a slogan for another country",
+   "when": "A translated ad or slogan sounds flat in the other language.",
+   "asks": [
+    "Adapt this tagline for Japan.",
+    "Transcreate our campaign for the German market.",
+    "This translation is correct but flat.",
+    "Localise this slogan, not just translate it."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/transcreation",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Write this week's newsletter from my notes",
+   "write-a-newsletter-issue"
+  ],
+  [
+   "People keep leaving my newsletter",
+   "plan-and-grow-a-newsletter"
+  ],
+  [
+   "Give me ten headlines for this article",
+   "write-a-better-headline"
+  ],
+  [
+   "What should I publish each week this month?",
+   "plan-a-content-calendar"
+  ],
+  [
+   "My old blog post is out of date",
+   "update-an-old-article"
+  ],
+  [
+   "Welcome emails for new subscribers",
+   "write-a-series-of-emails"
+  ],
+  [
+   "Why do my emails go to the spam folder?",
+   "keep-your-emails-out-of-spam"
+  ],
+  [
+   "Press release for our new shop",
+   "write-a-press-release"
+  ],
+  [
+   "Email a reporter about our story",
+   "ask-a-journalist-to-cover-your-story"
+  ],
+  [
+   "Pitch my article idea to a magazine editor",
+   "pitch-an-article-to-an-editor"
+  ],
+  [
+   "Practice a press interview with hard questions",
+   "practice-for-a-press-interview"
+  ],
+  [
+   "Make our slogan work in Spanish",
+   "adapt-a-slogan-for-another-country"
+  ]
+ ]
+}

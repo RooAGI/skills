@@ -1,0 +1,245 @@
+{
+ "name": "Make a page that sells",
+ "about": "Landing pages, forms and tests",
+ "topic": "Marketing",
+ "lists": [
+  "websites-that-sell"
+ ],
+ "ask": "Why don't visitors sign up?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "popup-cro",
+   "guide": true,
+   "when": "You want a popup on your website that gets sign-ups without annoying people."
+  },
+  {
+   "id": "paywall-upgrade-cro",
+   "guide": true,
+   "when": "Your app has free users and you want a better screen that asks them to upgrade and pay."
+  },
+  {
+   "id": "write-a-landing-page",
+   "name": "Write a landing page",
+   "when": "You need the words for a page about one product, offer or sign-up.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/landing-page-copy",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-long-sales-page",
+   "name": "Write a long sales page",
+   "when": "You sell a course or an expensive offer and one page must do all the selling.",
+   "asks": [
+    "Write a sales page.",
+    "Write a long-form sales letter.",
+    "Write the page for my course.",
+    "Write direct-response copy that closes."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sales-page",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "say-what-you-do-in-one-sentence",
+   "name": "Say what you do in one sentence",
+   "when": "People do not understand what you sell or why it is better.",
+   "asks": [
+    "Write a value prop.",
+    "Write our value proposition.",
+    "Write a one-liner for the product.",
+    "What do we even say we do?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/value-proposition",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "ask-a-customer-for-a-testimonial",
+   "name": "Ask a customer for a testimonial",
+   "when": "You want happy customers to write a few good words or a review.",
+   "asks": [
+    "How do I ask a client for a testimonial?",
+    "Write a message requesting a review from a happy customer.",
+    "Get me a specific testimonial, not just 'they were great'.",
+    "Should I ask for a written or video testimonial, and how?",
+    "How do I request a case-study quote after finishing a project?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/testimonial-request",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "pick-the-best-quote-from-a-review",
+   "name": "Pick the best quote from a review",
+   "when": "You have a long review or interview and want one short quote to show.",
+   "asks": [
+    "Make a pull-quote.",
+    "Turn this review into a testimonial graphic.",
+    "Make a quote card for social.",
+    "Pull the best quote from this interview."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/quote-card",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "get-visitors-to-leave-their-email",
+   "name": "Get visitors to leave their email",
+   "when": "You want people to give you their email address in return for something useful.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/demand-generation/skills/lead-capture",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-form-people-finish",
+   "name": "Make a form people finish",
+   "when": "People start your form or checkout and do not finish it.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/form-strategy",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "find-out-why-a-page-does-not-sell",
+   "name": "Find out why a page does not sell",
+   "when": "Visitors come to your page but nobody buys or signs up.",
+   "project": "github/awesome-copilot",
+   "author": "github",
+   "license": "MIT",
+   "url": "https://github.com/github/awesome-copilot/tree/ea868734db309b254d2aad21a2e6bc04b71f2304/skills/landing-page-conversion-audit",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-how-to-improve-a-page",
+   "name": "Plan how to improve a page",
+   "when": "You want a list of changes to test, with the most useful first.",
+   "asks": [
+    "Improve conversion rate.",
+    "Audit a landing/signup/checkout page.",
+    "Reduce funnel drop-off.",
+    "Plan A/B tests for a page."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/conversion-rate-optimization",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "learn-from-another-website-s-page",
+   "name": "Learn from another website's page",
+   "when": "You like a competitor's page and want to know what it does well.",
+   "asks": [
+    "Tear down the pricing page I am looking at",
+    "Critique this onboarding step",
+    "Review the page I am on and tell me what it is optimising for",
+    "Compare this signup page with ours"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/live-page-teardown",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-an-a-b-test",
+   "name": "Plan an A/B test",
+   "when": "You want to test two versions of a page and need to know how long to run it.",
+   "asks": [
+    "Set up an experiment.",
+    "Design an A/B test.",
+    "Calculate sample size.",
+    "Interpret test results."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/ab-test-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "read-the-result-of-an-a-b-test",
+   "name": "Read the result of an A/B test",
+   "when": "A test is finished and you want to know which version won.",
+   "asks": [
+    "Analyse experiment results.",
+    "Write an A/B test readout.",
+    "Interpret test data.",
+    "Decide whether to ship a variant."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/ab-test-readout",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Write a landing page for my yoga app",
+   "write-a-landing-page"
+  ],
+  [
+   "Long sales page for my online course",
+   "write-a-long-sales-page"
+  ],
+  [
+   "Say what our company sells in one sentence",
+   "say-what-you-do-in-one-sentence"
+  ],
+  [
+   "Ask a happy client for a testimonial",
+   "ask-a-customer-for-a-testimonial"
+  ],
+  [
+   "Best quote from this customer review",
+   "pick-the-best-quote-from-a-review"
+  ],
+  [
+   "Something free to give in return for an email address",
+   "get-visitors-to-leave-their-email"
+  ],
+  [
+   "People do not finish our checkout form",
+   "make-a-form-people-finish"
+  ],
+  [
+   "Visitors come to my page but nobody buys",
+   "find-out-why-a-page-does-not-sell"
+  ],
+  [
+   "What does this competitor page do well?",
+   "learn-from-another-website-s-page"
+  ],
+  [
+   "How long should I run my A/B test?",
+   "plan-an-a-b-test"
+  ],
+  [
+   "Test finished: which version won?",
+   "read-the-result-of-an-a-b-test"
+  ],
+  [
+   "Popup for email sign-ups that is not annoying",
+   "popup-cro"
+  ],
+  [
+   "Get free users to upgrade to the paid plan",
+   "paywall-upgrade-cro"
+  ]
+ ]
+}

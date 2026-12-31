@@ -1,0 +1,153 @@
+{
+ "name": "Lead a company",
+ "about": "Strategy, board, change and big moves",
+ "topic": "Business",
+ "lists": [
+  "lead-a-company"
+ ],
+ "ask": "Prepare me for my board meeting",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "company-os",
+   "guide": true,
+   "when": "Your company has grown messy and needs goals, meetings and clear owners."
+  },
+  {
+   "id": "board-prep",
+   "guide": true,
+   "when": "You face a board meeting and want your numbers and answers ready."
+  },
+  {
+   "id": "board-deck-builder",
+   "guide": true,
+   "when": "You must build the slides for a board meeting."
+  },
+  {
+   "id": "change-management",
+   "guide": true,
+   "when": "You are reorganizing, switching tools or changing direction and staff must come along."
+  },
+  {
+   "id": "intl-expansion",
+   "guide": true,
+   "when": "You want to open in a new country."
+  },
+  {
+   "id": "ma-playbook",
+   "guide": true,
+   "when": "You want to buy a company or sell yours."
+  },
+  {
+   "id": "competitive-intel",
+   "guide": true,
+   "when": "You want to know what competitors do and why you win or lose against them."
+  },
+  {
+   "id": "internal-narrative",
+   "guide": true,
+   "when": "Staff, investors and candidates hear different stories about the company."
+  },
+  {
+   "id": "ai-decision-authority",
+   "guide": true,
+   "when": "You must decide what AI may do without a person checking."
+  },
+  {
+   "id": "choose-your-strategy",
+   "name": "Choose your strategy",
+   "when": "You must decide which markets to be in, what to stop, or whether to build, buy or partner.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/corporate-strategy/skills/chief-strategy-officer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "find-your-next-three-growth-moves",
+   "name": "Find your next three growth moves",
+   "when": "Growth has stalled and you want to know what to do first.",
+   "project": "ognjengt/founder-skills",
+   "author": "ognjengt",
+   "license": "MIT",
+   "url": "https://github.com/ognjengt/founder-skills/tree/a45931cad934dc6243a68f905485467935a4ad9a/skills/strategic-planning",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-for-an-uncertain-future",
+   "name": "Plan for an uncertain future",
+   "when": "A big decision depends on things nobody can know, and you want a plan that survives.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/corporate-strategy/skills/scenario-planning",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "map-who-matters-for-a-project",
+   "name": "Map who matters for a project",
+   "when": "You need to know whose support you need and how to keep each person informed.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/stakeholder-map",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "What does this strategy say no to?",
+   "choose-your-strategy"
+  ],
+  [
+   "Should we enter a new market segment?",
+   [
+    "choose-your-strategy",
+    "intl-expansion"
+   ]
+  ],
+  [
+   "Growth has stalled, what should we do next?",
+   "find-your-next-three-growth-moves"
+  ],
+  [
+   "Plan for different future scenarios",
+   "plan-for-an-uncertain-future"
+  ],
+  [
+   "Who are the stakeholders and how do I keep them informed?",
+   "map-who-matters-for-a-project"
+  ],
+  [
+   "Prepare me for the board meeting",
+   [
+    "board-prep",
+    "board-deck-builder"
+   ]
+  ],
+  [
+   "Announce a reorganization",
+   "change-management"
+  ],
+  [
+   "How do we open in Germany?",
+   "intl-expansion"
+  ],
+  [
+   "Someone wants to buy my company",
+   "ma-playbook"
+  ],
+  [
+   "Set up OKRs and a weekly leadership meeting",
+   "company-os"
+  ],
+  [
+   "Track what our competitors are doing",
+   "competitive-intel"
+  ],
+  [
+   "Which tasks can AI do without human review?",
+   "ai-decision-authority"
+  ]
+ ]
+}

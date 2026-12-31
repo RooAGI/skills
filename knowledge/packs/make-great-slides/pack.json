@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "make-great-slides",
+  "description": "Plan the story, the slides and the look. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/make-great-slides/",
+  "license": "Apache 2.0 AND MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "make-great-slides:theme-factory",
+    "make-great-slides:plan-the-slides-first",
+    "make-great-slides:make-the-slides-tell-a-story",
+    "make-great-slides:fix-crowded-slides",
+    "make-great-slides:make-a-chart-slide-people-understand",
+    "make-great-slides:cut-a-long-deck-for-your-boss",
+    "make-great-slides:make-the-all-hands-presentation",
+    "make-great-slides:write-your-speaker-notes",
+    "make-great-slides:get-ready-to-give-the-talk",
+    "make-great-slides:find-the-holes-in-a-slide-deck"
+  ],
+  "tags": [
+    "skills",
+    "make-great-slides"
+  ]
+}

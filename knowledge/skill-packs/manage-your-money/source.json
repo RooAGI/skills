@@ -1,0 +1,213 @@
+{
+ "name": "Manage your money",
+ "about": "Budget, save, pay off debt and plan big purchases",
+ "topic": "Everyday life",
+ "lists": [
+  "personal-money"
+ ],
+ "ask": "How do I pay off my credit cards?",
+ "version": "1.0.0",
+ "care": "This is general information, not financial or tax advice. Rules and numbers differ between countries and change every year, so check them first.",
+ "skills": [
+  {
+   "id": "what-to-do-with-your-money-first",
+   "name": "What to do with your money first",
+   "when": "You have some spare money and do not know whether to save, pay off debt or invest.",
+   "asks": [
+    "Should I pay off my credit card or build savings first?",
+    "I have $500 extra a month — where should it go?",
+    "What should I do with my money first? I'm overwhelmed.",
+    "Pay down my student loan or invest?",
+    "Help me prioritize: debt, emergency fund, or retirement?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/money-priorities-order",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-a-monthly-budget",
+   "name": "Make a monthly budget",
+   "when": "You want a realistic budget from what you earn and spend.",
+   "asks": [
+    "Make a budget.",
+    "Plan monthly spending.",
+    "Get finances under control."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/budget-builder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "pay-off-your-debts",
+   "name": "Pay off your debts",
+   "when": "You owe money on credit cards or loans and want a plan to pay them off.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/debt-payoff-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "save-for-something",
+   "name": "Save for something",
+   "when": "You want to save for an emergency fund, a home deposit, a trip or something big.",
+   "asks": [
+    "Help me save for a house deposit.",
+    "How much should I set aside each month?",
+    "Build an emergency fund plan.",
+    "Save £3,000 for a trip by summer."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/savings-goal-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "yearly-money-checkup",
+   "name": "Yearly money checkup",
+   "when": "You want to know if you are doing okay with money and what to fix first.",
+   "asks": [
+    "Do a financial checkup on me — am I doing okay?",
+    "Review my finances and tell me what to fix.",
+    "Financial health check — where are my gaps?",
+    "It's a new year — help me review my money situation.",
+    "Am I financially healthy, and what should I prioritize?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/financial-checkup",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "how-small-amounts-grow",
+   "name": "How small amounts grow",
+   "when": "You want compound interest explained, or wonder if small savings are worth it.",
+   "asks": [
+    "Explain compound interest so it actually makes sense.",
+    "Is it worth investing small amounts, or is it pointless?",
+    "Why does everyone say to start investing young?",
+    "How does compounding actually work with real numbers?",
+    "Show me why starting now matters."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/compound-growth-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "understand-your-401-k",
+   "name": "Understand your 401(k)",
+   "when": "You want to know the fees, employer match and vesting in your 401(k) or workplace retirement plan.",
+   "asks": [
+    "Is my 401k any good?",
+    "Decode my 401k plan.",
+    "Which funds should I look at?",
+    "What fees am I paying?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/401k-plan-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "what-are-my-job-benefits-worth",
+   "name": "What are my job benefits worth?",
+   "when": "You have a benefits package or stock options from an employer and want to know what they are really worth.",
+   "asks": [
+    "Is this offer good?",
+    "Decode my benefits package.",
+    "What does my equity actually mean?",
+    "What should I ask HR before signing?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/benefits-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "when-to-buy-something-big",
+   "name": "When to buy something big",
+   "when": "You want to know whether to buy a TV, laptop, mattress or phone now or wait for a sale.",
+   "asks": [
+    "When's the best time to buy a new TV?",
+    "Should I buy this laptop now or wait for a sale?",
+    "Is now a good time to buy a mattress, or is a sale coming?",
+    "When do appliances usually go on sale?",
+    "New phone's rumored soon — should I wait or buy the current one cheap?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/big-purchase-timing",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "buy-a-car-for-a-fair-price",
+   "name": "Buy a car for a fair price",
+   "when": "You are buying a car from a dealer and want to negotiate well.",
+   "asks": [
+    "Help me negotiate buying a used car without getting ripped off.",
+    "What should I actually pay for this car?",
+    "The dealer keeps talking monthly payments — how do I handle that?",
+    "Which dealership add-ons should I say no to?",
+    "How do I negotiate my trade-in and the price separately?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/car-buying-negotiation",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "How do I pay off my credit cards?",
+   "pay-off-your-debts"
+  ],
+  [
+   "Should I save or pay off debt first?",
+   "what-to-do-with-your-money-first"
+  ],
+  [
+   "Help me make a budget",
+   "make-a-monthly-budget"
+  ],
+  [
+   "How much should I save each month for a house deposit?",
+   "save-for-something"
+  ],
+  [
+   "Am I doing okay with money?",
+   "yearly-money-checkup"
+  ],
+  [
+   "How does compound interest work?",
+   "how-small-amounts-grow"
+  ],
+  [
+   "Is my 401k any good?",
+   "understand-your-401-k"
+  ],
+  [
+   "What are my stock options and benefits really worth?",
+   "what-are-my-job-benefits-worth"
+  ],
+  [
+   "Should I buy a new TV now or wait for a sale?",
+   "when-to-buy-something-big"
+  ],
+  [
+   "The car dealer keeps talking about monthly payments",
+   "buy-a-car-for-a-fair-price"
+  ]
+ ]
+}

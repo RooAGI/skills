@@ -1,0 +1,8 @@
+<!-- membrick-skill-reference -->
+# A Midsummer Night’s Dream, Before the play
+
+## Shakespeare’s Plays > A Midsummer Night’s Dream, Before the play > People in the play
+
+THESEUS, Duke of Athens HIPPOLYTA, Queen of the Amazons, bethrothed to Theseus EGEUS, Father to Hermia HERMIA, daughter to Egeus, in love with Lysander HELENA, in love with Demetrius LYSANDER, in love with Hermia DEMETRIUS, in love with Hermia PHILOSTRATE, Master of the Revels to Theseus QUINCE, the Carpenter SNUG, the Joiner BOTTOM, the Weaver FLUTE, the Bellows-mender SNOUT, the Tinker STARVELING, the Tailor OBERON, King of the Fairies TITANIA, Queen of the Fairies PUCK, or ROBIN GOODFELLOW, a Fairy PEASEBLOSSOM, Fairy COBWEB, Fairy MOTH, Fairy MUSTARDSEED, Fairy PYRAMUS, THISBE, WALL, MOONSHINE, LION; Characters in the Interlude performed by the Clowns Other Fairies attending their King and Queen Attendants on Theseus and Hippolyta
+
+Source: William Shakespeare, The Complete Works, Project Gutenberg. https://www.gutenberg.org/cache/epub/100/pg100-images.html

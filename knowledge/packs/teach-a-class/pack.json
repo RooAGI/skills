@@ -1,0 +1,31 @@
+{
+  "format": "membrick-pack/1",
+  "name": "teach-a-class",
+  "description": "Lessons, tests and feedback. 14 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/teach-a-class/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 14,
+  "sequence": [
+    "teach-a-class:write-a-lesson-plan",
+    "teach-a-class:say-what-students-will-learn",
+    "teach-a-class:check-if-a-lesson-is-too-hard-or-too-easy",
+    "teach-a-class:make-a-worksheet",
+    "teach-a-class:make-a-quiz-or-test",
+    "teach-a-class:make-two-versions-of-a-test",
+    "teach-a-class:make-a-grading-rubric",
+    "teach-a-class:write-feedback-for-a-student",
+    "teach-a-class:read-answers-from-the-end-of-class",
+    "teach-a-class:check-yesterday-s-lesson-the-next-day",
+    "teach-a-class:write-goals-for-a-student-with-special-needs",
+    "teach-a-class:help-a-student-who-disrupts-class",
+    "teach-a-class:write-to-a-parent",
+    "teach-a-class:prepare-for-a-meeting-with-parents"
+  ],
+  "tags": [
+    "skills",
+    "teach-a-class"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+ "name": "Plan your marketing",
+ "about": "Position, plan and launch",
+ "topic": "Marketing",
+ "lists": [
+  "marketing-plans"
+ ],
+ "ask": "How do I get my first 100 customers?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "marketing-ideas",
+   "guide": true,
+   "when": "You need fresh ideas to promote a product and do not know where to start."
+  },
+  {
+   "id": "marketing-strategy-pmm",
+   "guide": true,
+   "when": "You need to decide who a product is for and how to describe and launch it."
+  },
+  {
+   "id": "marketing-psychology",
+   "guide": true,
+   "when": "You want to know why people buy and use that honestly in your marketing."
+  },
+  {
+   "id": "plan-your-marketing-budget-for-the-year",
+   "name": "Plan your marketing budget for the year",
+   "when": "You must spend a marketing budget this year or quarter and decide which marketing gets the money.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/marketing/skills/marketing-planning",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "find-where-you-lose-customers",
+   "name": "Find where you lose customers",
+   "when": "Many people visit but few buy, and you want to see which step leaks.",
+   "asks": [
+    "Build a marketing funnel.",
+    "Map the customer journey to tactics.",
+    "Plan demand generation.",
+    "Diagnose where a funnel leaks."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/marketing-funnel-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "map-the-customer-journey",
+   "name": "Map the customer journey",
+   "when": "You want to see every step from first hearing about you to telling a friend.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/customer-journey-map",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "compare-yourself-with-competitors",
+   "name": "Compare yourself with competitors",
+   "when": "You want to know how rivals position themselves and where you can stand out.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/competitor-teardown",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "reward-people-for-inviting-friends",
+   "name": "Reward people for inviting friends",
+   "when": "You want customers to bring in friends with a referral program.",
+   "project": "appeeky/aso-skills",
+   "author": "appeeky",
+   "license": "MIT",
+   "url": "https://github.com/appeeky/aso-skills/tree/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/referral-program",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "grow-without-paying-for-ads",
+   "name": "Grow without paying for ads",
+   "when": "You want each new customer to bring the next one through sharing, inviting or content.",
+   "project": "phuryn/pm-skills",
+   "author": "phuryn",
+   "license": "MIT",
+   "url": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market/skills/growth-loops",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "team-up-with-another-brand",
+   "name": "Team up with another brand",
+   "when": "You want to run a webinar, bundle or campaign together with a partner.",
+   "asks": [
+    "Plan a partnership with this brand.",
+    "Plan a joint campaign.",
+    "Plan a co-branded webinar.",
+    "Write partner outreach for an integration launch."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/co-marketing",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "decide-how-big-a-launch-should-be",
+   "name": "Decide how big a launch should be",
+   "when": "You release something new and wonder how much effort the launch deserves.",
+   "asks": [
+    "What launch tier should this feature be?",
+    "Build a launch tiering framework for our team"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/launch-tiering-framework",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-results-from-events-and-webinars",
+   "name": "Get results from events and webinars",
+   "when": "You consider sponsoring a trade show, a conference or a webinar.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/marketing/skills/events-and-field-marketing",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "learn-from-a-finished-campaign",
+   "name": "Learn from a finished campaign",
+   "when": "A campaign or launch is over and you want to know what to repeat, change or stop.",
+   "project": "Ootto-AI/claude-content-skills",
+   "author": "Ootto-AI",
+   "license": "MIT",
+   "url": "https://github.com/Ootto-AI/claude-content-skills/tree/b0331c0ca52afe040176bc635e94e8665a50751a/skills/launch-retrospective",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "How should we spend our marketing budget this year?",
+   "plan-your-marketing-budget-for-the-year"
+  ],
+  [
+   "Lots of visitors but few buy",
+   "find-where-you-lose-customers"
+  ],
+  [
+   "Map every step a customer goes through",
+   "map-the-customer-journey"
+  ],
+  [
+   "How do our competitors present themselves?",
+   "compare-yourself-with-competitors"
+  ],
+  [
+   "Give customers a reward for inviting friends",
+   "reward-people-for-inviting-friends"
+  ],
+  [
+   "Grow without spending on ads",
+   "grow-without-paying-for-ads"
+  ],
+  [
+   "Run a webinar together with a partner brand",
+   "team-up-with-another-brand"
+  ],
+  [
+   "Is this feature worth a big launch?",
+   "decide-how-big-a-launch-should-be"
+  ],
+  [
+   "Should we sponsor a trade show?",
+   "get-results-from-events-and-webinars"
+  ],
+  [
+   "What did we learn from the last campaign?",
+   "learn-from-a-finished-campaign"
+  ],
+  [
+   "Give me fresh ideas to promote our product",
+   "marketing-ideas"
+  ]
+ ]
+}

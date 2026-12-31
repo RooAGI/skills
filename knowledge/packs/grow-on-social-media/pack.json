@@ -1,0 +1,30 @@
+{
+  "format": "membrick-pack/1",
+  "name": "grow-on-social-media",
+  "description": "Posts, calendars and what to improve. 13 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/grow-on-social-media/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 13,
+  "sequence": [
+    "grow-on-social-media:social-content",
+    "grow-on-social-media:plan-your-social-media",
+    "grow-on-social-media:decide-what-your-account-is-about",
+    "grow-on-social-media:check-how-your-accounts-are-doing",
+    "grow-on-social-media:write-a-first-line-that-stops-people",
+    "grow-on-social-media:script-a-short-video",
+    "grow-on-social-media:make-an-instagram-carousel",
+    "grow-on-social-media:write-a-linkedin-post",
+    "grow-on-social-media:make-a-linkedin-carousel",
+    "grow-on-social-media:write-a-caption-and-pick-hashtags",
+    "grow-on-social-media:turn-one-piece-into-many-posts",
+    "grow-on-social-media:answer-comments-and-messages",
+    "grow-on-social-media:review-the-week-and-plan-the-next-posts"
+  ],
+  "tags": [
+    "skills",
+    "grow-on-social-media"
+  ]
+}

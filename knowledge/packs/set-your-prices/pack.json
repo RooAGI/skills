@@ -1,0 +1,25 @@
+{
+  "format": "membrick-pack/1",
+  "name": "set-your-prices",
+  "description": "Choose, test and change prices. 8 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/set-your-prices/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 8,
+  "sequence": [
+    "set-your-prices:set-your-price-and-plans",
+    "set-your-prices:price-things-you-make-or-resell",
+    "set-your-prices:check-if-a-job-made-money",
+    "set-your-prices:charge-by-use",
+    "set-your-prices:write-your-pricing-page",
+    "set-your-prices:work-out-a-price-increase",
+    "set-your-prices:tell-customers-prices-are-going-up",
+    "set-your-prices:practice-when-they-say-you-are-too-expensive"
+  ],
+  "tags": [
+    "skills",
+    "set-your-prices"
+  ]
+}

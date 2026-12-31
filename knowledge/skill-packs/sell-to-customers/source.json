@@ -1,0 +1,199 @@
+{
+ "name": "Sell to customers",
+ "about": "Find, contact and win customers",
+ "topic": "Business",
+ "lists": [
+  "sales"
+ ],
+ "ask": "Write an email to a new customer",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "write-to-someone-who-does-not-know-you",
+   "name": "Write to someone who does not know you",
+   "when": "You want new clients and must write a cold email or message.",
+   "asks": [
+    "Write a cold email to a potential client I want to work with.",
+    "Help me get clients through cold outreach without being spammy.",
+    "Cold LinkedIn message to a prospect — make it not cringe.",
+    "I need a pitch to reach out to local businesses.",
+    "Write a follow-up sequence for prospects who didn't reply."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/cold-outreach-that-isnt-spam",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "answer-someone-who-asks-for-a-quote",
+   "name": "Answer someone who asks for a quote",
+   "when": "A new customer wrote or called and you want the job.",
+   "asks": [
+    "Reply to this enquiry",
+    "Write a text for a missed call",
+    "What should I ask before quoting this job?",
+    "Draft a follow-up for a quote request that went quiet"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/service-enquiry-reply",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "prepare-for-a-first-sales-call",
+   "name": "Prepare for a first sales call",
+   "when": "You want to know what questions to ask on a first call or meeting with a possible customer.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/discovery-call-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-a-product-demo",
+   "name": "Plan a product demo",
+   "when": "You will show your product to a buyer.",
+   "asks": [
+    "Turn this feature list into a value-story demo",
+    "Structure a 20-minute demo that leads with buyer pain",
+    "Script the talk track and aha moments for our product demo"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sales-demo-script",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-sales-proposal",
+   "name": "Write a sales proposal",
+   "when": "A customer is interested and wants an offer in writing.",
+   "asks": [
+    "Turn my discovery notes into a proposal"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/proposal-writer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "win-against-a-competitor",
+   "name": "Win against a competitor",
+   "when": "The buyer is comparing you with another company.",
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sales-battlecard",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "negotiate-a-deal",
+   "name": "Negotiate a deal",
+   "when": "They ask for a discount or push on the terms.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/revenue/skills/deal-negotiation",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-how-to-grow-a-big-customer",
+   "name": "Plan how to grow a big customer",
+   "when": "You have an important account and want to keep it and sell more.",
+   "asks": [
+    "Create an account plan for our biggest customer.",
+    "Build a key account strategy for Acme.",
+    "Run a strategic account review before renewal.",
+    "Plan my territory for next year."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/account-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "forecast-your-sales",
+   "name": "Forecast your sales",
+   "when": "You must say how much you will sell this month, quarter or year.",
+   "asks": [
+    "Help me build a bottom-up revenue forecast"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sales-forecasting-model",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "clean-up-your-sales-list",
+   "name": "Clean up your sales list",
+   "when": "Your CRM is full of old deals, missing next steps and duplicates.",
+   "asks": [
+    "Clean up my CRM pipeline",
+    "Which deals have no next step?",
+    "Have my agent check HubSpot every Monday",
+    "Find stale deals and duplicates"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/crm-hygiene-sweep",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "Write a cold email to a potential client",
+   "write-to-someone-who-does-not-know-you"
+  ],
+  [
+   "A customer asked for a quote, what do I reply?",
+   "answer-someone-who-asks-for-a-quote"
+  ],
+  [
+   "What questions should I ask on the first sales call?",
+   "prepare-for-a-first-sales-call"
+  ],
+  [
+   "Script a demo of our product",
+   "plan-a-product-demo"
+  ],
+  [
+   "Write a proposal for this prospect",
+   "write-a-sales-proposal"
+  ],
+  [
+   "The buyer says our competitor is cheaper",
+   [
+    "win-against-a-competitor",
+    "negotiate-a-deal"
+   ]
+  ],
+  [
+   "They want a 20% discount",
+   "negotiate-a-deal"
+  ],
+  [
+   "Make an account plan for our biggest customer",
+   "plan-how-to-grow-a-big-customer"
+  ],
+  [
+   "What will our sales be next quarter?",
+   "forecast-your-sales"
+  ],
+  [
+   "Clean up old deals in HubSpot",
+   "clean-up-your-sales-list"
+  ],
+  [
+   "Follow up with prospects who did not reply",
+   [
+    "write-to-someone-who-does-not-know-you"
+   ]
+  ]
+ ]
+}

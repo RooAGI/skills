@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "build-software-with-ai",
+  "description": "Plan, hand over and check an assistant's work. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/build-software-with-ai/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "build-software-with-ai:write-the-first-prompt-for-your-app",
+    "build-software-with-ai:write-a-spec-before-the-code",
+    "build-software-with-ai:set-up-your-project-for-a-coding-agent",
+    "build-software-with-ai:break-a-big-feature-into-small-tasks",
+    "build-software-with-ai:build-in-small-steps-that-work",
+    "build-software-with-ai:give-the-ai-the-right-files-and-rules",
+    "build-software-with-ai:run-several-agents-at-once",
+    "build-software-with-ai:hand-a-long-job-to-an-agent",
+    "build-software-with-ai:continue-the-work-in-a-new-chat",
+    "build-software-with-ai:check-what-the-agent-says-it-did"
+  ],
+  "tags": [
+    "skills",
+    "build-software-with-ai"
+  ]
+}

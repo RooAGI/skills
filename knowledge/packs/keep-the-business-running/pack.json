@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "keep-the-business-running",
+  "description": "Procedures, suppliers, bookkeeping and cash. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/keep-the-business-running/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "keep-the-business-running:write-down-how-a-task-is-done",
+    "keep-the-business-running:make-the-staff-schedule",
+    "keep-the-business-running:forecast-your-cash",
+    "keep-the-business-running:sort-your-bookkeeping",
+    "keep-the-business-running:compare-budget-with-actual-spending",
+    "keep-the-business-running:write-an-expense-policy",
+    "keep-the-business-running:check-payroll-before-payday",
+    "keep-the-business-running:ask-suppliers-for-offers",
+    "keep-the-business-running:choose-a-supplier-or-software",
+    "keep-the-business-running:score-a-supplier-you-already-use",
+    "keep-the-business-running:plan-for-when-things-go-wrong",
+    "keep-the-business-running:know-which-papers-to-keep"
+  ],
+  "tags": [
+    "skills",
+    "keep-the-business-running"
+  ]
+}

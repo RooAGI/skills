@@ -72,27 +72,31 @@
    "from": "NASA Glenn’s Beginner’s Guide to Aeronautics",
    "license": "U.S. government publication",
    "ask": "How does a wing create lift?",
-   "words": "aerodynamics aircraft plane flight",
-   "note": "",
-   "status": "planned"
+   "words": "aerodynamics aircraft plane flight wing jet engine propeller rocket glider wright brothers",
+   "note": "For learning, not for flying or building aircraft.",
+   "status": "ready",
+   "from_url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/",
+   "skill": "Look up NASA's beginner's guide to flight. Use for questions on lift, drag, wings, jet engines, steering, gliders, rockets or the Wright brothers."
   },
   {
    "id": "bridges",
-   "name": "Bridges",
+   "name": "How bridges work",
    "cat": "Engineering",
-   "about": "How they are designed and inspected",
+   "about": "Kinds of bridges, forces and materials",
    "inside": [
     "Types of bridges",
     "Loads and forces",
-    "Steel and concrete",
-    "Inspection"
+    "Concrete, steel, wood and stone",
+    "How bridges fail"
    ],
    "from": "U.S. Federal Highway Administration manuals",
    "license": "U.S. government publication",
    "ask": "When is a suspension bridge the right choice?",
-   "words": "structures civil construction",
+   "words": "structures civil construction suspension bridge arch truss concrete steel",
    "note": "For learning. Real designs need a licensed engineer.",
-   "status": "planned"
+   "status": "ready",
+   "from_url": "https://www.fhwa.dot.gov/bridge/nbis/pubs/nhi23024.pdf",
+   "skill": "Look up how bridges work, from the Federal Highway Administration's manual. Use for questions on bridge types, forces, building materials or why bridges fail."
   },
   {
    "id": "origin-of-species",
@@ -108,9 +112,11 @@
    "from": "Charles Darwin, 1859",
    "license": "Public domain in the U.S.",
    "ask": "What evidence does Darwin give from pigeons?",
-   "words": "evolution darwin animals",
+   "words": "evolution darwin animals natural selection pigeons",
    "note": "A historic text. Biology has moved on since it was written.",
-   "status": "planned"
+   "status": "ready",
+   "from_url": "https://www.gutenberg.org/ebooks/1228",
+   "skill": "Look up Darwin's On the Origin of Species. Use for questions on evolution, natural selection, variation, or how Darwin answered objections."
   },
   {
    "id": "genetics",
@@ -126,9 +132,11 @@
    "from": "MedlinePlus Genetics, by the U.S. National Library of Medicine",
    "license": "U.S. government publication",
    "ask": "How is eye color inherited?",
-   "words": "dna heredity genome",
-   "note": "This is general information, not medical advice.",
-   "status": "planned"
+   "words": "dna heredity genome gene chromosome mutation crispr test hereditary carrier",
+   "note": "General information, not medical advice.",
+   "status": "ready",
+   "from_url": "https://medlineplus.gov/genetics/understanding/",
+   "skill": "Look up the National Library of Medicine's guide to genetics. Use for questions on DNA, genes, inherited traits and conditions, or genetic tests."
   },
   {
    "id": "cell-biology",
@@ -182,9 +190,11 @@
    "from": "NASA Science",
    "license": "U.S. government publication",
    "ask": "Why is Venus hotter than Mercury?",
-   "words": "astronomy nasa solar system stars",
-   "note": "",
-   "status": "planned"
+   "words": "astronomy nasa solar system stars gravity moon mars venus jupiter saturn black hole eclipse galaxy telescope",
+   "note": "Facts as of December 2026. The number of known moons keeps growing.",
+   "status": "ready",
+   "from_url": "https://science.nasa.gov/",
+   "skill": "Look up NASA's facts on space. Use for questions on the Sun, planets, moons, asteroids, stars, galaxies, black holes or space missions."
   },
   {
    "id": "constants",
@@ -200,9 +210,11 @@
    "from": "NIST, the U.S. standards institute",
    "license": "U.S. government publication",
    "ask": "What is the mass of an electron?",
-   "words": "measurement units numbers",
+   "words": "measurement units numbers gravity speed of light planck avogadro electron proton neutron",
    "note": "",
-   "status": "planned"
+   "status": "ready",
+   "from_url": "https://physics.nist.gov/cuu/Constants/",
+   "skill": "Look up the fundamental constants of physics with units and uncertainty. Use whenever an exact value is needed, such as the speed of light, the Planck constant or the mass of the electron."
   },
   {
    "id": "calculus",
@@ -218,9 +230,11 @@
    "from": "Silvanus P. Thompson, 1910",
    "license": "Public domain in the U.S.",
    "ask": "What does dy/dx really mean?",
-   "words": "derivative integral",
+   "words": "derivative integral slope maximum minimum",
    "note": "",
-   "status": "planned"
+   "status": "ready",
+   "from_url": "https://www.gutenberg.org/ebooks/33283",
+   "skill": "Look up Calculus Made Easy by Silvanus Thompson. Use to explain derivatives, integrals, slopes, maxima and minima, or calculus for a beginner."
   },
   {
    "id": "geometry",
@@ -233,12 +247,14 @@
     "Ratios",
     "Solid shapes"
    ],
-   "from": "Euclid, in an older English translation",
+   "from": "Euclid, edited by John Casey",
    "license": "Public domain in the U.S.",
    "ask": "Walk me through the proof of Pythagoras.",
-   "words": "shapes proof triangle",
-   "note": "",
-   "status": "planned"
+   "words": "shapes proof triangle pythagoras circle angle euclid",
+   "note": "Books I to VI and part of XI. The figures are included as pictures.",
+   "status": "ready",
+   "from_url": "https://www.gutenberg.org/ebooks/21076",
+   "skill": "Look up Euclid's Elements with proofs. Use for questions on triangles, circles, the theorem of Pythagoras, ratios or how a geometric fact is proved."
   },
   {
    "id": "statistics",
@@ -254,9 +270,11 @@
    "from": "NIST/SEMATECH e-Handbook of Statistical Methods",
    "license": "U.S. government publication",
    "ask": "Which test should I use to compare two groups?",
-   "words": "data probability average",
-   "note": "",
-   "status": "planned"
+   "words": "data probability average t-test anova p-value sample size outlier regression confidence interval experiment",
+   "note": "Four parts of the handbook. Charts and look-up tables are left out.",
+   "status": "ready",
+   "from_url": "https://www.itl.nist.gov/div898/handbook/",
+   "skill": "Look up the NIST handbook of statistics and a guide to choosing a test. Use for questions on which test to use, sample size, p-values, uncertainty, plots or planning an experiment."
   },
   {
    "id": "shakespeare",
@@ -272,9 +290,11 @@
    "from": "William Shakespeare, from Project Gutenberg",
    "license": "Public domain in the U.S.",
    "ask": "Where does Macbeth first doubt himself?",
-   "words": "theatre drama poetry",
+   "words": "theatre drama poetry hamlet macbeth romeo juliet othello sonnet quote",
    "note": "",
-   "status": "planned"
+   "status": "ready",
+   "from_url": "https://www.gutenberg.org/ebooks/100",
+   "skill": "Look up Shakespeare's plays and poems, with the story of each play. Use for questions on a play, a character, a scene, a famous quote or a sonnet."
   },
   {
    "id": "jane-austen",
@@ -292,25 +312,29 @@
    "ask": "How does Elizabeth’s view of Darcy change?",
    "words": "books romance fiction",
    "note": "",
-   "status": "planned"
+   "status": "ready",
+   "from_url": "https://www.gutenberg.org/ebooks/author/68",
+   "skill": "Look up Jane Austen's novels, with the story of each one. Use for questions on Pride and Prejudice, Emma, Sense and Sensibility, Persuasion, Mansfield Park, Northanger Abbey or their characters."
   },
   {
    "id": "sherlock-holmes",
    "name": "Sherlock Holmes",
    "cat": "Literature",
-   "about": "The classic detective stories",
+   "about": "All 60 cases of the classic detective",
    "inside": [
-    "A Study in Scarlet",
-    "The Sign of the Four",
-    "The Adventures of Sherlock Holmes",
-    "The Hound of the Baskervilles"
+    "The four novels",
+    "The 56 short stories",
+    "Every case in short",
+    "How each one is solved"
    ],
    "from": "Arthur Conan Doyle, from Project Gutenberg",
    "license": "Public domain in the U.S.",
    "ask": "Which clue solves the Speckled Band?",
    "words": "mystery crime books fiction",
    "note": "",
-   "status": "planned"
+   "status": "ready",
+   "from_url": "https://www.gutenberg.org/ebooks/author/69",
+   "skill": "Look up the Sherlock Holmes stories by Arthur Conan Doyle. Use for questions on a case, a clue, a character or how a mystery is solved."
   },
   {
    "id": "franklin",
@@ -404,17 +428,19 @@
    "cat": "Stocks",
    "about": "iPhone, Mac and services",
    "inside": [
-    "Yearly and quarterly reports",
-    "Sales, profit and debt",
-    "Risks the company reports",
-    "What changed since the last report"
+    "How Apple earns its money",
+    "Five years of official figures",
+    "Sales by product and region",
+    "Risks the company names"
    ],
-   "from": "Reports the company files with the U.S. SEC",
-   "license": "Public company filings",
+   "from": "Apple’s reports to the U.S. SEC, with our guide",
+   "license": "Public figures. Our guide: MIT",
    "ask": "How have Apple’s sales changed since last year?",
-   "words": "stock shares company earnings investing",
-   "note": "Does not include live prices. This is information, not investment advice.",
-   "status": "planned"
+   "words": "stock shares company earnings investing iphone aapl dividend revenue",
+   "note": "As of November 2026. No live prices. This is information, not investment advice.",
+   "status": "ready",
+   "from_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K",
+   "skill": "Look up Apple's official figures and risks. Use for questions on Apple's sales, profit, debt, dividends, products, regions or risks as an investment. Has no share price."
   },
   {
    "id": "nvidia",
@@ -422,17 +448,19 @@
    "cat": "Stocks",
    "about": "Chips for AI and gaming",
    "inside": [
-    "Yearly and quarterly reports",
-    "Sales, profit and debt",
-    "Risks the company reports",
-    "What changed since the last report"
+    "How NVIDIA earns its money",
+    "Four years of official figures",
+    "The newest quarter",
+    "Risks the company names"
    ],
-   "from": "Reports the company files with the U.S. SEC",
-   "license": "Public company filings",
+   "from": "NVIDIA’s reports to the U.S. SEC, with our guide",
+   "license": "Public figures. Our guide: MIT",
    "ask": "Where does NVIDIA make most of its money?",
-   "words": "stock shares company earnings investing",
-   "note": "Does not include live prices. This is information, not investment advice.",
-   "status": "planned"
+   "words": "stock shares company earnings investing nvda gpu ai chips dividend revenue",
+   "note": "As of December 2026. No live prices. This is information, not investment advice.",
+   "status": "ready",
+   "from_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+   "skill": "Look up NVIDIA's official figures and risks. Use for questions on NVIDIA's sales, profit, data centers, newest quarter, share split or risks as an investment. Has no share price."
   },
   {
    "id": "investing-basics",
@@ -448,9 +476,11 @@
    "from": "Investor.gov, by the U.S. SEC",
    "license": "U.S. government publication",
    "ask": "What is the difference between a stock and a fund?",
-   "words": "etf bonds beginner money",
-   "note": "This is information, not investment advice.",
-   "status": "planned"
+   "words": "etf bonds beginner money mutual fund bond ira 401k ponzi scam broker crypto dividend",
+   "note": "For people in the U.S. This is information, not investment advice.",
+   "status": "ready",
+   "from_url": "https://www.investor.gov/introduction-investing",
+   "skill": "Look up the SEC's guide for new investors. Use for questions on stocks, bonds, funds, fees, risk, retirement accounts, scams or an investing word."
   }
  ]
 }

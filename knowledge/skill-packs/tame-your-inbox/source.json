@@ -1,0 +1,173 @@
+{
+ "name": "Tame your inbox",
+ "about": "Sort, answer and reduce email",
+ "topic": "Planning",
+ "lists": [
+  "email-calendar"
+ ],
+ "ask": "Help me clear 2,000 emails",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "get-your-inbox-under-control",
+   "name": "Get your inbox under control",
+   "when": "You have hundreds or thousands of emails and want a simple system.",
+   "asks": [
+    "Help me get to inbox zero.",
+    "My email is out of control.",
+    "Build me an email triage system.",
+    "Process this backlog."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/email-triage-system",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "let-your-assistant-sort-your-email",
+   "name": "Let your assistant sort your email",
+   "when": "Your assistant can open your mailbox and you want it to sort the mail and prepare replies. It never sends anything.",
+   "asks": [
+    "Get my inbox to zero.",
+    "Triage my email hands-on.",
+    "Process my inbox for me.",
+    "Run inbox zero."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/inbox-zero-operator",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "stop-newsletters-and-junk-email",
+   "name": "Stop newsletters and junk email",
+   "when": "Most of your email is newsletters, ads and notifications.",
+   "asks": [
+    "My inbox is all newsletters.",
+    "Cut my email volume.",
+    "Set up filters for the noise."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/inbox-unsubscribe-purge",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "turn-an-email-into-a-to-do-list",
+   "name": "Turn an email into a to-do list",
+   "when": "A long email or thread hides what people want from you.",
+   "asks": [
+    "What am I actually being asked to do here?",
+    "Turn this thread into a task list.",
+    "Extract the action items from this email.",
+    "I keep re-reading this thread."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/email-to-tasks",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-an-email-in-your-own-style",
+   "name": "Write an email in your own style",
+   "when": "You need to write or answer an email.",
+   "project": "github/awesome-copilot",
+   "author": "github",
+   "license": "MIT",
+   "url": "https://github.com/github/awesome-copilot/tree/ea868734db309b254d2aad21a2e6bc04b71f2304/skills/email-drafter",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "chase-someone-who-has-not-replied",
+   "name": "Chase someone who has not replied",
+   "when": "Someone did not answer your email and you want to remind them politely.",
+   "asks": [
+    "Write a follow-up that isn't pushy.",
+    "How long do I wait before chasing?",
+    "Manage my waiting-on list."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/follow-up-chaser",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "go-away-without-coming-back-to-chaos",
+   "name": "Go away without coming back to chaos",
+   "when": "You are going on vacation and need an out-of-office message and people to cover for you.",
+   "asks": [
+    "Write my out of office message.",
+    "Cover my work while I'm out.",
+    "I always come back to chaos."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/out-of-office-designer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-room-in-your-calendar",
+   "name": "Make room in your calendar",
+   "when": "Your calendar is full of meetings and you have no time to focus.",
+   "asks": [
+    "Defrag my calendar.",
+    "Get me focus time.",
+    "Audit my meetings.",
+    "Fix my week."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/calendar-defrag",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "I have 4,000 unread emails",
+   "get-your-inbox-under-control"
+  ],
+  [
+   "Sort my Gmail and draft the replies",
+   "let-your-assistant-sort-your-email"
+  ],
+  [
+   "How do I get rid of all these newsletters?",
+   "stop-newsletters-and-junk-email"
+  ],
+  [
+   "What does this email thread want from me?",
+   "turn-an-email-into-a-to-do-list"
+  ],
+  [
+   "Write an email to Sarah about the delay",
+   "write-an-email-in-your-own-style"
+  ],
+  [
+   "They have not replied for a week",
+   "chase-someone-who-has-not-replied"
+  ],
+  [
+   "Write my out of office message",
+   "go-away-without-coming-back-to-chaos"
+  ],
+  [
+   "My calendar is full and I need focus time",
+   "make-room-in-your-calendar"
+  ],
+  [
+   "Is it safe to click unsubscribe?",
+   "stop-newsletters-and-junk-email"
+  ],
+  [
+   "Reply to this email and agree to the meeting",
+   "write-an-email-in-your-own-style"
+  ]
+ ]
+}

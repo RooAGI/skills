@@ -1,0 +1,213 @@
+{
+ "name": "Sell things online",
+ "about": "Listings, shops, reviews and stock",
+ "topic": "Business",
+ "lists": [
+  "online-shops"
+ ],
+ "ask": "Write a better product listing",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "write-a-product-description",
+   "name": "Write a product description",
+   "when": "You need the text for something you sell.",
+   "asks": [
+    "Write a product description.",
+    "Write e-commerce listing copy.",
+    "Write a product page.",
+    "Rewrite this flat product blurb."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/product-description",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "fix-a-listing-that-does-not-sell",
+   "name": "Fix a listing that does not sell",
+   "when": "Your Amazon, Etsy or eBay listing gets no views or no orders.",
+   "asks": [
+    "Optimize an Amazon/Etsy listing.",
+    "Improve marketplace SEO.",
+    "Fix a product listing that isn't selling.",
+    "Write keyword-rich titles and bullets."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/marketplace-listing-optimizer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "sell-in-another-country",
+   "name": "Sell in another country",
+   "when": "You want your listing to work for buyers abroad, in their language.",
+   "asks": [
+    "Localise my product listing for Amazon Germany.",
+    "Write a TikTok Shop UK listing for this phone stand."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/cross-border-listing",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-a-category-page",
+   "name": "Plan a category page",
+   "when": "Your shop needs a page that lists a group of products and is found in search.",
+   "asks": [
+    "Design a category page.",
+    "Write a brief for our collection page.",
+    "Improve category SEO and merchandising.",
+    "Plan a product listing page that ranks."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/category-page-brief",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-a-sale",
+   "name": "Plan a sale",
+   "when": "You want to run a discount or Black Friday offer without losing money.",
+   "asks": [
+    "Plan a promotion.",
+    "Plan our Black Friday sale.",
+    "Run a discount without wrecking margin.",
+    "Plan a launch offer."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/promotion-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "know-what-to-reorder",
+   "name": "Know what to reorder",
+   "when": "You run out of best sellers or sit on stock that does not move.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/inventory-reorder-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "count-your-stock",
+   "name": "Count your stock",
+   "when": "You must do a stock take or the count does not match the system.",
+   "asks": [
+    "Plan Sunday's stock take for a convenience store with four staff.",
+    "Make count sheets for the stockroom and the shop floor.",
+    "Here is system versus counted. What should I look into?",
+    "How do we handle deliveries that arrive during the count?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/stock-take-plan",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-your-returns-policy",
+   "name": "Write your returns policy",
+   "when": "Shoppers ask how returns, refunds and exchanges work.",
+   "asks": [
+    "Write a return policy.",
+    "Write our refund and exchange policy.",
+    "Write the store returns page.",
+    "Set fair rules for returns."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/return-refund-policy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "fight-a-chargeback",
+   "name": "Fight a chargeback",
+   "when": "A buyer disputed the payment with their bank and you want to answer.",
+   "asks": [
+    "Fight this chargeback — reason code is 'product not received'.",
+    "Write a rebuttal for a payment dispute on a $400 order.",
+    "Help me contest a customer chargeback and tell me if it's winnable.",
+    "Respond to this friendly-fraud chargeback with the right evidence."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/chargeback-dispute-response",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "watch-your-shop-every-day",
+   "name": "Watch your shop every day",
+   "when": "You want your assistant to tell you about low stock, bad reviews and failed orders.",
+   "asks": [
+    "Monitor my Shopify store for me",
+    "Have my agent tell me when stock runs low",
+    "Watch for bad reviews and refunds",
+    "Daily shop health check"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/store-watch",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "Write a description for this candle",
+   "write-a-product-description"
+  ],
+  [
+   "My Etsy listing gets no sales",
+   "fix-a-listing-that-does-not-sell"
+  ],
+  [
+   "Sell my product on Amazon Germany",
+   "sell-in-another-country"
+  ],
+  [
+   "Plan a collection page for running shoes",
+   "plan-a-category-page"
+  ],
+  [
+   "Plan our Black Friday discount",
+   "plan-a-sale"
+  ],
+  [
+   "What stock should I order this week?",
+   "know-what-to-reorder"
+  ],
+  [
+   "Plan a stock count on Sunday",
+   "count-your-stock"
+  ],
+  [
+   "Write a return and refund policy for my shop",
+   "write-your-returns-policy"
+  ],
+  [
+   "A customer filed a chargeback",
+   "fight-a-chargeback"
+  ],
+  [
+   "Check my Shopify store every morning",
+   "watch-your-shop-every-day"
+  ],
+  [
+   "Write a title and keywords for my Etsy product",
+   [
+    "fix-a-listing-that-does-not-sell",
+    "write-a-product-description"
+   ]
+  ]
+ ]
+}

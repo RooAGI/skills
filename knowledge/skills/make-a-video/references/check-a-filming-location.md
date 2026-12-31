@@ -1,0 +1,90 @@
+# Check a filming location
+
+A recce is wasted if it lives in the director's head and forty phone photos. The report tells the rest of the crew what they are walking into and tells the producer what needs asking for. This skill structures your notes so the location can be judged against the shot list.
+
+On releases, licences, copyright, drones, permits and insurance it organises the facts and drafts plain wording; it is not legal advice, and local law and a qualified adviser decide.
+
+## Working from a brief
+
+Deliver the full draft from whatever is supplied. Infer what is missing, label each inference, and never refuse for missing context; mark anything that cannot be confirmed as unverified.
+
+## Required Inputs
+
+Ask for (if not already provided), else infer and label:
+- Your notes and photos from the visit
+- Date and time of the visit
+- What the shoot needs from the location
+- Who controls the site and who you spoke to
+- Access, parking, power and facilities seen
+- Noise, light and hazards observed
+
+## Output Format
+
+### Location
+
+Name, address, contact, visited on (date, time, weather), by whom.
+
+### Fit for the shoot
+
+| Scene or shot | Where on site | Works? | Notes |
+|---|---|---|---|
+
+### Light
+
+| Time of day | Direction and quality as observed or as the contact described | Source |
+|---|---|---|
+
+Observed light is separated from what is expected at other times.
+
+### Sound
+
+Ambient noise, intermittent noise and its schedule, reverberation, what can be switched off.
+
+### Practicalities
+
+| | |
+|---|---|
+| Access and load-in | |
+| Parking | |
+| Power | |
+| Space for kit, holding area | |
+| Toilets, water | |
+| Mobile signal | |
+
+### Permissions and paperwork
+
+Who must agree, in writing; whether public land, neighbours, signage or artworks are in frame; anything needing a permit, as a question for the producer.
+
+### Hazards
+
+| Hazard | Where | Control |
+|---|---|---|
+
+### Photos
+
+Indexed to the sections above.
+
+### Recommendation and open questions
+
+**Assumptions and gaps:** two to four bullets naming what could not be verified (or one line saying none).
+
+## Quality Checks
+
+- [ ] The location is judged against the shots it must serve
+- [ ] Observed light is separated from expected light
+- [ ] Intermittent noise sources have times
+- [ ] Permissions name who must agree
+- [ ] Hazards have controls
+- [ ] Photos are indexed
+
+## Anti-Patterns
+
+- [ ] Do not state that a permit is or is not required
+- [ ] Do not describe light at a time not observed as fact
+- [ ] Do not omit sound for a video shoot
+- [ ] Do not recommend a location with unresolved access
+- [ ] Do not ignore who else uses the site
+
+---
+
+By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/location-recce-report Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.

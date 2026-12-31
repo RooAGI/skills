@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "make-sense-of-data",
+  "description": "Spreadsheets, surveys and charts. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/make-sense-of-data/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "make-sense-of-data:clean-up-messy-data",
+    "make-sense-of-data:check-a-spreadsheet-for-mistakes",
+    "make-sense-of-data:explain-and-fix-a-formula",
+    "make-sense-of-data:find-out-what-drives-the-numbers",
+    "make-sense-of-data:pick-the-right-chart",
+    "make-sense-of-data:are-these-numbers-misleading",
+    "make-sense-of-data:write-a-survey",
+    "make-sense-of-data:choose-the-numbers-to-track",
+    "make-sense-of-data:read-or-write-a-database-query",
+    "make-sense-of-data:hand-over-a-spreadsheet"
+  ],
+  "tags": [
+    "skills",
+    "make-sense-of-data"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+ "name": "Build software with AI",
+ "about": "Plan, hand over and check an assistant's work",
+ "topic": "For developers",
+ "lists": [
+  "build-with-ai"
+ ],
+ "ask": "Plan this change before you code",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "write-the-first-prompt-for-your-app",
+   "name": "Write the first prompt for your app",
+   "when": "You want to build an app with a tool that turns a description into an app.",
+   "asks": [
+    "Write the first prompt for my app idea",
+    "Spec this for a prompt-to-app builder",
+    "My generated app keeps drifting; give me a brief",
+    "Turn this idea into a build plan for a vibe coding tool"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/vibe-app-prd",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-spec-before-the-code",
+   "name": "Write a spec before the code",
+   "when": "The idea is vague and you want a clear description that you and the AI agree on.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/spec-driven-development",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "set-up-your-project-for-a-coding-agent",
+   "name": "Set up your project for a coding agent",
+   "when": "Your AI coder keeps getting your project wrong and needs a rules file such as CLAUDE.md or AGENTS.md.",
+   "asks": [
+    "How do I set up a CLAUDE.md for my repo?",
+    "Configure my project so Claude Code works well in it.",
+    "My AI agent keeps misunderstanding my codebase — how do I fix that?",
+    "What should go in my project's AI context file?",
+    "Onboard an AI coding agent to my project properly."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/claude-project-setup",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "break-a-big-feature-into-small-tasks",
+   "name": "Break a big feature into small tasks",
+   "when": "The feature is too big for one go and you want an ordered list of tasks.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/planning-and-task-breakdown",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "build-in-small-steps-that-work",
+   "name": "Build in small steps that work",
+   "when": "The AI changed many files at once and now nothing works, so you want to build and check piece by piece.",
+   "asks": [
+    "Build this feature in small verified steps.",
+    "Refactor anything load-bearing safely.",
+    "Make this large mechanical change incrementally.",
+    "Implement this multi-part feature without breaking things."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/incremental-implementation",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "give-the-ai-the-right-files-and-rules",
+   "name": "Give the AI the right files and rules",
+   "when": "The AI invents things, forgets things or gets worse in a long chat (context engineering).",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/context-engineering",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "run-several-agents-at-once",
+   "name": "Run several agents at once",
+   "when": "You have separate problems and want one agent on each at the same time (parallel agents).",
+   "project": "obra/superpowers",
+   "author": "obra",
+   "license": "MIT",
+   "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "hand-a-long-job-to-an-agent",
+   "name": "Hand a long job to an agent",
+   "when": "An agent will work alone for hours and needs a goal, limits and stop rules.",
+   "asks": [
+    "Brief an agent for a three-hour task",
+    "Write a handoff for an overnight agent run",
+    "Set checkpoints and a stop rule for this task",
+    "Hand this research to an autonomous agent"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/long-task-handoff",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "continue-the-work-in-a-new-chat",
+   "name": "Continue the work in a new chat",
+   "when": "The chat is full or you must stop, and the next one must know everything (session handoff).",
+   "asks": [
+    "Ending a work session.",
+    "Hitting a context limit.",
+    "Switch agents.",
+    "Pausing a task mid-flight."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/session-handoff",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-what-the-agent-says-it-did",
+   "name": "Check what the agent says it did",
+   "when": "The agent says it is finished and you want to know if that is true.",
+   "asks": [
+    "Review what the agent did.",
+    "Can I trust this subagent's report?",
+    "Verify these findings before I act on them.",
+    "Act as the reviewer for this other model's output."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/agent-output-review",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "What do I type into an app builder to make my booking app?",
+   "write-the-first-prompt-for-your-app"
+  ],
+  [
+   "My idea is vague, help me write a spec",
+   "write-a-spec-before-the-code"
+  ],
+  [
+   "How do I set up CLAUDE.md?",
+   "set-up-your-project-for-a-coding-agent"
+  ],
+  [
+   "This feature is too big, split it into tasks",
+   "break-a-big-feature-into-small-tasks"
+  ],
+  [
+   "The AI changed 40 files and now nothing works",
+   "build-in-small-steps-that-work"
+  ],
+  [
+   "The AI keeps inventing functions that do not exist",
+   "give-the-ai-the-right-files-and-rules"
+  ],
+  [
+   "Can I run three agents at the same time?",
+   "run-several-agents-at-once"
+  ],
+  [
+   "Let an agent work overnight",
+   "hand-a-long-job-to-an-agent"
+  ],
+  [
+   "My chat is full, how do I continue in a new one?",
+   "continue-the-work-in-a-new-chat"
+  ],
+  [
+   "The agent says all tests pass, is it true?",
+   "check-what-the-agent-says-it-did"
+  ]
+ ]
+}

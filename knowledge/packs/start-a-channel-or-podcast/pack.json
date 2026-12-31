@@ -1,0 +1,33 @@
+{
+  "format": "membrick-pack/1",
+  "name": "start-a-channel-or-podcast",
+  "description": "Ideas, scripts, titles and growth. 16 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/start-a-channel-or-podcast/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 16,
+  "sequence": [
+    "start-a-channel-or-podcast:video-content-strategist",
+    "start-a-channel-or-podcast:start-a-new-podcast",
+    "start-a-channel-or-podcast:plan-a-season-of-episodes",
+    "start-a-channel-or-podcast:ask-someone-to-be-a-guest",
+    "start-a-channel-or-podcast:prepare-to-interview-a-guest",
+    "start-a-channel-or-podcast:outline-a-podcast-episode",
+    "start-a-channel-or-podcast:decide-what-to-cut-from-a-recording",
+    "start-a-channel-or-podcast:write-podcast-show-notes",
+    "start-a-channel-or-podcast:write-a-podcast-trailer",
+    "start-a-channel-or-podcast:write-a-youtube-video-script",
+    "start-a-channel-or-podcast:write-youtube-titles-and-descriptions",
+    "start-a-channel-or-podcast:cut-long-videos-into-short-clips",
+    "start-a-channel-or-podcast:publish-a-video-well",
+    "start-a-channel-or-podcast:pitch-your-channel-to-sponsors",
+    "start-a-channel-or-podcast:check-a-sponsor-deal-before-you-sign",
+    "start-a-channel-or-podcast:write-a-sponsor-message"
+  ],
+  "tags": [
+    "skills",
+    "start-a-channel-or-podcast"
+  ]
+}

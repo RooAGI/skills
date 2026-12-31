@@ -1,0 +1,199 @@
+{
+ "name": "Get ready for the doctor",
+ "about": "Prepare for visits and understand papers and bills",
+ "topic": "Everyday life",
+ "lists": [
+  "health-fitness"
+ ],
+ "ask": "What should I ask my doctor?",
+ "version": "1.0.0",
+ "care": "This is general information, not medical advice. Ask a doctor or pharmacist about your own situation, and call emergency services in an emergency.",
+ "skills": [
+  {
+   "id": "know-what-to-ask-your-doctor",
+   "name": "Know what to ask your doctor",
+   "when": "You are going to see your doctor and want to know what to ask, say and bring. It puts your symptoms in order for the appointment.",
+   "asks": [
+    "Help me prepare for my doctor appointment.",
+    "What should I tell my doctor?",
+    "Organize my symptoms.",
+    "I always forget what to ask."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/doctor-visit-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-through-a-hospital-stay",
+   "name": "Get through a hospital stay",
+   "when": "You or someone you love is going into hospital, or coming home from it.",
+   "asks": [
+    "My mother's been admitted to hospital — help me navigate it.",
+    "I have surgery coming up — how do I prepare for the hospital stay?",
+    "What should I ask the care team each day?",
+    "How do I make sure my dad's discharge home is actually safe?",
+    "What do I need ready at home before they're discharged?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/hospital-stay-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-a-second-opinion",
+   "name": "Get a second opinion",
+   "when": "You want another doctor to look at a diagnosis or a treatment such as surgery.",
+   "asks": [
+    "Should I get a second opinion?",
+    "How do I ask for a second opinion without offending my doctor?",
+    "What records do I send?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/second-opinion-request",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-your-medical-records",
+   "name": "Get your medical records",
+   "when": "You want copies of your medical records, test results or scans.",
+   "asks": [
+    "How do I get my medical records?",
+    "Write a records request.",
+    "My doctor's office won't send my records.",
+    "What records should I collect?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/medical-records-request",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "years-of-symptoms-and-no-diagnosis",
+   "name": "Years of symptoms and no diagnosis",
+   "when": "You have been ill for a long time, nobody knows why, and each specialist starts again.",
+   "asks": [
+    "Nobody can tell me what's wrong with me.",
+    "Doctors keep saying it's just anxiety.",
+    "Help me track my symptoms across specialists.",
+    "Prepare my case for the next specialist."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/diagnosis-limbo-kit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "could-this-be-perimenopause",
+   "name": "Could this be perimenopause?",
+   "when": "You wonder if hot flushes, poor sleep, mood or period changes are perimenopause or menopause.",
+   "asks": [
+    "Is this perimenopause?",
+    "My doctor won't take my symptoms seriously.",
+    "Help me prepare for a menopause appointment."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/perimenopause-navigator",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "pay-less-for-medicine",
+   "name": "Pay less for medicine",
+   "when": "A prescription costs too much and you want a cheaper way to get it.",
+   "asks": [
+    "My prescription is too expensive.",
+    "How do I save on my meds?",
+    "Is there a cheaper version of this drug?",
+    "I can't afford my medication."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/prescription-cost-navigator",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "ask-the-insurer-to-approve-a-treatment",
+   "name": "Ask the insurer to approve a treatment",
+   "when": "A treatment or medicine needs prior authorization or a letter of medical necessity.",
+   "asks": [
+    "Write a prior authorization letter.",
+    "Write a letter of medical necessity.",
+    "Appeal a denied medication.",
+    "Get this procedure approved by the insurer."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/prior-authorization-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "appeal-a-denied-insurance-claim",
+   "name": "Appeal a denied insurance claim",
+   "when": "Your insurance company refused to pay a claim and you want to appeal.",
+   "asks": [
+    "My health insurer denied a claim as 'not medically necessary' — help me appeal.",
+    "Home insurance rejected my water-damage claim. What are my grounds?",
+    "Travel insurance won't pay for my cancelled trip — write the appeal.",
+    "The denial says 'insufficient documentation.' What exactly do I send?",
+    "Internal appeal failed — how do I escalate to an ombudsman?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/insurance-claim-appeal",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "What should I ask my doctor?",
+   "know-what-to-ask-your-doctor"
+  ],
+  [
+   "My mother is in the hospital and comes home on Friday",
+   "get-through-a-hospital-stay"
+  ],
+  [
+   "Should I get a second opinion before surgery?",
+   "get-a-second-opinion"
+  ],
+  [
+   "How do I get copies of my medical records?",
+   "get-your-medical-records"
+  ],
+  [
+   "I have been sick for years and no doctor can tell me why",
+   "years-of-symptoms-and-no-diagnosis"
+  ],
+  [
+   "Is this menopause? I cannot sleep and my periods changed",
+   "could-this-be-perimenopause"
+  ],
+  [
+   "My medicine is too expensive",
+   "pay-less-for-medicine"
+  ],
+  [
+   "Write a prior authorization letter",
+   "ask-the-insurer-to-approve-a-treatment"
+  ],
+  [
+   "My insurance claim was denied",
+   "appeal-a-denied-insurance-claim"
+  ],
+  [
+   "Organize my symptoms for the appointment",
+   "know-what-to-ask-your-doctor"
+  ]
+ ]
+}

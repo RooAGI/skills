@@ -1,0 +1,165 @@
+{
+ "name": "Release and run software",
+ "about": "Deploy, watch and fix live systems",
+ "topic": "For developers",
+ "lists": [
+  "cloud-devops",
+  "github-git"
+ ],
+ "ask": "Our site is down, what now?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "use-git-branches-and-version-numbers",
+   "name": "Use git, branches and version numbers",
+   "when": "You want clear commits and branches, or the right version number for a breaking change.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/git-workflow-and-versioning",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "test-and-deploy-automatically-ci-cd",
+   "name": "Test and deploy automatically (CI/CD)",
+   "when": "You want every change checked and put online by itself, for example with GitHub Actions.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/ci-cd-and-automation",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-everything-before-you-deploy",
+   "name": "Check everything before you deploy",
+   "when": "You are about to deploy to production and want a checklist and a way back.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/shipping-and-launch",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "change-the-database-without-downtime",
+   "name": "Change the database without downtime",
+   "when": "You must change or split a table while people are using the app.",
+   "asks": [
+    "Plan a database migration.",
+    "Design a zero-downtime schema change.",
+    "Document an expand/contract migration.",
+    "Produce a rollback procedure for a database change.",
+    "Coordinate a database schema update with a deployment."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/database-migration-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-release-notes-from-your-commits",
+   "name": "Write release notes from your commits",
+   "when": "A new version is ready and users want to know what changed (changelog).",
+   "asks": [
+    "Write the changelog since the last tag in Cowork.",
+    "Draft release notes from my commits for v2.0.",
+    "What changed for users between v1.4 and HEAD?",
+    "Summarise this commit range as a human changelog."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/changelog-from-commits",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "watch-your-app-with-logs-and-alerts",
+   "name": "Watch your app with logs and alerts",
+   "when": "You want to know something is wrong before your users tell you (monitoring).",
+   "project": "Jeffallan/claude-skills",
+   "author": "Jeffallan",
+   "license": "MIT",
+   "url": "https://github.com/Jeffallan/claude-skills/tree/2a775921812cc1621a104c29adc2a72d0d243b9d/plugin/skills/monitoring-expert",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-runbook",
+   "name": "Write a runbook",
+   "when": "Someone else must run, restart or repair your system at night.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/runbook-generator",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "act-when-your-website-is-down",
+   "name": "Act when your website is down",
+   "when": "Your site, app or service has an outage right now and people are waiting for help.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/incident-response",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "hand-over-the-on-call-shift",
+   "name": "Hand over the on-call shift",
+   "when": "Your on-call week ends and the next person must know what is still open.",
+   "asks": [
+    "Write an on-call handoff for this week",
+    "Draft my SRE handover note",
+    "Handoff pager to <name>",
+    "End of shift summary",
+    "Weekly on-call handover"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/oncall-handoff",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "My commits are a mess, how do I use git properly?",
+   "use-git-branches-and-version-numbers"
+  ],
+  [
+   "Which version number for a breaking change?",
+   "use-git-branches-and-version-numbers"
+  ],
+  [
+   "Run my tests on every pull request",
+   "test-and-deploy-automatically-ci-cd"
+  ],
+  [
+   "Checklist before I deploy to production",
+   "check-everything-before-you-deploy"
+  ],
+  [
+   "Rename a column without downtime",
+   "change-the-database-without-downtime"
+  ],
+  [
+   "Release notes for version 2",
+   "write-release-notes-from-your-commits"
+  ],
+  [
+   "Get an alert when my app has errors",
+   "watch-your-app-with-logs-and-alerts"
+  ],
+  [
+   "Write instructions so others can restart our server",
+   "write-a-runbook"
+  ],
+  [
+   "Our website is down, help",
+   "act-when-your-website-is-down"
+  ],
+  [
+   "My on-call week ends tomorrow",
+   "hand-over-the-on-call-shift"
+  ]
+ ]
+}

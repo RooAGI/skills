@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "plan-and-finish-projects",
+  "description": "Goals, plans, priorities and status reports. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/plan-and-finish-projects/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "plan-and-finish-projects:document-to-action-items",
+    "plan-and-finish-projects:weekly-review-planning",
+    "plan-and-finish-projects:propose-a-change-and-get-a-yes",
+    "plan-and-finish-projects:set-goals-you-can-measure",
+    "plan-and-finish-projects:decide-what-to-do-first",
+    "plan-and-finish-projects:agree-who-does-what",
+    "plan-and-finish-projects:start-a-project-with-another-team",
+    "plan-and-finish-projects:hand-a-task-to-someone-else",
+    "plan-and-finish-projects:list-what-could-go-wrong",
+    "plan-and-finish-projects:write-a-project-status-report"
+  ],
+  "tags": [
+    "skills",
+    "plan-and-finish-projects"
+  ]
+}

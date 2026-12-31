@@ -1,0 +1,222 @@
+{
+ "name": "Design a website or app",
+ "about": "Layout, color, type and testing",
+ "topic": "Design",
+ "lists": [
+  "design-screens",
+  "design-systems",
+  "animate-screens",
+  "accessibility"
+ ],
+ "ask": "Make this page look better",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "frontend-design",
+   "guide": true,
+   "when": "You are building a web page or app and it must look good and not like every other AI page."
+  },
+  {
+   "id": "make-a-plain-screen-look-better",
+   "name": "Make a plain screen look better",
+   "when": "Your page or app works but looks amateur, and you want better spacing, colour and layout.",
+   "project": "jaywilburn/refactoring-ui-skill",
+   "author": "jaywilburn",
+   "license": "MIT",
+   "url": "https://github.com/jaywilburn/refactoring-ui-skill/tree/f3421560da3d01e3162cd17d91a61933bcf79b47/skills/refactoring-ui",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "map-the-steps-people-take",
+   "name": "Map the steps people take",
+   "when": "You want to draw every step from start to finish before you design any screens.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/prototyping-testing/skills/user-flow-diagram",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "sketch-a-page-as-a-wireframe",
+   "name": "Sketch a page as a wireframe",
+   "when": "You want to decide what goes where on a page before colours and pictures.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/prototyping-testing/skills/wireframe-spec",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "choose-fonts-and-text-sizes",
+   "name": "Choose fonts and text sizes",
+   "when": "Text sizes look random and you want fonts and sizes that fit together.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/typography-scale-builder",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-the-words-on-buttons-and-errors",
+   "name": "Write the words on buttons and errors",
+   "when": "You need clear words for buttons, error messages, empty screens and menus.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/designer-toolkit/skills/ux-writing",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-it-work-on-phones-and-computers",
+   "name": "Make it work on phones and computers",
+   "when": "One design must fit phones, tablets and big screens.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/ui-design/skills/responsive-design",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "add-a-dark-mode",
+   "name": "Add a dark mode",
+   "when": "You have a light design and want a dark version that is easy to read.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/ui-design/skills/dark-mode-design",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "design-a-good-search-box",
+   "name": "Design a good search box",
+   "when": "People search on your site and get nothing, or too much.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/interaction-design/skills/search-ux",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "design-small-animations-and-feedback",
+   "name": "Design small animations and feedback",
+   "when": "A button, switch or loading moment needs a small animation that tells people what happened.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/interaction-design/skills/micro-interaction-spec",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "run-a-design-feedback-meeting",
+   "name": "Run a design feedback meeting",
+   "when": "Your team looks at a design together and you want useful comments, not opinions.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-ops/skills/design-critique",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "test-a-design-with-real-people",
+   "name": "Test a design with real people",
+   "when": "You want to watch five people use your design and learn what confuses them.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/usability-testing",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-that-everyone-can-use-it",
+   "name": "Check that everyone can use it",
+   "when": "People with poor sight, no mouse or a screen reader must be able to use your site.",
+   "asks": [
+    "Audit this design for accessibility",
+    "What accessibility issues does this design have?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/accessibility-audit",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "hand-a-design-to-a-developer",
+   "name": "Hand a design to a developer",
+   "when": "The design is ready and a developer must build it exactly.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-ops/skills/handoff-spec",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "compare-the-built-page-with-the-design",
+   "name": "Compare the built page with the design",
+   "when": "The developer is done and you check that it matches the design.",
+   "project": "Owl-Listener/designer-skills",
+   "author": "Owl-Listener",
+   "license": "MIT",
+   "url": "https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-ops/skills/design-qa-checklist",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "My app looks ugly, how do I make it look better?",
+   "make-a-plain-screen-look-better"
+  ],
+  [
+   "Map the sign up steps for my app",
+   "map-the-steps-people-take"
+  ],
+  [
+   "Wireframe for my home page",
+   "sketch-a-page-as-a-wireframe"
+  ],
+  [
+   "Which fonts and text sizes should I use?",
+   "choose-fonts-and-text-sizes"
+  ],
+  [
+   "Better error messages for my form",
+   "write-the-words-on-buttons-and-errors"
+  ],
+  [
+   "My site looks broken on phones",
+   "make-it-work-on-phones-and-computers"
+  ],
+  [
+   "Add dark mode to my website",
+   "add-a-dark-mode"
+  ],
+  [
+   "People search my site and find nothing",
+   "design-a-good-search-box"
+  ],
+  [
+   "Animation for a loading button",
+   "design-small-animations-and-feedback"
+  ],
+  [
+   "How do I run a design critique with my team?",
+   "run-a-design-feedback-meeting"
+  ],
+  [
+   "Test my design with five people",
+   "test-a-design-with-real-people"
+  ],
+  [
+   "Can blind people use my site with a screen reader?",
+   "check-that-everyone-can-use-it"
+  ],
+  [
+   "What does the developer need from my design?",
+   "hand-a-design-to-a-developer"
+  ],
+  [
+   "Does the built page match the design?",
+   "compare-the-built-page-with-the-design"
+  ]
+ ]
+}

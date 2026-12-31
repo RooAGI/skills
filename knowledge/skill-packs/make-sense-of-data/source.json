@@ -1,0 +1,217 @@
+{
+ "name": "Make sense of data",
+ "about": "Spreadsheets, surveys and charts",
+ "topic": "Research",
+ "lists": [
+  "spreadsheets",
+  "charts-diagrams",
+  "statistics-data"
+ ],
+ "ask": "Which chart should I use?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "clean-up-messy-data",
+   "name": "Clean up messy data",
+   "when": "A spreadsheet has duplicates, blanks or mixed formats, or names do not match between two sheets.",
+   "asks": [
+    "Clean this export.",
+    "Why is my pivot double-counting?",
+    "Prep this data for analysis."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/data-cleaning-pass",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-a-spreadsheet-for-mistakes",
+   "name": "Check a spreadsheet for mistakes",
+   "when": "The numbers do not add up, or you must trust a sheet before a meeting.",
+   "asks": [
+    "Check this spreadsheet before we present it.",
+    "Why don't these numbers add up?",
+    "Audit this model someone left behind.",
+    "Is this sheet safe to build on?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/spreadsheet-audit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "explain-and-fix-a-formula",
+   "name": "Explain and fix a formula",
+   "when": "You found a long Excel or Google Sheets formula nobody understands.",
+   "asks": [
+    "What does this formula do?",
+    "Untangle this nested IF formula.",
+    "Make this formula maintainable.",
+    "Rewrite this formula with helper columns."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/formula-detangler",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "find-out-what-drives-the-numbers",
+   "name": "Find out what drives the numbers",
+   "when": "You want to break down a total with a pivot table.",
+   "asks": [
+    "Analyze this data with a pivot.",
+    "What's driving the total?",
+    "Break this down by category and month.",
+    "My pivot shows nonsense."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/pivot-analysis-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "pick-the-right-chart",
+   "name": "Pick the right chart",
+   "when": "You have numbers and do not know which chart shows them best.",
+   "asks": [
+    "What chart should I use?",
+    "Make this data visual.",
+    "Why does this chart feel misleading?",
+    "Fix this graph for the deck."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/chart-choice",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "are-these-numbers-misleading",
+   "name": "Are these numbers misleading?",
+   "when": "A report, chart or statistic feels too good and you want to know what it hides.",
+   "asks": [
+    "These numbers feel too tidy.",
+    "Is this dashboard lying to me?",
+    "Audit this KPI report before I present it.",
+    "I inherited these metrics: can I trust them?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/metric-gaslighting-detector",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-survey",
+   "name": "Write a survey",
+   "when": "You want to ask customers or staff questions and get honest answers.",
+   "asks": [
+    "Write our customer/employee survey.",
+    "Check these questions for bias.",
+    "Why are our survey results useless?",
+    "Design the questionnaire for this decision."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/survey-design-basics",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "choose-the-numbers-to-track",
+   "name": "Choose the numbers to track",
+   "when": "You want a dashboard or a list of KPIs that people use.",
+   "asks": [
+    "Set up KPI tracking for the team.",
+    "Build a metrics dashboard in sheets.",
+    "Which numbers should we track?",
+    "Our dashboard exists but nobody acts on it."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/kpi-tracker-design",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "read-or-write-a-database-query",
+   "name": "Read or write a database query",
+   "when": "You have SQL you do not understand, or want one written.",
+   "asks": [
+    "Document this query for my non-technical stakeholders",
+    "Why is this query returning unexpected results?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sql-query-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "hand-over-a-spreadsheet",
+   "name": "Hand over a spreadsheet",
+   "when": "Someone else must take over a sheet only you understand.",
+   "asks": [
+    "Document this spreadsheet before I leave.",
+    "Hand over the model to the team.",
+    "Make this sheet survivable without me.",
+    "We inherited a workbook nobody understands."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/spreadsheet-handover",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Remove duplicates from this customer list",
+   "clean-up-messy-data"
+  ],
+  [
+   "Why do these totals not add up?",
+   "check-a-spreadsheet-for-mistakes"
+  ],
+  [
+   "What does this Excel formula do?",
+   "explain-and-fix-a-formula"
+  ],
+  [
+   "Break down sales by month and product",
+   "find-out-what-drives-the-numbers"
+  ],
+  [
+   "Which chart should I use?",
+   "pick-the-right-chart"
+  ],
+  [
+   "Is this statistic misleading?",
+   "are-these-numbers-misleading"
+  ],
+  [
+   "Write a customer survey",
+   "write-a-survey"
+  ],
+  [
+   "Which KPIs should my team track?",
+   "choose-the-numbers-to-track"
+  ],
+  [
+   "Explain this SQL query",
+   "read-or-write-a-database-query"
+  ],
+  [
+   "I am leaving and must explain my spreadsheet to the team",
+   "hand-over-a-spreadsheet"
+  ],
+  [
+   "These names do not match between two sheets",
+   "clean-up-messy-data"
+  ]
+ ]
+}

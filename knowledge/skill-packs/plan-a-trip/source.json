@@ -1,0 +1,119 @@
+{
+ "name": "Plan a trip",
+ "about": "Itineraries, group trips and problems on the way",
+ "topic": "Everyday life",
+ "lists": [
+  "travel"
+ ],
+ "ask": "Plan five days in Rome with kids",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "plan-a-trip-day-by-day",
+   "name": "Plan a trip day by day",
+   "when": "You want an itinerary for a holiday, with a packing list and a rough budget.",
+   "asks": [
+    "Plan a 5-day trip to Lisbon for a couple who loves food.",
+    "Build me a Tokyo itinerary — first time, 7 days, mid-budget.",
+    "What should I do in Rome in 3 days with kids?",
+    "Help me plan a relaxed week in the mountains.",
+    "Weekend city break — give me a day-by-day and a packing list."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/trip-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-a-trip-with-friends",
+   "name": "Plan a trip with friends",
+   "when": "A group cannot agree on dates, budget or how to split the costs.",
+   "asks": [
+    "We're planning a trip with friends and it's chaos.",
+    "How do we split costs fairly?",
+    "Agree a budget for the group trip.",
+    "Get the group chat to actually book something."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/group-trip-negotiator",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-an-accessible-trip",
+   "name": "Plan an accessible trip",
+   "when": "You or someone with you has a disability or access need, such as a wheelchair.",
+   "asks": [
+    "Plan an accessible trip.",
+    "Travel with a wheelchair/disability.",
+    "Book assistance for my flight.",
+    "Will this hotel actually work for me?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/accessible-travel-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "prepare-a-business-trip",
+   "name": "Prepare a business trip",
+   "when": "You are traveling for work and want flights, meetings and expenses in one place.",
+   "asks": [
+    "Prep my business trip.",
+    "Build the travel brief.",
+    "I always forget something when traveling.",
+    "Organize this three-city week."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/travel-brief",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Plan five days in Rome with kids",
+   "plan-a-trip-day-by-day"
+  ],
+  [
+   "What should I pack for Iceland in March?",
+   "plan-a-trip-day-by-day"
+  ],
+  [
+   "How do we split costs on a group trip?",
+   "plan-a-trip-with-friends"
+  ],
+  [
+   "One friend wants luxury and one is broke",
+   "plan-a-trip-with-friends"
+  ],
+  [
+   "Will this hotel work for my wheelchair?",
+   "plan-an-accessible-trip"
+  ],
+  [
+   "Book assistance for my flight",
+   "plan-an-accessible-trip"
+  ],
+  [
+   "Prepare my business trip to three cities",
+   "prepare-a-business-trip"
+  ],
+  [
+   "What if my flight to the client meeting is cancelled?",
+   "prepare-a-business-trip"
+  ],
+  [
+   "Build an itinerary for a week in Tokyo",
+   "plan-a-trip-day-by-day"
+  ],
+  [
+   "Our friends never book anything",
+   "plan-a-trip-with-friends"
+  ]
+ ]
+}

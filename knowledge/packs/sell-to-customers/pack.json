@@ -1,0 +1,27 @@
+{
+  "format": "membrick-pack/1",
+  "name": "sell-to-customers",
+  "description": "Find, contact and win customers. 10 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/sell-to-customers/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "sell-to-customers:write-to-someone-who-does-not-know-you",
+    "sell-to-customers:answer-someone-who-asks-for-a-quote",
+    "sell-to-customers:prepare-for-a-first-sales-call",
+    "sell-to-customers:plan-a-product-demo",
+    "sell-to-customers:write-a-sales-proposal",
+    "sell-to-customers:win-against-a-competitor",
+    "sell-to-customers:negotiate-a-deal",
+    "sell-to-customers:plan-how-to-grow-a-big-customer",
+    "sell-to-customers:forecast-your-sales",
+    "sell-to-customers:clean-up-your-sales-list"
+  ],
+  "tags": [
+    "skills",
+    "sell-to-customers"
+  ]
+}

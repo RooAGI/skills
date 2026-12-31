@@ -1,0 +1,254 @@
+<!-- membrick-skill-reference -->
+# Contents
+
+- [The plays in short: stories, people and famous scenes](001-the-plays-in-short-stories-people-and-famous-sce.md): All’s Well That Ends Well; Antony and Cleopatra; As You Like It; The Comedy of Errors; Coriolanus; Cymbeline; Hamlet; Henry IV, Part 1; Henry IV, Part 2; Henry V; Henry VI, Part 1; Henry VI, Part 2; Henry VI, Part 3; Henry VIII; King John; and 23 more
+- [All’s Well That Ends Well, Before the play](002-all-s-well-that-ends-well-before-the-play.md): People in the play
+- [All’s Well That Ends Well, Act 1](003-all-s-well-that-ends-well-act-1.md): Scene 1. Rossillon. A room in the Countess’s palace; Scene 2. Paris. A room in the King’s palace; Scene 3. Rossillon. A Room in the Palace
+- [All’s Well That Ends Well, Act 2](004-all-s-well-that-ends-well-act-2.md): Scene 1. Paris. A room in the King’s palace; Scene 2. Rossillon. A room in the Countess’s palace; Scene 3. Paris. The King’s palace; Scene 4. Paris. The King’s palace; Scene 5. Another room in the same
+- [All’s Well That Ends Well, Act 3](005-all-s-well-that-ends-well-act-3.md): Scene 1. Florence. A room in the Duke’s palace; Scene 2. Rossillon. A room in the Countess’s palace; Scene 3. Florence. Before the Duke’s palace; Scene 4. Rossillon. A room in the Countess’s palace; Scene 5. Without the walls of Florence; and 2 more
+- [All’s Well That Ends Well, Act 4](006-all-s-well-that-ends-well-act-4.md): Scene 1. Without the Florentine camp; Scene 2. Florence. A room in the Widow’s house; Scene 3. The Florentine camp; Scene 4. Florence. A room in the Widow’s house; Scene 5. Rossillon. A room in the Countess’s palace
+- [All’s Well That Ends Well, Act 5](007-all-s-well-that-ends-well-act-5.md): Scene 1. Marseilles. A street; Scene 2. Rossillon. The inner court of the Countess’s palace; Scene 3. The same. A room in the Countess’s palace; Epilogue
+- [Antony and Cleopatra, Before the play](008-antony-and-cleopatra-before-the-play.md): People in the play
+- [Antony and Cleopatra, Act 1](009-antony-and-cleopatra-act-1.md): Scene 1. Alexandria. A Room in Cleopatra’s palace; Scene 2. Alexandria. Another Room in Cleopatra’s palace; Scene 3. Alexandria. A Room in Cleopatra’s palace; Scene 4. Rome. An Apartment in Caesar’s House; and 1 more
+- [Antony and Cleopatra, Act 2 (1 of 2)](010-antony-and-cleopatra-act-2-1-of-2.md): Scene 1. Messina. A Room in Pompey’s house; Scene 2. Rome. A Room in the House of Lepidus; Scene 3. Rome. A Room in Caesar’s House; Scene 4. Rome. A street; Scene 5. Alexandria. A Room in the Palace; Scene 6. Near Misenum; and 1 more
+- [Antony and Cleopatra, Act 2 (2 of 2)](011-antony-and-cleopatra-act-2-2-of-2.md): Scene 7. On board Pompey’s Galley, lying near Misenum
+- [Antony and Cleopatra, Act 3 (1 of 2)](012-antony-and-cleopatra-act-3-1-of-2.md): Scene 1. A plain in Syria; Scene 2. Rome. An Ante-chamber in Caesar’s house; Scene 3. Alexandria. A Room in the Palace; Scene 4. Athens. A Room in Antony’s House; Scene 5. Athens. Another Room in Antony’s House; and 8 more
+- [Antony and Cleopatra, Act 3 (2 of 2)](013-antony-and-cleopatra-act-3-2-of-2.md): Scene 13. Alexandria. A Room in the Palace
+- [Antony and Cleopatra, Act 4](014-antony-and-cleopatra-act-4.md): Scene 1. Caesar’s Camp at Alexandria; Scene 2. Alexandria. A Room in the Palace; Scene 3. Alexandria. Before the Palace; Scene 4. Alexandria. A Room in the Palace; Scene 5. Antony’s camp near Alexandria; Scene 6. Alexandria. Caesar’s camp; and 9 more
+- [Antony and Cleopatra, Act 5](015-antony-and-cleopatra-act-5.md): Scene 1. Caesar’s Camp before Alexandria; Scene 2. Alexandria. A Room in the Monument
+- [As You Like It, Before the play](016-as-you-like-it-before-the-play.md): People in the play
+- [As You Like It, Act 1](017-as-you-like-it-act-1.md): Scene 1. An Orchard near Oliver’s house; Scene 2. A Lawn before the Duke’s Palace; Scene 3. A Room in the Palace
+- [As You Like It, Act 2](018-as-you-like-it-act-2.md): Scene 1. The Forest of Arden; Scene 2. A Room in the Palace; Scene 3. Before Oliver’s House; Scene 4. The Forest of Arden; Scene 5. Another part of the Forest; Scene 6. Another part of the Forest; Scene 7. Another part of the Forest
+- [As You Like It, Act 3](019-as-you-like-it-act-3.md): Scene 1. A Room in the Palace; Scene 2. The Forest of Arden; Scene 3. Another part of the Forest; Scene 4. Another part of the Forest. Before a Cottage; Scene 5. Another part of the Forest
+- [As You Like It, Act 4](020-as-you-like-it-act-4.md): Scene 1. The Forest of Arden; Scene 2. Another part of the Forest; Scene 3. Another part of the Forest
+- [As You Like It, Act 5](021-as-you-like-it-act-5.md): Scene 1. The Forest of Arden; Scene 2. Another part of the Forest; Scene 3. Another part of the Forest; Scene 4. Another part of the Forest; Epilogue
+- [The Comedy of Errors, Before the play](022-the-comedy-of-errors-before-the-play.md): People in the play
+- [The Comedy of Errors, Act 1](023-the-comedy-of-errors-act-1.md): Scene 1. A hall in the Duke’s palace; Scene 2. A public place
+- [The Comedy of Errors, Act 2](024-the-comedy-of-errors-act-2.md): Scene 1. A public place; Scene 2. The same
+- [The Comedy of Errors, Act 3](025-the-comedy-of-errors-act-3.md): Scene 1. The same; Scene 2. The same
+- [The Comedy of Errors, Act 4](026-the-comedy-of-errors-act-4.md): Scene 1. The same; Scene 2. The same; Scene 3. The same; Scene 4. The same
+- [The Comedy of Errors, Act 5](027-the-comedy-of-errors-act-5.md): Scene 1. The same
+- [Coriolanus, Before the play](028-coriolanus-before-the-play.md): People in the play
+- [Coriolanus, Act 1 (1 of 2)](029-coriolanus-act-1-1-of-2.md): Scene 1. Rome. A street; Scene 2. Corioles. The Senate House; Scene 3. Rome. An apartment in Martius’ house; Scene 4. Before Corioles; Scene 5. Within Corioles. A street; Scene 6. Near the camp of Cominius; Scene 7. The gates of Corioles; and 2 more
+- [Coriolanus, Act 1 (2 of 2)](030-coriolanus-act-1-2-of-2.md): Scene 9. The Roman camp; Scene 10. The camp of the Volsces
+- [Coriolanus, Act 2](031-coriolanus-act-2.md): Scene 1. Rome. A public place; Scene 2. Rome. The Capitol; Scene 3. Rome. The Forum
+- [Coriolanus, Act 3](032-coriolanus-act-3.md): Scene 1. Rome. A street; Scene 2. Rome. A room in Coriolanus’s house; Scene 3. Rome. The Forum
+- [Coriolanus, Act 4](033-coriolanus-act-4.md): Scene 1. Rome. Before a gate of the city; Scene 2. Rome. A street near the gate; Scene 3. A highway between Rome and Antium; Scene 4. Antium. Before Aufidius’s house; Scene 5. Antium. A hall in Aufidius’s house; Scene 6. Rome. A public place; and 1 more
+- [Coriolanus, Act 5](034-coriolanus-act-5.md): Scene 1. Rome. A public place; Scene 2. An Advanced post of the Volscian camp before Rome; Scene 3. The tent of Coriolanus; Scene 4. Rome. A public place; Scene 5. Rome. A street near the gate; Scene 6. Antium. A public place
+- [Cymbeline, Before the play](035-cymbeline-before-the-play.md): People in the play
+- [Cymbeline, Act 1](036-cymbeline-act-1.md): Scene 1. Britain. The garden of Cymbeline’s palace; Scene 2. The same; Scene 3. Britain. A public place; Scene 4. Britain. Cymbeline’s palace; Scene 5. Rome. Philario’s house; Scene 6. Britain. Cymbeline’s palace; Scene 7. Britain. The palace
+- [Cymbeline, Act 2](037-cymbeline-act-2.md): Scene 1. Britain. Before Cymbeline’s palace; Scene 2. Britain. Imogen’s bedchamber in Cymbeline’s palace; a trunk in one corn…; Scene 3. Cymbeline’s palace. An ante-chamber adjoining Imogen’s apartments; Scene 4. Rome. Philario’s house; and 1 more
+- [Cymbeline, Act 3 (1 of 2)](038-cymbeline-act-3-1-of-2.md): Scene 1. Britain. A hall in Cymbeline’s palace; Scene 2. Britain. Another room in Cymbeline’s palace; Scene 3. Wales. A mountainous country with a cave; Scene 4. Wales, near Milford Haven; Scene 5. Britain. Cymbeline’s palace; and 2 more
+- [Cymbeline, Act 3 (2 of 2)](039-cymbeline-act-3-2-of-2.md): Scene 8. Rome. A public place
+- [Cymbeline, Act 4](040-cymbeline-act-4.md): Scene 1. Wales. Near the cave of Belarius; Scene 2. Wales. Before the cave of Belarius; Scene 3. Britain. Cymbeline’s palace; Scene 4. Wales. Before the cave of Belarius
+- [Cymbeline, Act 5 (1 of 2)](041-cymbeline-act-5-1-of-2.md): Scene 1. Britain. The Roman camp; Scene 2. Britain. A field of battle between the British and Roman camps; Scene 3. Another part of the field; Scene 4. Britain. A prison; Scene 5. Britain. Cymbeline’s tent
+- [Cymbeline, Act 5 (2 of 2)](042-cymbeline-act-5-2-of-2.md): Scene 5. Britain. Cymbeline’s tent
+- [Hamlet, Before the play](043-hamlet-before-the-play.md): People in the play
+- [Hamlet, Act 1 (1 of 2)](044-hamlet-act-1-1-of-2.md): Scene 1. Elsinore. A platform before the Castle; Scene 2. Elsinore. A room of state in the Castle; Scene 3. A room in Polonius’s house; Scene 4. The platform; Scene 5. A more remote part of the Castle
+- [Hamlet, Act 1 (2 of 2)](045-hamlet-act-1-2-of-2.md): Scene 5. A more remote part of the Castle
+- [Hamlet, Act 2](046-hamlet-act-2.md): Scene 1. A room in Polonius’s house; Scene 2. A room in the Castle
+- [Hamlet, Act 3 (1 of 2)](047-hamlet-act-3-1-of-2.md): Scene 1. A room in the Castle; Scene 2. A hall in the Castle; Scene 3. A room in the Castle; Scene 4. Another room in the Castle
+- [Hamlet, Act 3 (2 of 2)](048-hamlet-act-3-2-of-2.md): Scene 4. Another room in the Castle
+- [Hamlet, Act 4](049-hamlet-act-4.md): Scene 1. A room in the Castle; Scene 2. Another room in the Castle; Scene 3. Another room in the Castle; Scene 4. A plain in Denmark; Scene 5. Elsinore. A room in the Castle; Scene 6. Another room in the Castle; and 1 more
+- [Hamlet, Act 5](050-hamlet-act-5.md): Scene 1. A churchyard; Scene 2. A hall in the Castle
+- [Henry IV, Part 1, Before the play](051-henry-iv-part-1-before-the-play.md): People in the play
+- [Henry IV, Part 1, Act 1](052-henry-iv-part-1-act-1.md): Scene 1. London. A Room in the Palace; Scene 2. The same. An Apartment of Prince Henry’s; Scene 3. The Same. A Room in the Palace
+- [Henry IV, Part 1, Act 2 (1 of 2)](053-henry-iv-part-1-act-2-1-of-2.md): Scene 1. Rochester. An Inn-Yard; Scene 2. The Road by Gads-hill; Scene 3. Warkworth. A Room in the Castle; Scene 4. Eastcheap. A Room in the Boar’s Head Tavern
+- [Henry IV, Part 1, Act 2 (2 of 2)](054-henry-iv-part-1-act-2-2-of-2.md): Scene 4. Eastcheap. A Room in the Boar’s Head Tavern
+- [Henry IV, Part 1, Act 3](055-henry-iv-part-1-act-3.md): Scene 1. Bangor. A Room in the Archdeacon’s House; Scene 2. London. A Room in the Palace; Scene 3. Eastcheap. A Room in the Boar’s Head Tavern
+- [Henry IV, Part 1, Act 4](056-henry-iv-part-1-act-4.md): Scene 1. The Rebel Camp near Shrewsbury; Scene 2. A public Road near Coventry; Scene 3. The Rebel Camp near Shrewsbury; Scene 4. York. A Room in the Archbishop’s Palace
+- [Henry IV, Part 1, Act 5](057-henry-iv-part-1-act-5.md): Scene 1. The King’s Camp near Shrewsbury; Scene 2. The Rebel Camp; Scene 3. Plain between the Camps; Scene 4. Another Part of the Field; Scene 5. Another Part of the Field
+- [Henry IV, Part 2, Before the play](058-henry-iv-part-2-before-the-play.md): People in the play; Induction
+- [Henry IV, Part 2, Act 1](059-henry-iv-part-2-act-1.md): Scene 1. The same; Scene 2. London. A street; Scene 3. York. The Archbishop’s palace
+- [Henry IV, Part 2, Act 2 (1 of 2)](060-henry-iv-part-2-act-2-1-of-2.md): Scene 1. London. A street; Scene 2. London. Another street; Scene 3. Warkworth. Before the castle; Scene 4. London. The Boar’s head Tavern in Eastcheap
+- [Henry IV, Part 2, Act 2 (2 of 2)](061-henry-iv-part-2-act-2-2-of-2.md): Scene 4. London. The Boar’s head Tavern in Eastcheap
+- [Henry IV, Part 2, Act 3](062-henry-iv-part-2-act-3.md): Scene 1. Westminster. The palace; Scene 2. Gloucestershire. Before Justice Shallow’s house
+- [Henry IV, Part 2, Act 4 (1 of 2)](063-henry-iv-part-2-act-4-1-of-2.md): Scene 1. Yorkshire. Gaultree Forest; Scene 2. Another part of the forest; Scene 3. Another part of the forest; Scene 4. Westminster. The Jerusalem Chamber; Scene 5. Another chamber
+- [Henry IV, Part 2, Act 4 (2 of 2)](064-henry-iv-part-2-act-4-2-of-2.md): Scene 5. Another chamber
+- [Henry IV, Part 2, Act 5](065-henry-iv-part-2-act-5.md): Scene 1. Gloucestershire. Shallow’s house; Scene 2. Westminster. The palace; Scene 3. Gloucestershire. Shallow’s orchard; Scene 4. London. A street; Scene 5. A public place near Westminster Abbey; Epilogue
+- [Henry V, Before the play](066-henry-v-before-the-play.md): People in the play; Prologue
+- [Henry V, Act 1](067-henry-v-act-1.md): Scene 1. London. An ante-chamber in the King’s palace; Scene 2. The same. The presence chamber
+- [Henry V, Act 2](068-henry-v-act-2.md): Chorus; Scene 1. London. A street; Scene 2. Southampton. A council-chamber; Scene 3. London. Before a tavern; Scene 4. France. The King’s palace
+- [Henry V, Act 3](069-henry-v-act-3.md): Chorus; Scene 1. France. Before Harfleur; Scene 2. The same; Scene 3. Before the gates; Scene 4. The French King’s palace; Scene 5. The same; Scene 6. The English camp in Picardy; Scene 7. The French camp, near Agincourt
+- [Henry V, Act 4 (1 of 2)](070-henry-v-act-4-1-of-2.md): Chorus; Scene 1. The English camp at Agincourt; Scene 2. The French camp; Scene 3. The English camp; Scene 4. The field of battle; Scene 5. Another part of the field; Scene 6. Another part of the field; Scene 7. Another part of the field
+- [Henry V, Act 4 (2 of 2)](071-henry-v-act-4-2-of-2.md): Scene 7. Another part of the field; Scene 8. Before King Henry’s pavilion
+- [Henry V, Act 5](072-henry-v-act-5.md): Chorus; Scene 1. France. The English camp; Scene 2. France. A royal palace; Epilogue
+- [Henry VI, Part 1, Before the play](073-henry-vi-part-1-before-the-play.md): People in the play
+- [Henry VI, Part 1, Act 1](074-henry-vi-part-1-act-1.md): Scene 1. Westminster Abbey; Scene 2. France. Before Orleans; Scene 3. London. Before the Tower; Scene 4. Orleans; Scene 5. Before Orleans; Scene 6. Orleans
+- [Henry VI, Part 1, Act 2](075-henry-vi-part-1-act-2.md): Scene 1. Before Orleans; Scene 2. Orleans. Within the town; Scene 3. Auvergne. The Countess’s castle; Scene 4. London. The Temple Garden; Scene 5. The Tower of London
+- [Henry VI, Part 1, Act 3](076-henry-vi-part-1-act-3.md): Scene 1. London. The Parliament House; Scene 2. France. Before Rouen; Scene 3. The plains near Rouen; Scene 4. Paris. The Palace
+- [Henry VI, Part 1, Act 4](077-henry-vi-part-1-act-4.md): Scene 1. Paris. The Palace; Scene 2. Before Bordeaux; Scene 3. Plains in Gascony; Scene 4. Other plains in Gascony; Scene 5. The English camp near Bordeaux; Scene 6. A field of battle; Scene 7. Another part of the field
+- [Henry VI, Part 1, Act 5](078-henry-vi-part-1-act-5.md): Scene 1. London. The Palace; Scene 2. France. Plains in Anjou; Scene 3. Before Angiers; Scene 4. Camp of the Duke of York in Anjou; Scene 5. London. The royal palace
+- [Henry VI, Part 2, Before the play](079-henry-vi-part-2-before-the-play.md): People in the play
+- [Henry VI, Part 2, Act 1](080-henry-vi-part-2-act-1.md): Scene 1. London. The palace; Scene 2. The Duke of Gloucester’s House; Scene 3. London. The palace; Scene 4. Gloucester’s Garden
+- [Henry VI, Part 2, Act 2](081-henry-vi-part-2-act-2.md): Scene 1. Saint Albans; Scene 2. London. The Duke of York’s Garden; Scene 3. A Hall of Justice; Scene 4. A Street
+- [Henry VI, Part 2, Act 3 (1 of 2)](082-henry-vi-part-2-act-3-1-of-2.md): Scene 1. The Abbey at Bury St. Edmund’s; Scene 2. Bury St. Edmund’s. A Room of State
+- [Henry VI, Part 2, Act 3 (2 of 2)](083-henry-vi-part-2-act-3-2-of-2.md): Scene 2. Bury St. Edmund’s. A Room of State; Scene 3. A Bedchamber
+- [Henry VI, Part 2, Act 4 (1 of 2)](084-henry-vi-part-2-act-4-1-of-2.md): Scene 1. The Coast of Kent; Scene 2. Blackheath; Scene 3. Another part of Blackheath; Scene 4. London. The Palace; Scene 5. London. The Tower; Scene 6. London. Cannon Street; Scene 7. London. Smithfield; Scene 8. Southwark; and 2 more
+- [Henry VI, Part 2, Act 4 (2 of 2)](085-henry-vi-part-2-act-4-2-of-2.md): Scene 10. Kent. Iden’s Garden
+- [Henry VI, Part 2, Act 5](086-henry-vi-part-2-act-5.md): Scene 1. Fields between Dartford and Blackheath; Scene 2. Saint Albans; Scene 3. Fields near Saint Albans
+- [Henry VI, Part 3, Before the play](087-henry-vi-part-3-before-the-play.md): People in the play
+- [Henry VI, Part 3, Act 1](088-henry-vi-part-3-act-1.md): Scene 1. London. The Parliament House; Scene 2. Sandal Castle; Scene 3. Plains near Sandal Castle; Scene 4. The Same
+- [Henry VI, Part 3, Act 2](089-henry-vi-part-3-act-2.md): Scene 1. A plain near Mortimer’s Cross in Herefordshire; Scene 2. Before York; Scene 3. A field of battle between Towton and Saxton, in Yorkshire; Scene 4. Another Part of the Field; Scene 5. Another Part of the Field; and 1 more
+- [Henry VI, Part 3, Act 3](090-henry-vi-part-3-act-3.md): Scene 1. A Forest in the North of England; Scene 2. The Palace; Scene 3. France. The King’s Palace
+- [Henry VI, Part 3, Act 4](091-henry-vi-part-3-act-4.md): Scene 1. London. The Palace; Scene 2. A Plain in Warwickshire; Scene 3. Edward’s Camp near Warwick; Scene 4. London. The Palace; Scene 5. A park near Middleham Castle in Yorkshire; Scene 6. London. The Tower; Scene 7. Before York; and 1 more
+- [Henry VI, Part 3, Act 5](092-henry-vi-part-3-act-5.md): Scene 1. Coventry; Scene 2. A Field of Battle near Barnet; Scene 3. Another Part of the Field; Scene 4. Plains near Tewkesbury; Scene 5. Another part of the Field; Scene 6. London. The Tower; Scene 7. London. The Palace
+- [Henry VIII, Before the play](093-henry-viii-before-the-play.md): People in the play; SCENE: London; Westminster; Kimbolton
+- [Henry VIII, Act 1](094-henry-viii-act-1.md): Scene 1. London. An ante-chamber in the palace; Scene 2. The same. The council-chamber; Scene 3. An ante-chamber in the palace; Scene 4. A Hall in York Place
+- [Henry VIII, Act 2](095-henry-viii-act-2.md): Scene 1. Westminster. A street; Scene 2. An ante-chamber in the palace; Scene 3. An ante-chamber of the Queen’s apartments; Scene 4. A hall in Blackfriars
+- [Henry VIII, Act 3](096-henry-viii-act-3.md): Scene 1. London. The Queen’s apartments; Scene 2. Ante-chamber to the King’s apartment
+- [Henry VIII, Act 4](097-henry-viii-act-4.md): Scene 1. A street in Westminster; Scene 2. Kimbolton
+- [Henry VIII, Act 5](098-henry-viii-act-5.md): Scene 1. A gallery in the palace; Scene 2. Lobby before the council-chamber; Scene 3. The palace yard; Scene 4. The palace; Epilogue
+- [King John, Before the play](099-king-john-before-the-play.md): People in the play
+- [King John, Act 1](100-king-john-act-1.md): Scene 1. Northampton. A Room of State in the Palace
+- [King John, Act 2](101-king-john-act-2.md): Scene 1. France. Before the walls of Angiers
+- [King John, Act 3](102-king-john-act-3.md): Scene 1. France. The French King’s tent; Scene 2. The same. Plains near Angiers; Scene 3. The same; Scene 4. The same. The French King’s tent
+- [King John, Act 4](103-king-john-act-4.md): Scene 1. Northampton. A Room in the Castle; Scene 2. The same. A Room of State in the Palace; Scene 3. The same. Before the castle
+- [King John, Act 5](104-king-john-act-5.md): Scene 1. Northampton. A Room in the Palace; Scene 2. Near Saint Edmundsbury. The French Camp; Scene 3. The same. The Field of Battle; Scene 4. The same. Another part of the same; Scene 5. The same. The French camp; and 2 more
+- [Julius Caesar, Before the play](105-julius-caesar-before-the-play.md): People in the play
+- [Julius Caesar, Act 1](106-julius-caesar-act-1.md): Scene 1. Rome. A street; Scene 2. The same. A public place; Scene 3. The same. A street
+- [Julius Caesar, Act 2](107-julius-caesar-act-2.md): Scene 1. Rome. Brutus’ orchard; Scene 2. A room in Caesar’s palace; Scene 3. A street near the Capitol; Scene 4. Another part of the same street, before the house of Brutus
+- [Julius Caesar, Act 3](108-julius-caesar-act-3.md): Scene 1. Rome. Before the Capitol; the Senate sitting; Scene 2. The same. The Forum; Scene 3. The same. A street
+- [Julius Caesar, Act 4](109-julius-caesar-act-4.md): Scene 1. Rome. A room in Antony’s house; Scene 2. Before Brutus’ tent, in the camp near Sardis; Scene 3. Within the tent of Brutus
+- [Julius Caesar, Act 5](110-julius-caesar-act-5.md): Scene 1. The plains of Philippi; Scene 2. The same. The field of battle; Scene 3. Another part of the field; Scene 4. Another part of the field; Scene 5. Another part of the field
+- [King Lear, Before the play](111-king-lear-before-the-play.md): People in the play
+- [King Lear, Act 1 (1 of 2)](112-king-lear-act-1-1-of-2.md): Scene 1. A Room of State in King Lear’s Palace; Scene 2. A Hall in the Earl of Gloucester’s Castle; Scene 3. A Room in the Duke of Albany’s Palace; Scene 4. A Hall in Albany’s Palace
+- [King Lear, Act 1 (2 of 2)](113-king-lear-act-1-2-of-2.md): Scene 4. A Hall in Albany’s Palace; Scene 5. Court before the Duke of Albany’s Palace
+- [King Lear, Act 2](114-king-lear-act-2.md): Scene 1. A court within the Castle of the Earl of Gloucester; Scene 2. Before Gloucester’s Castle; Scene 3. The open Country; Scene 4. Before Gloucester’s Castle; Kent in the stocks
+- [King Lear, Act 3](115-king-lear-act-3.md): Scene 1. A Heath; Scene 2. Another part of the heath; Scene 3. A Room in Gloucester’s Castle; Scene 4. A part of the Heath with a Hovel; Scene 5. A Room in Gloucester’s Castle; Scene 6. A Chamber in a Farmhouse adjoining the Castle; and 1 more
+- [King Lear, Act 4](116-king-lear-act-4.md): Scene 1. The heath; Scene 2. Before the Duke of Albany’s Palace; Scene 3. The French camp near Dover; Scene 4. The French camp. A Tent; Scene 5. A Room in Gloucester’s Castle; Scene 6. The country near Dover; and 1 more
+- [King Lear, Act 5](117-king-lear-act-5.md): Scene 1. The Camp of the British Forces near Dover; Scene 2. A field between the two Camps; Scene 3. The British Camp near Dover
+- [Love’s Labour’s Lost, Before the play](118-love-s-labour-s-lost-before-the-play.md): People in the play
+- [Love’s Labour’s Lost, Act 1](119-love-s-labour-s-lost-act-1.md): Scene 1. The King of Navarre’s park; Scene 2. The park
+- [Love’s Labour’s Lost, Act 2](120-love-s-labour-s-lost-act-2.md): Scene 1. The King of Navarre’s park. A pavilion and tents at a distance
+- [Love’s Labour’s Lost, Act 3](121-love-s-labour-s-lost-act-3.md): Scene 1. The King of Navarre’s park
+- [Love’s Labour’s Lost, Act 4](122-love-s-labour-s-lost-act-4.md): Scene 1. The King of Navarre’s park; Scene 2. The same; Scene 3. The same
+- [Love’s Labour’s Lost, Act 5 (1 of 2)](123-love-s-labour-s-lost-act-5-1-of-2.md): Scene 1. The King of Navarre’s park; Scene 2. The same. Before the Princess’s pavilion
+- [Love’s Labour’s Lost, Act 5 (2 of 2)](124-love-s-labour-s-lost-act-5-2-of-2.md): Scene 2. The same. Before the Princess’s pavilion
+- [Macbeth, Before the play](125-macbeth-before-the-play.md): People in the play
+- [Macbeth, Act 1](126-macbeth-act-1.md): Scene 1. An open Place; Scene 2. A Camp near Forres; Scene 3. A heath; Scene 4. Forres. A Room in the Palace; Scene 5. Inverness. A Room in Macbeth’s Castle; Scene 6. The same. Before the Castle; Scene 7. The same. A Lobby in the Castle
+- [Macbeth, Act 2](127-macbeth-act-2.md): Scene 1. Inverness. Court within the Castle; Scene 2. The same; Scene 3. The same; Scene 4. The same. Without the Castle
+- [Macbeth, Act 3](128-macbeth-act-3.md): Scene 1. Forres. A Room in the Palace; Scene 2. The same. Another Room in the Palace; Scene 3. The same. A Park or Lawn, with a gate leading to the Palace; Scene 4. The same. A Room of state in the Palace; Scene 5. The heath; and 1 more
+- [Macbeth, Act 4](129-macbeth-act-4.md): Scene 1. A dark Cave. In the middle, a Cauldron Boiling; Scene 2. Fife. A Room in Macduff’s Castle; Scene 3. England. Before the King’s Palace
+- [Macbeth, Act 5](130-macbeth-act-5.md): Scene 1. Dunsinane. A Room in the Castle; Scene 2. The Country near Dunsinane; Scene 3. Dunsinane. A Room in the Castle; Scene 4. Country near Dunsinane: a Wood in view; Scene 5. Dunsinane. Within the castle; and 3 more
+- [Measure for Measure, Before the play](131-measure-for-measure-before-the-play.md): People in the play
+- [Measure for Measure, Act 1](132-measure-for-measure-act-1.md): Scene 1. An apartment in the Duke’s palace; Scene 2. A street; Scene 3. A monastery; Scene 4. A nunnery
+- [Measure for Measure, Act 2](133-measure-for-measure-act-2.md): Scene 1. A hall in Angelo’s house; Scene 2. Another room in the same; Scene 3. A room in a prison; Scene 4. A room in Angelo’s house
+- [Measure for Measure, Act 3](134-measure-for-measure-act-3.md): Scene 1. A room in the prison; Scene 2. The street before the prison
+- [Measure for Measure, Act 4](135-measure-for-measure-act-4.md): Scene 1. A room in Mariana’s house; Scene 2. A room in the prison; Scene 3. Another room in the same; Scene 4. A room in Angelo’s house; Scene 5. Fields without the town; Scene 6. Street near the city gate
+- [Measure for Measure, Act 5](136-measure-for-measure-act-5.md): Scene 1. A public place near the city gate
+- [The Merchant of Venice, Before the play](137-the-merchant-of-venice-before-the-play.md): People in the play
+- [The Merchant of Venice, Act 1](138-the-merchant-of-venice-act-1.md): Scene 1. Venice. A street; Scene 2. Belmont. A room in Portia’s house; Scene 3. Venice. A public place
+- [The Merchant of Venice, Act 2](139-the-merchant-of-venice-act-2.md): Scene 1. Belmont. A room in Portia’s house; Scene 2. Venice. A street; Scene 3. The same. A room in Shylock’s house; Scene 4. The same. A street; Scene 5. The same. Before Shylock’s house; Scene 6. The same; and 3 more
+- [The Merchant of Venice, Act 3](140-the-merchant-of-venice-act-3.md): Scene 1. Venice. A street; Scene 2. Belmont. A room in Portia’s house; Scene 3. Venice. A street; Scene 4. Belmont. A room in Portia’s house; Scene 5. The same. A garden
+- [The Merchant of Venice, Act 4](141-the-merchant-of-venice-act-4.md): Scene 1. Venice. A court of justice; Scene 2. The same. A street
+- [The Merchant of Venice, Act 5](142-the-merchant-of-venice-act-5.md): Scene 1. Belmont. The avenue to Portia’s house
+- [The Merry Wives of Windsor, Before the play](143-the-merry-wives-of-windsor-before-the-play.md): People in the play
+- [The Merry Wives of Windsor, Act 1](144-the-merry-wives-of-windsor-act-1.md): Scene 1. Windsor. Before Page’s house; Scene 2. The same; Scene 3. A room in the Garter Inn; Scene 4. A room in Doctor Caius’s house
+- [The Merry Wives of Windsor, Act 2](145-the-merry-wives-of-windsor-act-2.md): Scene 1. Before Page’s house; Scene 2. A room in the Garter Inn; Scene 3. A field near Windsor
+- [The Merry Wives of Windsor, Act 3](146-the-merry-wives-of-windsor-act-3.md): Scene 1. A field near Frogmore; Scene 2. A street in Windsor; Scene 3. A room in Ford’s house; Scene 4. A room in Page’s house; Scene 5. A room in the Garter Inn
+- [The Merry Wives of Windsor, Act 4](147-the-merry-wives-of-windsor-act-4.md): Scene 1. The street; Scene 2. A room in Ford’s house; Scene 3. A room in the Garter Inn; Scene 4. A room in Ford’s house; Scene 5. A room in the Garter Inn; Scene 6. Another room in the Garter Inn
+- [The Merry Wives of Windsor, Act 5](148-the-merry-wives-of-windsor-act-5.md): Scene 1. A room in the Garter Inn; Scene 2. Windsor Park; Scene 3. The street in Windsor; Scene 4. Windsor Park; Scene 5. Another part of the Park
+- [A Midsummer Night’s Dream, Before the play](149-a-midsummer-night-s-dream-before-the-play.md): People in the play
+- [A Midsummer Night’s Dream, Act 1](150-a-midsummer-night-s-dream-act-1.md): Scene 1. Athens. A room in the Palace of Theseus; Scene 2. The Same. A Room in a Cottage
+- [A Midsummer Night’s Dream, Act 2](151-a-midsummer-night-s-dream-act-2.md): Scene 1. A wood near Athens; Scene 2. Another part of the wood
+- [A Midsummer Night’s Dream, Act 3](152-a-midsummer-night-s-dream-act-3.md): Scene 1. The Wood; Scene 2. Another part of the wood
+- [A Midsummer Night’s Dream, Act 4](153-a-midsummer-night-s-dream-act-4.md): Scene 1. The Wood; Scene 2. Athens. A Room in Quince’s House
+- [A Midsummer Night’s Dream, Act 5](154-a-midsummer-night-s-dream-act-5.md): Scene 1. Athens. An Apartment in the Palace of Theseus
+- [Much Ado About Nothing, Before the play](155-much-ado-about-nothing-before-the-play.md): People in the play
+- [Much Ado About Nothing, Act 1](156-much-ado-about-nothing-act-1.md): Scene 1. Before Leonato’s House; Scene 2. A room in Leonato’s house; Scene 3. Another room in Leonato’s house
+- [Much Ado About Nothing, Act 2](157-much-ado-about-nothing-act-2.md): Scene 1. A hall in Leonato’s house; Scene 2. Another room in Leonato’s house; Scene 3. Leonato’s Garden
+- [Much Ado About Nothing, Act 3](158-much-ado-about-nothing-act-3.md): Scene 1. Leonato’s Garden; Scene 2. A Room in Leonato’s House; Scene 3. A Street; Scene 4. A Room in Leonato’s House; Scene 5. Another Room in Leonato’s House
+- [Much Ado About Nothing, Act 4](159-much-ado-about-nothing-act-4.md): Scene 1. The Inside of a Church; Scene 2. A Prison
+- [Much Ado About Nothing, Act 5](160-much-ado-about-nothing-act-5.md): Scene 1. Before Leonato’s House; Scene 2. Leonato’s Garden; Scene 3. The Inside of a Church; Scene 4. A Room in Leonato’s House
+- [Othello, Before the play](161-othello-before-the-play.md): People in the play
+- [Othello, Act 1](162-othello-act-1.md): Scene 1. Venice. A street; Scene 2. Venice. Another street; Scene 3. Venice. A council chamber
+- [Othello, Act 2](163-othello-act-2.md): Scene 1. A seaport in Cyprus. A Platform; Scene 2. A street; Scene 3. A Hall in the Castle
+- [Othello, Act 3](164-othello-act-3.md): Scene 1. Cyprus. Before the Castle; Scene 2. Cyprus. A Room in the Castle; Scene 3. Cyprus. The Garden of the Castle; Scene 4. Cyprus. Before the Castle
+- [Othello, Act 4](165-othello-act-4.md): Scene 1. Cyprus. Before the Castle; Scene 2. Cyprus. A Room in the Castle; Scene 3. Cyprus. Another Room in the Castle
+- [Othello, Act 5](166-othello-act-5.md): Scene 1. Cyprus. A Street; Scene 2. Cyprus. A Bedchamber in the castle
+- [Pericles, Before the play](167-pericles-before-the-play.md): People in the play
+- [Pericles, Act 1](168-pericles-act-1.md): Chorus; Scene 1. Antioch. A room in the palace; Scene 2. Tyre. A room in the palace; Scene 3. Tyre. An ante-chamber in the Palace; Scene 4. Tarsus. A room in the Governor’s house
+- [Pericles, Act 2](169-pericles-act-2.md): Chorus; Scene 1. Pentapolis. An open place by the seaside; Scene 2. The same. A public way, or platform leading to the lists. A pavilion by…; Scene 3. The same. A hall of state: a banquet prepared; and 2 more
+- [Pericles, Act 3](170-pericles-act-3.md): Chorus; Scene 1; Scene 2. Ephesus. A room in Cerimon’s house; Scene 3. Tarsus. A room in Cleon’s house; Scene 4. Ephesus. A room in Cerimon’s house
+- [Pericles, Act 4](171-pericles-act-4.md): Chorus; Scene 1. Tarsus. An open place near the seashore; Scene 2. Mytilene. A room in a brothel; Scene 3. Tarsus. A room in Cleon’s house; Scene 4; Scene 5. Mytilene. A street before the brothel; Scene 6. The same. A room in the brothel
+- [Pericles, Act 5](172-pericles-act-5.md): Chorus; Scene 1. On board Pericles’ ship, off Mytilene. A close pavilion on deck, with a…; Scene 2; Scene 3. The temple of Diana at Ephesus; Thaisa standing near the altar, as high…
+- [Richard II, Before the play](173-richard-ii-before-the-play.md): People in the play
+- [Richard II, Act 1](174-richard-ii-act-1.md): Scene 1. London. A Room in the palace; Scene 2. The same. A room in the Duke of Lancaster’s palace; Scene 3. Open Space, near Coventry. Lists set out, and a Throne. Heralds, &c., a…; Scene 4. London. A Room in the King’s Castle
+- [Richard II, Act 2](175-richard-ii-act-2.md): Scene 1. London. An Apartment in Ely House; Scene 2. The Same. A Room in the Castle; Scene 3. The Wolds in Gloucestershire; Scene 4. A camp in Wales
+- [Richard II, Act 3](176-richard-ii-act-3.md): Scene 1. Bristol. Bolingbroke’s camp; Scene 2. The coast of Wales. A castle in view; Scene 3. Wales. Before Flint Castle; Scene 4. Langley. The Duke of York’s garden
+- [Richard II, Act 4](177-richard-ii-act-4.md): Scene 1. Westminster Hall
+- [Richard II, Act 5](178-richard-ii-act-5.md): Scene 1. London. A street leading to the Tower; Scene 2. The same. A room in the Duke of York’s palace; Scene 3. Windsor. A room in the Castle; Scene 4. Another room in the Castle; Scene 5. Pomfret. The dungeon of the Castle; and 1 more
+- [Richard III, Before the play](179-richard-iii-before-the-play.md): People in the play
+- [Richard III, Act 1 (1 of 2)](180-richard-iii-act-1-1-of-2.md): Scene 1. London. A street; Scene 2. London. Another street; Scene 3. London. A Room in the Palace
+- [Richard III, Act 1 (2 of 2)](181-richard-iii-act-1-2-of-2.md): Scene 3. London. A Room in the Palace; Scene 4. London. A Room in the Tower
+- [Richard III, Act 2](182-richard-iii-act-2.md): Scene 1. London. A Room in the palace; Scene 2. Another Room in the palace; Scene 3. London. A street; Scene 4. London. A Room in the Palace
+- [Richard III, Act 3 (1 of 2)](183-richard-iii-act-3-1-of-2.md): Scene 1. London. A street; Scene 2. Before Lord Hastings’ house; Scene 3. Pomfret. Before the Castle; Scene 4. London. A Room in the Tower; Scene 5. London. The Tower Walls; Scene 6. London. A street; and 1 more
+- [Richard III, Act 3 (2 of 2)](184-richard-iii-act-3-2-of-2.md): Scene 7. London. Court of Baynard’s Castle
+- [Richard III, Act 4 (1 of 2)](185-richard-iii-act-4-1-of-2.md): Scene 1. London. Before the Tower; Scene 2. London. A Room of State in the Palace; Scene 3. London. Another Room in the Palace; Scene 4. London. Before the Palace
+- [Richard III, Act 4 (2 of 2)](186-richard-iii-act-4-2-of-2.md): Scene 4. London. Before the Palace; Scene 5. A Room in Lord Stanley’s house
+- [Richard III, Act 5](187-richard-iii-act-5.md): Scene 1. Salisbury. An open place; Scene 2. Plain near Tamworth; Scene 3. Bosworth Field; Scene 4. Another part of the Field; Scene 5. Another part of the Field
+- [Romeo and Juliet, Before the play](188-romeo-and-juliet-before-the-play.md): People in the play; Prologue
+- [Romeo and Juliet, Act 1](189-romeo-and-juliet-act-1.md): Scene 1. A public place; Scene 2. A Street; Scene 3. Room in Capulet’s House; Scene 4. A Street; Scene 5. A Hall in Capulet’s House
+- [Romeo and Juliet, Act 2](190-romeo-and-juliet-act-2.md): Chorus; Scene 1. An open place adjoining Capulet’s Garden; Scene 2. Capulet’s Garden; Scene 3. Friar Lawrence’s Cell; Scene 4. A Street; Scene 5. Capulet’s Garden; Scene 6. Friar Lawrence’s Cell
+- [Romeo and Juliet, Act 3 (1 of 2)](191-romeo-and-juliet-act-3-1-of-2.md): Scene 1. A public Place; Scene 2. A Room in Capulet’s House; Scene 3. Friar Lawrence’s cell; Scene 4. A Room in Capulet’s House; Scene 5. An open Gallery to Juliet’s Chamber, overlooking the Garden
+- [Romeo and Juliet, Act 3 (2 of 2)](192-romeo-and-juliet-act-3-2-of-2.md): Scene 5. An open Gallery to Juliet’s Chamber, overlooking the Garden
+- [Romeo and Juliet, Act 4](193-romeo-and-juliet-act-4.md): Scene 1. Friar Lawrence’s Cell; Scene 2. Hall in Capulet’s House; Scene 3. Juliet’s Chamber; Scene 4. Hall in Capulet’s House; Scene 5. Juliet’s Chamber; Juliet on the bed
+- [Romeo and Juliet, Act 5](194-romeo-and-juliet-act-5.md): Scene 1. Mantua. A Street; Scene 2. Friar Lawrence’s Cell; Scene 3. A churchyard; in it a Monument belonging to the Capulets
+- [The Taming of the Shrew, Before the play](195-the-taming-of-the-shrew-before-the-play.md): People in the play; Scene 1. Before an alehouse on a heath; Scene 2. A bedchamber in the Lord’s house
+- [The Taming of the Shrew, Act 1](196-the-taming-of-the-shrew-act-1.md): Scene 1. Padua. A public place; Scene 2. Padua. Before Hortensio’s house
+- [The Taming of the Shrew, Act 2](197-the-taming-of-the-shrew-act-2.md): Scene 1. Padua. A room in Baptista’s house
+- [The Taming of the Shrew, Act 3](198-the-taming-of-the-shrew-act-3.md): Scene 1. Padua. A room in Baptista’s house; Scene 2. The same. Before Baptista’s house
+- [The Taming of the Shrew, Act 4](199-the-taming-of-the-shrew-act-4.md): Scene 1. A hall in Petruchio’s country house; Scene 2. Padua. Before Baptista’s house; Scene 3. A room in Petruchio’s house; Scene 4. Padua. Before Baptista’s house; Scene 5. A public road
+- [The Taming of the Shrew, Act 5](200-the-taming-of-the-shrew-act-5.md): Scene 1. Padua. Before Lucentio’s house; Scene 2. A room in Lucentio’s house
+- [The Tempest, Before the play](201-the-tempest-before-the-play.md): People in the play
+- [The Tempest, Act 1](202-the-tempest-act-1.md): Scene 1. On a ship at sea; a tempestuous noise of thunder and lightning heard; Scene 2. The Island. Before the cell of Prospero
+- [The Tempest, Act 2](203-the-tempest-act-2.md): Scene 1. Another part of the island; Scene 2. Another part of the island
+- [The Tempest, Act 3](204-the-tempest-act-3.md): Scene 1. Before Prospero’s cell; Scene 2. Another part of the island; Scene 3. Another part of the island
+- [The Tempest, Act 4](205-the-tempest-act-4.md): Scene 1. Before Prospero’s cell
+- [The Tempest, Act 5](206-the-tempest-act-5.md): Scene 1. Before the cell of Prospero; Epilogue
+- [Timon of Athens, Before the play](207-timon-of-athens-before-the-play.md): People in the play
+- [Timon of Athens, Act 1](208-timon-of-athens-act-1.md): Scene 1. Athens. A hall in Timon’s house; Scene 2. The Same. A room of state in Timon’s house
+- [Timon of Athens, Act 2](209-timon-of-athens-act-2.md): Scene 1. Athens. A room in a senator’s house; Scene 2. The same. A hall in Timon’s house
+- [Timon of Athens, Act 3](210-timon-of-athens-act-3.md): Scene 1. Athens. A room in Lucullus’ house; Scene 2. A public place; Scene 3. The same. A room in Sempronius’ house; Scene 4. A hall in Timon’s house; Scene 5. The same. The senate house; Scene 6. A room of state in Timon’s house
+- [Timon of Athens, Act 4](211-timon-of-athens-act-4.md): Scene 1. Without the walls of Athens; Scene 2. Athens. A room in Timon’s house; Scene 3. Woods and caves near the sea-shore
+- [Timon of Athens, Act 5](212-timon-of-athens-act-5.md): Scene 1. The woods. Before Timon’s cave; Scene 2. The same; Scene 3. Before the walls of Athens; Scene 4. The woods. Timon’s cave, and a rude tomb seen; Scene 5. Before the walls of Athens
+- [Titus Andronicus, Before the play](213-titus-andronicus-before-the-play.md): People in the play
+- [Titus Andronicus, Act 1](214-titus-andronicus-act-1.md): Scene 1. Rome. Before the Capitol
+- [Titus Andronicus, Act 2](215-titus-andronicus-act-2.md): Scene 1. Rome. Before the palace; Scene 2. A Forest near Rome; a Lodge seen at a distance. Horns and cry of hounds…; Scene 3. A lonely part of the Forest; Scene 4. Another part of the Forest
+- [Titus Andronicus, Act 3](216-titus-andronicus-act-3.md): Scene 1. Rome. A street; Scene 2. Rome. A Room in Titus’s House. A banquet set out
+- [Titus Andronicus, Act 4](217-titus-andronicus-act-4.md): Scene 1. Rome. Before Titus’s House; Scene 2. Rome. A Room in the Palace; Scene 3. Rome. A public Place; Scene 4. Rome. Before the Palace
+- [Titus Andronicus, Act 5](218-titus-andronicus-act-5.md): Scene 1. Plains near Rome; Scene 2. Rome. Before Titus’s House; Scene 3. Rome. A Pavilion in Titus’s Gardens, with tables, &c
+- [Troilus and Cressida, Before the play](219-troilus-and-cressida-before-the-play.md): People in the play; Prologue
+- [Troilus and Cressida, Act 1 (1 of 2)](220-troilus-and-cressida-act-1-1-of-2.md): Scene 1. Troy. Before Priam’s palace; Scene 2. Troy. A street; Scene 3. The Grecian camp. Before Agamemnon’s tent
+- [Troilus and Cressida, Act 1 (2 of 2)](221-troilus-and-cressida-act-1-2-of-2.md): Scene 3. The Grecian camp. Before Agamemnon’s tent
+- [Troilus and Cressida, Act 2](222-troilus-and-cressida-act-2.md): Scene 1. The Grecian camp; Scene 2. Troy. Priam’s palace; Scene 3. The Grecian camp. Before the tent of Achilles
+- [Troilus and Cressida, Act 3](223-troilus-and-cressida-act-3.md): Scene 1. Troy. Priam’s palace; Scene 2. Troy. Pandarus’ orchard; Scene 3. The Greek camp
+- [Troilus and Cressida, Act 4](224-troilus-and-cressida-act-4.md): Scene 1. Troy. A street; Scene 2. Troy. The court of Pandarus’ house; Scene 3. Troy. A street before Pandarus’ house; Scene 4. Troy. Pandarus’ house; Scene 5. The Grecian camp. Lists set out
+- [Troilus and Cressida, Act 5](225-troilus-and-cressida-act-5.md): Scene 1. The Grecian camp. Before the tent of Achilles; Scene 2. The Grecian camp. Before Calchas’ tent; Scene 3. Troy. Before Priam’s palace; Scene 4. The plain between Troy and the Grecian camp; Scene 5. Another part of the plain; and 5 more
+- [Twelfth Night, Before the play](226-twelfth-night-before-the-play.md): People in the play
+- [Twelfth Night, Act 1](227-twelfth-night-act-1.md): Scene 1. An Apartment in the Duke’s Palace; Scene 2. The sea-coast; Scene 3. A Room in Olivia’s House; Scene 4. A Room in the Duke’s Palace; Scene 5. A Room in Olivia’s House
+- [Twelfth Night, Act 2](228-twelfth-night-act-2.md): Scene 1. The sea-coast; Scene 2. A street; Scene 3. A Room in Olivia’s House; Scene 4. A Room in the Duke’s Palace; Scene 5. Olivia’s garden
+- [Twelfth Night, Act 3](229-twelfth-night-act-3.md): Scene 1. Olivia’s garden; Scene 2. A Room in Olivia’s House; Scene 3. A street; Scene 4. Olivia’s garden
+- [Twelfth Night, Act 4](230-twelfth-night-act-4.md): Scene 1. The Street before Olivia’s House; Scene 2. A Room in Olivia’s House; Scene 3. Olivia’s Garden
+- [Twelfth Night, Act 5](231-twelfth-night-act-5.md): Scene 1. The Street before Olivia’s House
+- [The Two Gentlemen of Verona, Before the play](232-the-two-gentlemen-of-verona-before-the-play.md): People in the play
+- [The Two Gentlemen of Verona, Act 1](233-the-two-gentlemen-of-verona-act-1.md): Scene 1. Verona. An open place; Scene 2. The same. The garden of Julia’s house; Scene 3. The same. A room in Antonio’s house
+- [The Two Gentlemen of Verona, Act 2](234-the-two-gentlemen-of-verona-act-2.md): Scene 1. Milan. A room in the Duke’s palace; Scene 2. Verona. A room in Julia’s house; Scene 3. The same. A street; Scene 4. Milan. A room in the Duke’s palace; Scene 5. The same. A street; Scene 6. The same. The Duke’s palace; and 1 more
+- [The Two Gentlemen of Verona, Act 3](235-the-two-gentlemen-of-verona-act-3.md): Scene 1. Milan. An anteroom in the Duke’s palace; Scene 2. The same. A room in the Duke’s palace
+- [The Two Gentlemen of Verona, Act 4](236-the-two-gentlemen-of-verona-act-4.md): Scene 1. A forest between Milan and Verona; Scene 2. Milan. The court of the Duke’s palace; Scene 3. The same; Scene 4. The same
+- [The Two Gentlemen of Verona, Act 5](237-the-two-gentlemen-of-verona-act-5.md): Scene 1. Milan. An abbey; Scene 2. The same. A room in the Duke’s palace; Scene 3. Frontiers of Mantua. The forest; Scene 4. Another part of the forest
+- [The Two Noble Kinsmen, Before the play](238-the-two-noble-kinsmen-before-the-play.md): People in the play; Prologue
+- [The Two Noble Kinsmen, Act 1](239-the-two-noble-kinsmen-act-1.md): Scene 1. Athens. Before a temple; Scene 2. Thebes. The Court of the Palace; Scene 3. Before the gates of Athens; Scene 4. A field before Thebes; Scene 5. Another part of the same, more remote from Thebes
+- [The Two Noble Kinsmen, Act 2](240-the-two-noble-kinsmen-act-2.md): Scene 1. Athens. A garden, with a castle in the background; Scene 2. The prison; Scene 3. The country near Athens; Scene 4. Athens. A room in the prison; Scene 5. An open place in Athens; Scene 6. Athens. Before the prison
+- [The Two Noble Kinsmen, Act 3 (1 of 2)](241-the-two-noble-kinsmen-act-3-1-of-2.md): Scene 1. A forest near Athens; Scene 2. Another Part of the forest; Scene 3. The same part of the forest as in scene I; Scene 4. Another part of the forest; Scene 5. Another part of the forest; and 1 more
+- [The Two Noble Kinsmen, Act 3 (2 of 2)](242-the-two-noble-kinsmen-act-3-2-of-2.md): Scene 6. The same part of the forest as in scene III
+- [The Two Noble Kinsmen, Act 4](243-the-two-noble-kinsmen-act-4.md): Scene 1. Athens. A room in the prison; Scene 2. A Room in the Palace; Scene 3. A room in the prison
+- [The Two Noble Kinsmen, Act 5](244-the-two-noble-kinsmen-act-5.md): Scene 1. Athens. Before the Temples of Mars, Venus, and Diana; Scene 2. Athens. A Room in the Prison; Scene 3. A part of the Forest near Athens, and near the Place appointed for the…; Scene 4. The same; a Block prepared; Epilogue
+- [The Winter’s Tale, Before the play](245-the-winter-s-tale-before-the-play.md): People in the play
+- [The Winter’s Tale, Act 1](246-the-winter-s-tale-act-1.md): Scene 1. Sicilia. An Antechamber in Leontes’ Palace; Scene 2. The same. A Room of State in the Palace
+- [The Winter’s Tale, Act 2](247-the-winter-s-tale-act-2.md): Scene 1. Sicilia. A Room in the Palace; Scene 2. The same. The outer Room of a Prison; Scene 3. The same. A Room in the Palace
+- [The Winter’s Tale, Act 3](248-the-winter-s-tale-act-3.md): Scene 1. Sicilia. A Street in some Town; Scene 2. The same. A Court of Justice; Scene 3. Bohemia. A desert Country near the Sea
+- [The Winter’s Tale, Act 4 (1 of 2)](249-the-winter-s-tale-act-4-1-of-2.md): Scene 1; Scene 2. Bohemia. A Room in the palace of Polixenes; Scene 3. The same. A Road near the Shepherd’s cottage; Scene 4. The same. A Shepherd’s Cottage
+- [The Winter’s Tale, Act 4 (2 of 2)](250-the-winter-s-tale-act-4-2-of-2.md): Scene 4. The same. A Shepherd’s Cottage
+- [The Winter’s Tale, Act 5](251-the-winter-s-tale-act-5.md): Scene 1. Sicilia. A Room in the palace of Leontes; Scene 2. The same. Before the Palace; Scene 3. The same. A Room in Paulina’s house

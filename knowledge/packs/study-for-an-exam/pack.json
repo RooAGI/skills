@@ -1,0 +1,28 @@
+{
+  "format": "membrick-pack/1",
+  "name": "study-for-an-exam",
+  "description": "Plan, practise and really understand. 11 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/study-for-an-exam/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 11,
+  "sequence": [
+    "study-for-an-exam:deepread",
+    "study-for-an-exam:make-an-exam-study-plan",
+    "study-for-an-exam:study-from-your-notes-the-night-before",
+    "study-for-an-exam:turn-messy-notes-into-good-study-notes",
+    "study-for-an-exam:make-flashcards-that-work",
+    "study-for-an-exam:test-your-understanding-with-questions",
+    "study-for-an-exam:learn-a-hard-topic-step-by-step",
+    "study-for-an-exam:explain-something-in-simple-words",
+    "study-for-an-exam:check-that-you-can-explain-it-yourself",
+    "study-for-an-exam:mark-a-practice-exam",
+    "study-for-an-exam:get-feedback-on-your-essay"
+  ],
+  "tags": [
+    "skills",
+    "study-for-an-exam"
+  ]
+}

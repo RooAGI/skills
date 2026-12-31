@@ -1,0 +1,281 @@
+{
+ "name": "Grow your career",
+ "about": "Raises, promotions, new directions and layoffs",
+ "topic": "Jobs",
+ "lists": [],
+ "ask": "How do I ask for a raise?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "ask-for-a-raise",
+   "name": "Ask for a raise",
+   "when": "You want more pay in your current job.",
+   "asks": [
+    "How do I ask for a raise? I think I deserve more.",
+    "Prepare me to negotiate a pay increase.",
+    "Help me build a case for a raise and what to say.",
+    "I want to ask for more money — what number and when?",
+    "My manager said 'no budget' last time. How do I approach it now?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/ask-for-a-raise",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "negotiate-a-job-offer",
+   "name": "Negotiate a job offer",
+   "when": "You have a new job offer and want a better salary, bonus or start date.",
+   "project": "Paramchoudhary/ResumeSkills",
+   "author": "Paramchoudhary",
+   "license": "MIT",
+   "url": "https://github.com/Paramchoudhary/ResumeSkills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/salary-negotiation-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "keep-a-list-of-your-wins",
+   "name": "Keep a list of your wins",
+   "when": "You want to write down what you achieved at work, so you have it ready for a review or promotion.",
+   "asks": [
+    "Update a brag doc.",
+    "Log a win.",
+    "Track accomplishments.",
+    "Prep evidence for a review/promotion."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/brag-doc",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-your-self-review",
+   "name": "Write your self-review",
+   "when": "You must write a self-assessment for your yearly performance review.",
+   "asks": [
+    "Write my self-review.",
+    "Write my self-assessment for this cycle.",
+    "Help me write my self-evaluation.",
+    "Turn my year into a performance self-review."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/self-review",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "see-what-the-next-level-needs",
+   "name": "See what the next level needs",
+   "when": "You want to know what to work on to move up.",
+   "asks": [
+    "Map a career ladder.",
+    "Find the gap to the next level.",
+    "Build a development/growth plan.",
+    "Figure out what to work on to get promoted."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/career-ladder-map",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-the-case-for-a-promotion",
+   "name": "Make the case for a promotion",
+   "when": "You want to be promoted and need to show you already work at the next level.",
+   "asks": [
+    "Write a promo packet/case.",
+    "Prepare for a promotion committee.",
+    "Make the case for a level-up."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/promotion-packet",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "change-careers",
+   "name": "Change careers",
+   "when": "You want a new kind of work without starting from zero or losing your income.",
+   "asks": [
+    "I want to change careers from teaching to UX — help me plan it.",
+    "How do I pivot into tech without starting completely over?",
+    "I'm burnt out in my field and want something new but don't know how.",
+    "What's a realistic path to switch careers without going broke?",
+    "How do I make my background make sense for a new industry?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/career-pivot-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "meet-people-without-working-the-room",
+   "name": "Meet people without working the room",
+   "when": "Networking drains you and you want a way that suits an introvert.",
+   "asks": [
+    "How do I network as an introvert? Working a room exhausts me.",
+    "Networking drains me — is there a way that fits me?",
+    "Help me make connections without the small-talk gauntlet.",
+    "I have a big conference coming up and I dread it. Plan it for me.",
+    "Introvert-friendly way to build professional connections."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/networking-for-introverts",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "your-first-90-days-as-a-manager",
+   "name": "Your first 90 days as a manager",
+   "when": "You just became a manager or took over a team.",
+   "asks": [
+    "I just became a manager what do I do.",
+    "Plan my first 90 days as a manager.",
+    "Taking over an existing team."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/manager-first-90-days",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-resignation-letter",
+   "name": "Write a resignation letter",
+   "when": "You want to quit your job politely.",
+   "asks": [
+    "Write my resignation letter.",
+    "How do I resign professionally?",
+    "What do I say when I quit?",
+    "Review my resignation email."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/resignation-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "should-you-take-the-counteroffer",
+   "name": "Should you take the counteroffer?",
+   "when": "You resigned and your employer offered you more to stay.",
+   "asks": [
+    "My company countered my resignation.",
+    "Should I accept a counteroffer?",
+    "Decode this retention offer."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/counteroffer-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "hand-over-your-work-before-you-leave",
+   "name": "Hand over your work before you leave",
+   "when": "You are in your notice period and must pass your work on.",
+   "asks": [
+    "I just resigned how do I hand off my work.",
+    "Write my transition document.",
+    "Plan my last two weeks.",
+    "What do I do before I leave my job?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/last-two-weeks-handoff",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "what-to-do-after-a-layoff",
+   "name": "What to do after a layoff",
+   "when": "You were laid off and need a money plan for the first days.",
+   "asks": [
+    "I just got laid off what do I do about money.",
+    "Build my layoff budget.",
+    "How long can I last?",
+    "What needs to happen this week?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/layoff-financial-triage",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-reference-letter",
+   "name": "Write a reference letter",
+   "when": "Someone asked you to recommend them for a job, school or home.",
+   "asks": [
+    "Write a reference letter.",
+    "Write a letter of recommendation.",
+    "Write a character reference.",
+    "Recommend someone for a job."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/reference-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "How do I ask for a raise?",
+   "ask-for-a-raise"
+  ],
+  [
+   "They offered me 80k. How do I ask for more?",
+   "negotiate-a-job-offer"
+  ],
+  [
+   "Help me write my self-assessment",
+   "write-your-self-review"
+  ],
+  [
+   "I want to be promoted this year",
+   [
+    "make-the-case-for-a-promotion",
+    "see-what-the-next-level-needs"
+   ]
+  ],
+  [
+   "I want to switch from teaching to design",
+   "change-careers"
+  ],
+  [
+   "I just became a manager",
+   "your-first-90-days-as-a-manager"
+  ],
+  [
+   "Write my resignation letter",
+   "write-a-resignation-letter"
+  ],
+  [
+   "My boss offered me more money to stay after I quit",
+   "should-you-take-the-counteroffer"
+  ],
+  [
+   "I got laid off today",
+   "what-to-do-after-a-layoff"
+  ],
+  [
+   "Write a recommendation letter for my former colleague",
+   "write-a-reference-letter"
+  ],
+  [
+   "Networking events exhaust me",
+   "meet-people-without-working-the-room"
+  ],
+  [
+   "Write a handover document for my replacement",
+   "hand-over-your-work-before-you-leave"
+  ]
+ ]
+}

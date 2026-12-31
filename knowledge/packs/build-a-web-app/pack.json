@@ -1,0 +1,28 @@
+{
+  "format": "membrick-pack/1",
+  "name": "build-a-web-app",
+  "description": "Pages, APIs and data. 11 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/build-a-web-app/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 11,
+  "sequence": [
+    "build-a-web-app:draw-how-the-system-fits-together",
+    "build-a-web-app:keep-business-rules-apart-from-the-framework",
+    "build-a-web-app:decide-if-you-need-a-database",
+    "build-a-web-app:design-the-database-tables",
+    "build-a-web-app:speed-up-a-slow-sql-query",
+    "build-a-web-app:design-an-api",
+    "build-a-web-app:build-a-page-with-loading-empty-and-error-states",
+    "build-a-web-app:write-react-code",
+    "build-a-web-app:make-reusable-components",
+    "build-a-web-app:set-up-tailwind-with-your-own-colours",
+    "build-a-web-app:make-a-slow-page-fast"
+  ],
+  "tags": [
+    "skills",
+    "build-a-web-app"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "make-music",
+  "description": "Songs, albums, sets and release. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/make-music/",
+  "license": "CC BY 4.0 AND CC0 AND MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "make-music:write-a-song",
+    "make-music:polish-your-song-lyrics",
+    "make-music:plan-an-album",
+    "make-music:release-a-song-or-ep",
+    "make-music:make-a-press-kit-for-your-band",
+    "make-music:agree-how-your-band-splits-money-and-songs",
+    "make-music:plan-a-dj-set",
+    "make-music:fix-a-dj-transition",
+    "make-music:turn-a-recorded-mix-into-practice",
+    "make-music:find-new-tracks-for-your-dj-sets",
+    "make-music:clean-up-your-dj-music-library",
+    "make-music:pick-a-karaoke-song"
+  ],
+  "tags": [
+    "skills",
+    "make-music"
+  ]
+}

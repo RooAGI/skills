@@ -1,0 +1,25 @@
+{
+  "format": "membrick-pack/1",
+  "name": "get-fit-and-build-habits",
+  "description": "Exercise, sleep and routines that last. 8 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/get-fit-and-build-habits/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 8,
+  "sequence": [
+    "get-fit-and-build-habits:start-running",
+    "get-fit-and-build-habits:work-out-at-home",
+    "get-fit-and-build-habits:stretch-what-feels-tight",
+    "get-fit-and-build-habits:sleep-better",
+    "get-fit-and-build-habits:build-a-habit-that-lasts",
+    "get-fit-and-build-habits:spend-less-time-on-your-phone",
+    "get-fit-and-build-habits:start-a-journal",
+    "get-fit-and-build-habits:recover-from-burnout"
+  ],
+  "tags": [
+    "skills",
+    "get-fit-and-build-habits"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "format": "membrick-pack/1",
+  "name": "research-any-topic",
+  "description": "Find, check and sum up sources. 9 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/research-any-topic/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 9,
+  "sequence": [
+    "research-any-topic:meta-research",
+    "research-any-topic:research-a-question-from-your-desk",
+    "research-any-topic:compare-sources-that-disagree",
+    "research-any-topic:judge-how-strong-the-evidence-is",
+    "research-any-topic:check-the-facts-in-a-text",
+    "research-any-topic:cite-your-sources-and-references",
+    "research-any-topic:prepare-to-interview-an-expert",
+    "research-any-topic:ask-the-government-for-records",
+    "research-any-topic:keep-your-source-anonymous"
+  ],
+  "tags": [
+    "skills",
+    "research-any-topic"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+ "name": "Help your child at school",
+ "about": "School choice, meetings, homework and online safety",
+ "topic": "Everyday life",
+ "lists": [
+  "family-home"
+ ],
+ "ask": "How do I prepare for a parent-teacher meeting?",
+ "version": "1.0.0",
+ "care": "This involves children. Keep their names and private details out of the chat where you can, and check anything important with the school or a professional.",
+ "skills": [
+  {
+   "id": "prepare-for-a-parent-teacher-meeting",
+   "name": "Prepare for a parent-teacher meeting",
+   "when": "You have a short meeting with your child's teacher and want to use it well.",
+   "asks": [
+    "Prepare me for the parent teacher conference.",
+    "What should I ask my kid's teacher?",
+    "How do I raise a concern without making it adversarial?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/parent-teacher-conference-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "choose-a-school",
+   "name": "Choose a school",
+   "when": "You are comparing schools for your child.",
+   "asks": [
+    "How do I choose the right school for my daughter?",
+    "Compare these two schools for my son who's quite shy.",
+    "Is the top-ranked school actually the best choice for my kid?",
+    "What should I ask when I visit a school?",
+    "Help me decide between a big school and a small one for my child."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/school-choice-decision",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "choose-childcare",
+   "name": "Choose childcare",
+   "when": "You are choosing between a nursery, daycare, nanny, childminder or family.",
+   "asks": [
+    "Nursery or a nanny — which is right for us?",
+    "Help me compare childcare options for our 1-year-old.",
+    "What should I ask when visiting a daycare?",
+    "How do I choose childcare on a tight budget?",
+    "We need part-time care with backup for sick days — what fits?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/childcare-comparison",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "appeal-a-school-place",
+   "name": "Appeal a school place",
+   "when": "Your child did not get into the school you wanted and you want to appeal.",
+   "asks": [
+    "Prepare a school appeal.",
+    "We did not get our school place.",
+    "Rehearse the appeal hearing.",
+    "What does the panel ask?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/the-school-appeal",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-support-for-special-needs-iep-or-504",
+   "name": "Get support for special needs (IEP or 504)",
+   "when": "Your child needs extra support at school and you have an IEP or 504 meeting.",
+   "asks": [
+    "Prepare me for my child's IEP meeting.",
+    "What's the difference between an IEP and a 504?",
+    "How do I disagree with the school's plan?",
+    "Make sure the accommodations actually happen."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/iep-504-meeting-kit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "start-school-in-a-new-country",
+   "name": "Start school in a new country",
+   "when": "You moved to a new country and need to enroll your child in school.",
+   "asks": [
+    "We just moved to Germany, how do I get my 9 year old into school?",
+    "The school wants a birth certificate we lost in the move",
+    "My daughter doesn't speak English yet, will they put her in a lower year?",
+    "Which office do I contact to find a school place for my son?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/newcomer-school-enrolment",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "keep-your-child-safe-online",
+   "name": "Keep your child safe online",
+   "when": "You want rules and settings for your child's phone, tablet, games or social media.",
+   "asks": [
+    "How do I keep my 9-year-old safe online?",
+    "Set up parental controls and rules for my kids' tablets.",
+    "My teenager's on social media — what should our agreement be?",
+    "What are the warning signs my child is being bullied or groomed online?",
+    "Screen-time and online rules that won't start a war with my kid."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/kids-online-safety-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-to-your-co-parent",
+   "name": "Write to your co-parent",
+   "when": "You need a calm message to your ex about the children.",
+   "asks": [
+    "Help me reply to my ex about swapping this weekend without it turning into a fight.",
+    "Write a calm message asking my co-parent to split a school expense.",
+    "My ex sent a nasty text about pickup — help me respond neutrally.",
+    "How do I tell my co-parent no to a schedule change, politely but firmly?",
+    "Rewrite this message so it's child-focused and not combative."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/co-parenting-messages",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "How do I prepare for a parent-teacher meeting?",
+   "prepare-for-a-parent-teacher-meeting"
+  ],
+  [
+   "Which of these two schools is better for my shy son?",
+   "choose-a-school"
+  ],
+  [
+   "Nursery or nanny?",
+   "choose-childcare"
+  ],
+  [
+   "We did not get the school place we wanted",
+   "appeal-a-school-place"
+  ],
+  [
+   "What is the difference between an IEP and a 504 plan?",
+   "get-support-for-special-needs-iep-or-504"
+  ],
+  [
+   "We just moved here. How do I enroll my child in school?",
+   "start-school-in-a-new-country"
+  ],
+  [
+   "Set up parental controls on my daughter's tablet",
+   "keep-your-child-safe-online"
+  ],
+  [
+   "Help me answer my ex about swapping weekends",
+   "write-to-your-co-parent"
+  ],
+  [
+   "What should I ask my child's teacher?",
+   "prepare-for-a-parent-teacher-meeting"
+  ],
+  [
+   "My child does not speak the language yet",
+   "start-school-in-a-new-country"
+  ]
+ ]
+}

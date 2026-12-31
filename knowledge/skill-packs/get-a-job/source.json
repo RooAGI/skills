@@ -1,0 +1,199 @@
+{
+ "name": "Get a job",
+ "about": "Resumes, cover letters, applications and interviews",
+ "topic": "Jobs",
+ "lists": [
+  "resumes",
+  "interviews",
+  "job-search"
+ ],
+ "ask": "Fit my resume to this job ad",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "is-this-job-right-for-me",
+   "name": "Is this job right for me?",
+   "when": "You found a job ad and want to know how well you match it and whether to apply.",
+   "project": "Paramchoudhary/ResumeSkills",
+   "author": "Paramchoudhary",
+   "license": "MIT",
+   "url": "https://github.com/Paramchoudhary/ResumeSkills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/job-description-analyzer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "fit-your-resume-to-a-job-ad",
+   "name": "Fit your resume to a job ad",
+   "when": "You want to change your resume (CV) for one specific job, without lying.",
+   "project": "Paramchoudhary/ResumeSkills",
+   "author": "Paramchoudhary",
+   "license": "MIT",
+   "url": "https://github.com/Paramchoudhary/ResumeSkills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/resume-tailor",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-stronger-resume-lines",
+   "name": "Write stronger resume lines",
+   "when": "You want to improve the bullet points on your resume (CV) and show results.",
+   "project": "Paramchoudhary/ResumeSkills",
+   "author": "Paramchoudhary",
+   "license": "MIT",
+   "url": "https://github.com/Paramchoudhary/ResumeSkills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/resume-bullet-writer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-that-your-resume-is-honest",
+   "name": "Check that your resume is honest",
+   "when": "You want to know which claims on your resume (CV) would not survive an interview or a background check.",
+   "asks": [
+    "Check my CV holds up before I send it.",
+    "Is it OK to say I led this project? I was second in charge.",
+    "Which lines on my CV would an interviewer challenge?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/cv-honesty-check",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "resume-for-a-career-change",
+   "name": "Resume for a career change",
+   "when": "You are moving into a new field and your old job titles do not match the jobs you want.",
+   "asks": [
+    "I'm a teacher moving into product management. Write my CV.",
+    "My job titles don't match the jobs I want. How do I present myself?",
+    "Help me write a CV for a career change into data analysis."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/career-changer-cv",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "resume-after-a-career-break",
+   "name": "Resume after a career break",
+   "when": "You need to explain a gap on your resume (CV) after caring, illness, parenting, travel or losing a job.",
+   "asks": [
+    "I took two years off to care for my mother. How do I show that on my CV?",
+    "Help me write my CV after maternity leave.",
+    "My CV has a gap since my redundancy. What do I say?",
+    "Write my CV for a returnship programme."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/returner-cv",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-cover-letter",
+   "name": "Write a cover letter",
+   "when": "You need a cover letter for a job application.",
+   "project": "Paramchoudhary/ResumeSkills",
+   "author": "Paramchoudhary",
+   "license": "MIT",
+   "url": "https://github.com/Paramchoudhary/ResumeSkills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/cover-letter-generator",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "improve-your-linkedin-profile",
+   "name": "Improve your LinkedIn profile",
+   "when": "You want your LinkedIn profile, headline or About section reviewed and rewritten.",
+   "project": "sergebulaev/linkedin-skills",
+   "author": "sergebulaev",
+   "license": "MIT",
+   "url": "https://github.com/sergebulaev/linkedin-skills/tree/690673a8f3a35af334ce5b816dce40d533bad9fe/skills/linkedin-profile-optimizer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "prepare-for-a-job-interview",
+   "name": "Prepare for a job interview",
+   "when": "You have a job interview soon and want to know what they will ask and how to answer.",
+   "asks": [
+    "Prep for an interview.",
+    "Prepare answers for a role.",
+    "Practice for a specific company's interview.",
+    "Get ready for a behavioural/case/PM round."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/interview-prep",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "ask-someone-about-their-job",
+   "name": "Ask someone about their job",
+   "when": "You want to talk to someone about their career or field, and need a message and good questions.",
+   "asks": [
+    "Help me prep for an informational interview with someone in product management.",
+    "What should I ask someone whose career I want to learn about?",
+    "How do I reach out for a coffee chat without it being weird?",
+    "I have a call with someone at a company I'm interested in — what do I ask?",
+    "Questions for an informational interview to help me break into a field."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/informational-interview-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "compare-job-offers",
+   "name": "Compare job offers",
+   "when": "You have two or more job offers and must choose one.",
+   "project": "Paramchoudhary/ResumeSkills",
+   "author": "Paramchoudhary",
+   "license": "MIT",
+   "url": "https://github.com/Paramchoudhary/ResumeSkills/tree/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/offer-comparison-analyzer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Fit my resume to this job ad",
+   "fit-your-resume-to-a-job-ad"
+  ],
+  [
+   "Should I apply for this job?",
+   "is-this-job-right-for-me"
+  ],
+  [
+   "Make my resume bullet points better",
+   "write-stronger-resume-lines"
+  ],
+  [
+   "Write a cover letter",
+   "write-a-cover-letter"
+  ],
+  [
+   "How do I explain a gap on my CV?",
+   "resume-after-a-career-break"
+  ],
+  [
+   "I am a teacher and want to move into a new field. Help with my resume",
+   "resume-for-a-career-change"
+  ],
+  [
+   "Will my CV hold up in a background check?",
+   "check-that-your-resume-is-honest"
+  ],
+  [
+   "Review my LinkedIn profile",
+   "improve-your-linkedin-profile"
+  ],
+  [
+   "I have an interview next week. What will they ask?",
+   "prepare-for-a-job-interview"
+  ],
+  [
+   "I have two job offers. Which should I take?",
+   "compare-job-offers"
+  ],
+  [
+   "How do I ask someone for a coffee chat about their career?",
+   "ask-someone-about-their-job"
+  ]
+ ]
+}

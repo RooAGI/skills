@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "write-a-paper-or-thesis",
+  "description": "Read research, plan, write and answer reviewers. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/write-a-paper-or-thesis/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "write-a-paper-or-thesis:outline-your-thesis",
+    "write-a-paper-or-thesis:plan-one-thesis-chapter",
+    "write-a-paper-or-thesis:write-a-literature-review",
+    "write-a-paper-or-thesis:write-a-research-plan",
+    "write-a-paper-or-thesis:design-an-experiment",
+    "write-a-paper-or-thesis:get-your-paper-reviewed-before-you-submit",
+    "write-a-paper-or-thesis:answer-the-reviewers-of-your-paper",
+    "write-a-paper-or-thesis:update-your-supervisor",
+    "write-a-paper-or-thesis:prepare-for-your-viva",
+    "write-a-paper-or-thesis:practice-your-thesis-defense",
+    "write-a-paper-or-thesis:propose-a-talk-for-a-conference",
+    "write-a-paper-or-thesis:write-a-scholarship-essay"
+  ],
+  "tags": [
+    "skills",
+    "write-a-paper-or-thesis"
+  ]
+}

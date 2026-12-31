@@ -1,0 +1,164 @@
+{
+ "name": "Run ads that work",
+ "about": "Plan, write, test and check ads",
+ "topic": "Marketing",
+ "lists": [
+  "ads"
+ ],
+ "ask": "Why are my ads so expensive?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "decide-how-much-to-spend-on-ads",
+   "name": "Decide how much to spend on ads",
+   "when": "You want an ad budget that makes sense: what a new customer may cost and where to spend it.",
+   "asks": [
+    "Plan paid media.",
+    "Allocate an ad budget across channels.",
+    "Set CAC/LTV targets.",
+    "Structure a creative-testing program."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/paid-acquisition-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-campaign-brief",
+   "name": "Write a campaign brief",
+   "when": "Everyone on the campaign has a different idea of the goal, and you need one page they all follow.",
+   "project": "Ootto-AI/claude-content-skills",
+   "author": "Ootto-AI",
+   "license": "MIT",
+   "url": "https://github.com/Ootto-AI/claude-content-skills/tree/b0331c0ca52afe040176bc635e94e8665a50751a/skills/campaign-brief",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-a-facebook-instagram-or-linkedin-campaign",
+   "name": "Plan a Facebook, Instagram or LinkedIn campaign",
+   "when": "You want a full social ad campaign: audiences, ads, budget and what to measure.",
+   "asks": [
+    "Build Meta ad copy for our lead generation campaign"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/social-ad-campaign",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "set-up-and-fix-an-ad-account",
+   "name": "Set up and fix an ad account",
+   "when": "Your ads get more expensive every week or bring nothing, and you want to find out where it goes wrong.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/demand-generation/skills/paid-advertising",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-the-ad-text",
+   "name": "Write the ad text",
+   "when": "You need headlines and text for Google, Facebook, Instagram or LinkedIn ads, in versions you can test.",
+   "asks": [
+    "Write ad copy for our launch.",
+    "Give me five Google ad headlines to test.",
+    "Write LinkedIn and Instagram ads for this offer.",
+    "Draft paid social copy with different angles."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/ad-copy",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-ad-pictures-and-videos-that-get-clicks",
+   "name": "Make ad pictures and videos that get clicks",
+   "when": "You need ideas for ad images and videos, and a way to test them and replace tired ones.",
+   "project": "rampstackco/claude-skills",
+   "author": "rampstackco",
+   "license": "MIT",
+   "url": "https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/ads-creative-development",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "study-your-competitors-ads",
+   "name": "Study your competitors’ ads",
+   "when": "You want to see which ads competitors run and what you can learn from them.",
+   "project": "ScrapeCreators/social-media-research-skills",
+   "author": "ScrapeCreators",
+   "license": "MIT",
+   "url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/20905eda7cf7f77c806479e74f0cc7f98be41258/skills/ad-library-teardown",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "turn-a-good-post-into-an-ad",
+   "name": "Turn a good post into an ad",
+   "when": "A normal post did well and you want to put money behind it.",
+   "project": "Ootto-AI/claude-content-skills",
+   "author": "Ootto-AI",
+   "license": "MIT",
+   "url": "https://github.com/Ootto-AI/claude-content-skills/tree/b0331c0ca52afe040176bc635e94e8665a50751a/skills/paid-social-brief",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "work-with-an-influencer",
+   "name": "Work with an influencer",
+   "when": "You pay a creator to talk about your product and need a clear brief.",
+   "asks": [
+    "Write an influencer brief for our product launch",
+    "Draft a brief for a TikTok influencer collab",
+    "What should I include in an influencer campaign brief?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/influencer-brief",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "What can we afford to pay for a new customer?",
+   "decide-how-much-to-spend-on-ads"
+  ],
+  [
+   "Everyone on the campaign has a different idea of the goal",
+   "write-a-campaign-brief"
+  ],
+  [
+   "Plan a Facebook and Instagram campaign with 5000 euros",
+   "plan-a-facebook-instagram-or-linkedin-campaign"
+  ],
+  [
+   "Our ads get more expensive every week",
+   "set-up-and-fix-an-ad-account"
+  ],
+  [
+   "Write five Google ad headlines",
+   "write-the-ad-text"
+  ],
+  [
+   "Ideas for a video ad that gets clicks",
+   "make-ad-pictures-and-videos-that-get-clicks"
+  ],
+  [
+   "What ads are our competitors running?",
+   "study-your-competitors-ads"
+  ],
+  [
+   "Should we put money behind this post?",
+   "turn-a-good-post-into-an-ad"
+  ],
+  [
+   "Brief an influencer for our product",
+   "work-with-an-influencer"
+  ],
+  [
+   "People are tired of seeing the same ad",
+   "make-ad-pictures-and-videos-that-get-clicks"
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "format": "membrick-pack/1",
+  "name": "design-a-website-or-app",
+  "description": "Layout, color, type and testing. 15 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/design-a-website-or-app/",
+  "license": "Apache 2.0 AND MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 15,
+  "sequence": [
+    "design-a-website-or-app:frontend-design",
+    "design-a-website-or-app:make-a-plain-screen-look-better",
+    "design-a-website-or-app:map-the-steps-people-take",
+    "design-a-website-or-app:sketch-a-page-as-a-wireframe",
+    "design-a-website-or-app:choose-fonts-and-text-sizes",
+    "design-a-website-or-app:write-the-words-on-buttons-and-errors",
+    "design-a-website-or-app:make-it-work-on-phones-and-computers",
+    "design-a-website-or-app:add-a-dark-mode",
+    "design-a-website-or-app:design-a-good-search-box",
+    "design-a-website-or-app:design-small-animations-and-feedback",
+    "design-a-website-or-app:run-a-design-feedback-meeting",
+    "design-a-website-or-app:test-a-design-with-real-people",
+    "design-a-website-or-app:check-that-everyone-can-use-it",
+    "design-a-website-or-app:hand-a-design-to-a-developer",
+    "design-a-website-or-app:compare-the-built-page-with-the-design"
+  ],
+  "tags": [
+    "skills",
+    "design-a-website-or-app"
+  ]
+}

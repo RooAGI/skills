@@ -1,0 +1,243 @@
+{
+ "name": "Make a video",
+ "about": "Ideas, scripts, shots and editing notes",
+ "topic": "Video and music",
+ "lists": [
+  "make-videos"
+ ],
+ "ask": "Plan a one-minute video",
+ "version": "1.0.0",
+ "care": "This is general information, not legal advice. Laws differ between countries and states, so check the local rules, and ask a lawyer about anything important.",
+ "skills": [
+  {
+   "id": "plan-an-explainer-video",
+   "name": "Plan an explainer video",
+   "when": "You want a short video that explains an idea or product clearly.",
+   "project": "iart-ai/explainer-video-skills",
+   "author": "iart-ai",
+   "license": "MIT",
+   "url": "https://github.com/iart-ai/explainer-video-skills/tree/9daaea4699611882d85b250ac75a9ae28ffc399e/skills/explainer-video",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-a-short-product-demo-clip",
+   "name": "Plan a short product demo clip",
+   "when": "You want to record your screen or product and turn it into a short clip people watch.",
+   "asks": [
+    "Storyboard a 20-second demo clip for my CLI tool.",
+    "Plan a short video that sells my repo on X and LinkedIn.",
+    "What should my README demo GIF show?",
+    "Script a launch clip for my open-source app."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/demo-clip-storyboard",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "list-the-extra-shots-to-film",
+   "name": "List the extra shots to film",
+   "when": "You have a video script and need the cutaway shots (B-roll) that go over the talking.",
+   "project": "Ootto-AI/claude-content-skills",
+   "author": "Ootto-AI",
+   "license": "MIT",
+   "url": "https://github.com/Ootto-AI/claude-content-skills/tree/b0331c0ca52afe040176bc635e94e8665a50751a/skills/b-roll-shot-list",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-photo-shot-list",
+   "name": "Write a photo shot list",
+   "when": "You have a photo shoot coming and must not miss any picture.",
+   "asks": [
+    "Write a shot list from this brief",
+    "Plan the running order for the shoot",
+    "What are the must-not-miss shots?",
+    "Have we covered every deliverable?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/photo-shot-list",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-a-filming-location",
+   "name": "Check a filming location",
+   "when": "You visited a place and want to know if it works for filming: light, sound, power and permission.",
+   "asks": [
+    "Write up my recce",
+    "Does this location work for our shot list?",
+    "Compare these two locations",
+    "What permissions do we need to ask for?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/location-recce-report",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-budget-for-a-shoot",
+   "name": "Make a budget for a shoot",
+   "when": "You need to know what a film or photo shoot will cost.",
+   "asks": [
+    "Budget this shoot",
+    "What have I forgotten to cost?",
+    "Cut this budget by a fifth",
+    "Write a production budget top sheet for the client"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/production-budget-top-sheet",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-quote-for-photo-or-video-work",
+   "name": "Write a quote for photo or video work",
+   "when": "A client asks your price for photos or a film and how they may use them.",
+   "asks": [
+    "Write a quote for this shoot with a licence",
+    "Explain usage licensing to my client simply",
+    "What should I charge extra for?",
+    "Put my terms in plain English"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/photography-quote-and-licence",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "get-permission-from-people-you-film",
+   "name": "Get permission from people you film",
+   "when": "People, places or art will appear in your video or photos and you need signed releases.",
+   "asks": [
+    "Which releases do we need for this shoot?",
+    "Explain my model release in plain English",
+    "Set up a release log",
+    "Are we covered for this use?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/release-form-checklist",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-call-sheet-for-the-shoot-day",
+   "name": "Write a call sheet for the shoot day",
+   "when": "Tomorrow is the shoot and everyone must know where to be and when.",
+   "asks": [
+    "Write the call sheet for tomorrow",
+    "Organise the shoot day schedule",
+    "What is missing from this call sheet?",
+    "Send the crew the plan"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/shoot-call-sheet",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "hand-your-footage-to-an-editor",
+   "name": "Hand your footage to an editor",
+   "when": "Filming is done and someone else will edit it.",
+   "asks": [
+    "Write edit notes for my editor",
+    "Hand this footage over properly",
+    "Prepare the handover for grade and sound",
+    "Turn my shoot notes into a paper edit"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/post-production-handover",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-subtitles-and-captions",
+   "name": "Write subtitles and captions",
+   "when": "Your video needs subtitles, captions or a translation people have time to read.",
+   "asks": [
+    "Write subtitles for this video.",
+    "Make captions as an SRT file.",
+    "Translate these subtitles.",
+    "Fix the reading speed of these captions."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/subtitle-caption",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "send-finished-photos-or-films-to-a-client",
+   "name": "Send finished photos or films to a client",
+   "when": "The work is done and the client needs to know which file is for what.",
+   "asks": [
+    "Write delivery notes for these images",
+    "Draft the gallery delivery email",
+    "Explain which file is for what",
+    "How do I explain my selection to the client?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/image-delivery-notes",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "Make a video that explains how our app works",
+   "plan-an-explainer-video"
+  ],
+  [
+   "Short screen recording demo of my product",
+   "plan-a-short-product-demo-clip"
+  ],
+  [
+   "What B-roll do I need for this script?",
+   "list-the-extra-shots-to-film"
+  ],
+  [
+   "Photo shot list for a wedding",
+   "write-a-photo-shot-list"
+  ],
+  [
+   "Is this location good for filming?",
+   "check-a-filming-location"
+  ],
+  [
+   "What will this shoot cost?",
+   "make-a-budget-for-a-shoot"
+  ],
+  [
+   "Price for a photography job",
+   "write-a-quote-for-photo-or-video-work"
+  ],
+  [
+   "Do people in my video need to sign a release?",
+   "get-permission-from-people-you-film"
+  ],
+  [
+   "Call sheet for tomorrow's shoot",
+   "write-a-call-sheet-for-the-shoot-day"
+  ],
+  [
+   "Send my footage to an editor",
+   "hand-your-footage-to-an-editor"
+  ],
+  [
+   "Subtitles for my video in Spanish",
+   "write-subtitles-and-captions"
+  ],
+  [
+   "Email the finished photos to my client",
+   "send-finished-photos-or-films-to-a-client"
+  ]
+ ]
+}

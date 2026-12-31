@@ -1,0 +1,200 @@
+{
+ "name": "Make a game",
+ "about": "Design, levels, feel and Godot basics",
+ "topic": "Games",
+ "lists": [
+  "make-games"
+ ],
+ "ask": "Design a small puzzle game",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "write-a-one-page-game-design",
+   "name": "Write a one page game design",
+   "when": "You have an idea for a video game and want the main points on one page.",
+   "asks": [
+    "Write a one-pager for my game idea",
+    "Tighten this pitch for a publisher",
+    "What is the core loop here?",
+    "What will a publisher ask about this concept?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/game-design-one-pager",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "design-a-board-game-or-card-game",
+   "name": "Design a board game or card game",
+   "when": "You have an idea for a board game and want something you can play this week.",
+   "asks": [
+    "I have a board game idea.",
+    "Design a game about X.",
+    "My game drags in the midgame.",
+    "How do I playtest this?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/board-game-designer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "design-a-level",
+   "name": "Design a level",
+   "when": "You are building a level and players get lost, bored or stuck.",
+   "project": "gamedev-skills/awesome-gamedev-agent-skills",
+   "author": "gamedev-skills",
+   "license": "Apache 2.0",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/level-design",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-hits-and-jumps-feel-good",
+   "name": "Make hits and jumps feel good",
+   "when": "Your game works but feels flat, and you want screen shake, hit stop and punch (game feel, juice).",
+   "project": "gamedev-skills/awesome-gamedev-agent-skills",
+   "author": "gamedev-skills",
+   "license": "Apache 2.0",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/game-feel",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-smart-enemies",
+   "name": "Make smart enemies",
+   "when": "Enemies walk into walls, see through them or feel stupid, and you want patrol, chase and path finding.",
+   "project": "gamedev-skills/awesome-gamedev-agent-skills",
+   "author": "gamedev-skills",
+   "license": "Apache 2.0",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/game-ai",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "build-branching-dialogue",
+   "name": "Build branching dialogue",
+   "when": "Characters in your game talk, and the player picks answers that change the story.",
+   "project": "gamedev-skills/awesome-gamedev-agent-skills",
+   "author": "gamedev-skills",
+   "license": "Apache 2.0",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/dialogue-systems",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "fix-jittery-or-broken-physics",
+   "name": "Fix jittery or broken physics",
+   "when": "Things shake, a ball or player falls through the floor or a wall, or jumps feel floaty.",
+   "project": "gamedev-skills/awesome-gamedev-agent-skills",
+   "author": "gamedev-skills",
+   "license": "Apache 2.0",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/physics-tuning",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "generate-dungeons-and-maps",
+   "name": "Generate dungeons and maps",
+   "when": "You want random levels, caves, terrain or loot that differ every time you play.",
+   "project": "gamedev-skills/awesome-gamedev-agent-skills",
+   "author": "gamedev-skills",
+   "license": "Apache 2.0",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/procedural-gen",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "balance-coins-prices-and-rewards",
+   "name": "Balance coins, prices and rewards",
+   "when": "You must decide how much gold or how many coins a monster, quest or shop gives and costs.",
+   "asks": [
+    "Build a sources and sinks table for my game",
+    "Will players run out of things to buy?",
+    "Price these upgrades against earn rates",
+    "Where does this economy break?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/game-economy-table",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "plan-a-playtest",
+   "name": "Plan a playtest",
+   "when": "Friends or strangers will test your game and you want to learn something useful from watching them.",
+   "asks": [
+    "Plan a playtest for this build",
+    "Write the facilitator script",
+    "What should we test first?",
+    "Make an observation sheet for these questions"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/playtest-plan",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "turn-playtest-notes-into-changes",
+   "name": "Turn playtest notes into changes",
+   "when": "Testers played your game and gave you lots of comments to sort.",
+   "asks": [
+    "Summarise our playtest into findings",
+    "What should we fix first?",
+    "Turn these session notes into a report",
+    "Which of these are real patterns?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/playtest-findings-synthesis",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "I have an idea for a video game",
+   "write-a-one-page-game-design"
+  ],
+  [
+   "Design a card game for my family",
+   "design-a-board-game-or-card-game"
+  ],
+  [
+   "Players get lost in my level",
+   "design-a-level"
+  ],
+  [
+   "My game feels flat when I hit an enemy",
+   "make-hits-and-jumps-feel-good"
+  ],
+  [
+   "Enemies get stuck on walls",
+   "make-smart-enemies"
+  ],
+  [
+   "Dialogue choices that change the story",
+   "build-branching-dialogue"
+  ],
+  [
+   "The ball falls through the floor",
+   "fix-jittery-or-broken-physics"
+  ],
+  [
+   "Random dungeon generator",
+   "generate-dungeons-and-maps"
+  ],
+  [
+   "How much gold should a monster drop?",
+   [
+    "balance-coins-prices-and-rewards"
+   ]
+  ],
+  [
+   "Friends will test my game on Saturday",
+   "plan-a-playtest"
+  ],
+  [
+   "Testers gave me lots of comments about my game",
+   "turn-playtest-notes-into-changes"
+  ]
+ ]
+}

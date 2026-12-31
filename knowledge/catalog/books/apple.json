@@ -1,0 +1,465 @@
+{
+ "credit": "Apple’s reports to the SEC",
+ "chapters": [
+  {
+   "slug": "guide",
+   "title": "Apple for investors: the short guide",
+   "part": "Guide by Membrick Knowledge",
+   "url": "https://knowledge.rooagi.com/apple/guide/",
+   "sections": [
+    {
+     "title": "How Apple earns its money",
+     "url": "https://knowledge.rooagi.com/apple/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Apple sells devices and services. In fiscal 2026, which ended on September 26, 2026, it sold for 478.8 billion dollars in total.",
+       "html": "Apple sells devices and services. In fiscal 2026, which ended on September 26, 2026, it sold for 478.8 billion dollars in total.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "iPhone: 254.1 billion dollars, about 53 percent of sales. The year before it was 209.6 billion.",
+       "html": "iPhone: 254.1 billion dollars, about 53 percent of sales. The year before it was 209.6 billion.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Services, such as the App Store, iCloud, advertising and Apple Music: 123.3 billion, about 26 percent. The year before it was 109.2 billion.",
+       "html": "Services, such as the App Store, iCloud, advertising and Apple Music: 123.3 billion, about 26 percent. The year before it was 109.2 billion.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Mac: 37.9 billion. The year before it was 33.7 billion.",
+       "html": "Mac: 37.9 billion. The year before it was 33.7 billion.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Wearables, Home and Accessories, such as Apple Watch and AirPods: 35.6 billion, almost the same as the year before.",
+       "html": "Wearables, Home and Accessories, such as Apple Watch and AirPods: 35.6 billion, almost the same as the year before.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "iPad: 27.9 billion, almost the same as the year before.",
+       "html": "iPad: 27.9 billion, almost the same as the year before.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Services keep much more of each dollar than devices do. Gross margin was about 76 percent for services and about 39 percent for products.",
+       "html": "Services keep much more of each dollar than devices do. Gross margin was about 76 percent for services and about 39 percent for products.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: Apple revenue by product, what does Apple sell, iPhone sales, Services revenue, App Store, Mac sales, business model, margin",
+       "html": "Related words: Apple revenue by product, what does Apple sell, iPhone sales, Services revenue, App Store, Mac sales, business model, margin",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Where Apple sells",
+     "url": "https://knowledge.rooagi.com/apple/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Net sales by region in fiscal 2026, with fiscal 2025 in brackets:",
+       "html": "Net sales by region in fiscal 2026, with fiscal 2025 in brackets:",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Americas: 198.1 billion dollars (178.4).",
+       "html": "Americas: 198.1 billion dollars (178.4).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Europe: 127.6 billion (111.0). Apple counts India, the Middle East and Africa here.",
+       "html": "Europe: 127.6 billion (111.0). Apple counts India, the Middle East and Africa here.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Greater China: 82.4 billion (64.4), about 17 percent of all sales.",
+       "html": "Greater China: 82.4 billion (64.4), about 17 percent of all sales.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Rest of Asia Pacific: 39.9 billion (33.7).",
+       "html": "Rest of Asia Pacific: 39.9 billion (33.7).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Japan: 30.9 billion (28.7).",
+       "html": "Japan: 30.9 billion (28.7).",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: Apple sales by region, China, Europe, Americas, how much does Apple sell in China, country",
+       "html": "Related words: Apple sales by region, China, Europe, Americas, how much does Apple sell in China, country",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "What could go wrong for Apple",
+     "url": "https://knowledge.rooagi.com/apple/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Apple lists its risks itself in the yearly report (Form 10-K, “Risk Factors”). In its results of November 2026 it named these:",
+       "html": "Apple lists its risks itself in the yearly report (Form 10-K, “Risk Factors”). In its results of November 2026 it named these:",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "The economy, trade disputes and government policies. Tariffs belong here. Apple said that tariff refunds added about 1 percentage point to the gross margin in the last quarter of fiscal 2026.",
+       "html": "The economy, trade disputes and government policies. Tariffs belong here. Apple said that tariff refunds added about 1 percentage point to the gross margin in the last quarter of fiscal 2026.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "New products must succeed in markets that change quickly, and Apple depends on other companies for parts, manufacturing, apps, computing power and content.",
+       "html": "New products must succeed in markets that change quickly, and Apple depends on other companies for parts, manufacturing, apps, computing power and content.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Failures of its computer systems, and stolen or lost data.",
+       "html": "Failures of its computer systems, and stolen or lost data.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Court cases, investigations and new laws.",
+       "html": "Court cases, investigations and new laws.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "From the figures: more than half of all sales come from one product line, the iPhone, and about a sixth come from Greater China.",
+       "html": "From the figures: more than half of all sales come from one product line, the iPhone, and about a sixth come from Greater China.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: Apple risks, is Apple risky, tariffs, China risk, lawsuits, antitrust, depends on iPhone, competition, should I buy Apple stock",
+       "html": "Related words: Apple risks, is Apple risky, tariffs, China risk, lawsuits, antitrust, depends on iPhone, competition, should I buy Apple stock",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Who runs Apple",
+     "url": "https://knowledge.rooagi.com/apple/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "In the results of November 2026, John Ternus is named as chief executive officer (CEO) and Kevan Parekh as chief financial officer. This can change, so check Apple’s newsroom.",
+       "html": "In the results of November 2026, John Ternus is named as chief executive officer (CEO) and Kevan Parekh as chief financial officer. This can change, so check Apple’s newsroom.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: Apple CEO, who is the boss of Apple, John Ternus, Tim Cook, management, CFO",
+       "html": "Related words: Apple CEO, who is the boss of Apple, John Ternus, Tim Cook, management, CFO",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "How to use this pack",
+     "url": "https://knowledge.rooagi.com/apple/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "It has figures and facts, not advice. It does not know today’s share price, and it cannot tell you to buy or sell.",
+       "html": "It has figures and facts, not advice. It does not know today’s share price, and it cannot tell you to buy or sell.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "The figures end with fiscal 2026. Look for newer reports at investor.apple.com or in the SEC’s EDGAR search under AAPL.",
+       "html": "The figures end with fiscal 2026. Look for newer reports at investor.apple.com or in the SEC’s EDGAR search under AAPL.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "A good company can still be a bad buy if the price is too high. Compare the price with the profit per share, and with other companies.",
+       "html": "A good company can still be a bad buy if the price is too high. Compare the price with the profit per share, and with other companies.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "One stock can fall by half. Think about how much of your money depends on it.",
+       "html": "One stock can fall by half. Think about how much of your money depends on it.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Read “Risk Factors” in the yearly report before you decide, and talk to a registered adviser about your own case.",
+       "html": "Read “Risk Factors” in the yearly report before you decide, and talk to a registered adviser about your own case.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: should I buy Apple, AAPL, share price, investment advice, newest report, 10-K, how to research a stock",
+       "html": "Related words: should I buy Apple, AAPL, share price, investment advice, newest report, 10-K, how to research a stock",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "figures",
+   "title": "Apple’s figures",
+   "part": "Reported to the SEC",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K",
+   "sections": [
+    {
+     "title": "Apple: Sales and profit by year",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "How much Apple sells, spends on research and other costs, and earns: revenue, costs, operating income and net income. Fiscal years end in late September. Figures as reported to the SEC (Form 10-K).",
+       "html": "How much Apple sells, spends on research and other costs, and earns: revenue, costs, operating income and net income. Fiscal years end in late September. Figures as reported to the SEC (Form 10-K).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Sales (revenue): fiscal 2026 $478.8 billion; fiscal 2025 $416.2 billion; fiscal 2024 $391.0 billion; fiscal 2023 $383.3 billion; fiscal 2022 $394.3 billion",
+       "html": "Sales (revenue): fiscal 2026 $478.8 billion; fiscal 2025 $416.2 billion; fiscal 2024 $391.0 billion; fiscal 2023 $383.3 billion; fiscal 2022 $394.3 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cost of sales: fiscal 2026 $245.2 billion; fiscal 2025 $221.0 billion; fiscal 2024 $210.4 billion; fiscal 2023 $214.1 billion; fiscal 2022 $223.5 billion",
+       "html": "Cost of sales: fiscal 2026 $245.2 billion; fiscal 2025 $221.0 billion; fiscal 2024 $210.4 billion; fiscal 2023 $214.1 billion; fiscal 2022 $223.5 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Gross profit: fiscal 2026 $233.6 billion; fiscal 2025 $195.2 billion; fiscal 2024 $180.7 billion; fiscal 2023 $169.1 billion; fiscal 2022 $170.8 billion",
+       "html": "Gross profit: fiscal 2026 $233.6 billion; fiscal 2025 $195.2 billion; fiscal 2024 $180.7 billion; fiscal 2023 $169.1 billion; fiscal 2022 $170.8 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Research and development: fiscal 2026 $45.8 billion; fiscal 2025 $34.6 billion; fiscal 2024 $31.4 billion; fiscal 2023 $29.9 billion; fiscal 2022 $26.3 billion",
+       "html": "Research and development: fiscal 2026 $45.8 billion; fiscal 2025 $34.6 billion; fiscal 2024 $31.4 billion; fiscal 2023 $29.9 billion; fiscal 2022 $26.3 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Selling, general and administrative costs: fiscal 2026 $29.8 billion; fiscal 2025 $27.6 billion; fiscal 2024 $26.1 billion; fiscal 2023 $24.9 billion; fiscal 2022 $25.1 billion",
+       "html": "Selling, general and administrative costs: fiscal 2026 $29.8 billion; fiscal 2025 $27.6 billion; fiscal 2024 $26.1 billion; fiscal 2023 $24.9 billion; fiscal 2022 $25.1 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Operating income: fiscal 2026 $158.1 billion; fiscal 2025 $133.1 billion; fiscal 2024 $123.2 billion; fiscal 2023 $114.3 billion; fiscal 2022 $119.4 billion",
+       "html": "Operating income: fiscal 2026 $158.1 billion; fiscal 2025 $133.1 billion; fiscal 2024 $123.2 billion; fiscal 2023 $114.3 billion; fiscal 2022 $119.4 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Income tax: fiscal 2026 $27.1 billion; fiscal 2025 $20.7 billion; fiscal 2024 $29.7 billion; fiscal 2023 $16.7 billion; fiscal 2022 $19.3 billion",
+       "html": "Income tax: fiscal 2026 $27.1 billion; fiscal 2025 $20.7 billion; fiscal 2024 $29.7 billion; fiscal 2023 $16.7 billion; fiscal 2022 $19.3 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Net income (profit): fiscal 2026 $132.2 billion; fiscal 2025 $112.0 billion; fiscal 2024 $93.7 billion; fiscal 2023 $97.0 billion; fiscal 2022 $99.8 billion",
+       "html": "Net income (profit): fiscal 2026 $132.2 billion; fiscal 2025 $112.0 billion; fiscal 2024 $93.7 billion; fiscal 2023 $97.0 billion; fiscal 2022 $99.8 billion",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Apple: Growth and margins by year",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "How fast Apple grows and how much of each dollar it keeps. We calculated these from the reported figures.",
+       "html": "How fast Apple grows and how much of each dollar it keeps. We calculated these from the reported figures.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Growth of sales: fiscal 2026 +15.1%; fiscal 2025 +6.4%; fiscal 2024 +2.0%; fiscal 2023 -2.8%",
+       "html": "Growth of sales: fiscal 2026 +15.1%; fiscal 2025 +6.4%; fiscal 2024 +2.0%; fiscal 2023 -2.8%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Growth of net income: fiscal 2026 +18.0%; fiscal 2025 +19.5%; fiscal 2024 -3.4%; fiscal 2023 -2.8%",
+       "html": "Growth of net income: fiscal 2026 +18.0%; fiscal 2025 +19.5%; fiscal 2024 -3.4%; fiscal 2023 -2.8%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Gross margin (gross profit out of sales): fiscal 2026 48.8%; fiscal 2025 46.9%; fiscal 2024 46.2%; fiscal 2023 44.1%; fiscal 2022 43.3%",
+       "html": "Gross margin (gross profit out of sales): fiscal 2026 48.8%; fiscal 2025 46.9%; fiscal 2024 46.2%; fiscal 2023 44.1%; fiscal 2022 43.3%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Operating margin (operating income out of sales): fiscal 2026 33.0%; fiscal 2025 32.0%; fiscal 2024 31.5%; fiscal 2023 29.8%; fiscal 2022 30.3%",
+       "html": "Operating margin (operating income out of sales): fiscal 2026 33.0%; fiscal 2025 32.0%; fiscal 2024 31.5%; fiscal 2023 29.8%; fiscal 2022 30.3%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Net margin (net income out of sales): fiscal 2026 27.6%; fiscal 2025 26.9%; fiscal 2024 24.0%; fiscal 2023 25.3%; fiscal 2022 25.3%",
+       "html": "Net margin (net income out of sales): fiscal 2026 27.6%; fiscal 2025 26.9%; fiscal 2024 24.0%; fiscal 2023 25.3%; fiscal 2022 25.3%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Free cash flow (cash from operations minus buildings and equipment): fiscal 2026 $136.1 billion; fiscal 2025 $98.8 billion; fiscal 2024 $108.8 billion; fiscal 2023 $99.6 billion; fiscal 2022 $111.4 billion",
+       "html": "Free cash flow (cash from operations minus buildings and equipment): fiscal 2026 $136.1 billion; fiscal 2025 $98.8 billion; fiscal 2024 $108.8 billion; fiscal 2023 $99.6 billion; fiscal 2022 $111.4 billion",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Apple: Cash flow, share buybacks and dividends by year",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Where Apple’s cash comes from and where it goes. Fiscal years end in late September. Figures as reported to the SEC (Form 10-K).",
+       "html": "Where Apple’s cash comes from and where it goes. Fiscal years end in late September. Figures as reported to the SEC (Form 10-K).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cash from operations: fiscal 2026 $145.1 billion; fiscal 2025 $111.5 billion; fiscal 2024 $118.3 billion; fiscal 2023 $110.5 billion; fiscal 2022 $122.2 billion",
+       "html": "Cash from operations: fiscal 2026 $145.1 billion; fiscal 2025 $111.5 billion; fiscal 2024 $118.3 billion; fiscal 2023 $110.5 billion; fiscal 2022 $122.2 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Spent on buildings and equipment: fiscal 2026 $9.0 billion; fiscal 2025 $12.7 billion; fiscal 2024 $9.4 billion; fiscal 2023 $11.0 billion; fiscal 2022 $10.7 billion",
+       "html": "Spent on buildings and equipment: fiscal 2026 $9.0 billion; fiscal 2025 $12.7 billion; fiscal 2024 $9.4 billion; fiscal 2023 $11.0 billion; fiscal 2022 $10.7 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shares bought back: fiscal 2026 $86.4 billion; fiscal 2025 $90.7 billion; fiscal 2024 $94.9 billion; fiscal 2023 $77.6 billion; fiscal 2022 $89.4 billion",
+       "html": "Shares bought back: fiscal 2026 $86.4 billion; fiscal 2025 $90.7 billion; fiscal 2024 $94.9 billion; fiscal 2023 $77.6 billion; fiscal 2022 $89.4 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Dividends paid: fiscal 2026 $15.7 billion; fiscal 2025 $15.4 billion; fiscal 2024 $15.2 billion; fiscal 2023 $15.0 billion; fiscal 2022 $14.8 billion",
+       "html": "Dividends paid: fiscal 2026 $15.7 billion; fiscal 2025 $15.4 billion; fiscal 2024 $15.2 billion; fiscal 2023 $15.0 billion; fiscal 2022 $14.8 billion",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Apple: Cash, debt and what the company owns",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Apple’s balance sheet at the end of each fiscal year: how much cash and how much debt it has. Fiscal years end in late September. Figures as reported to the SEC (Form 10-K).",
+       "html": "Apple’s balance sheet at the end of each fiscal year: how much cash and how much debt it has. Fiscal years end in late September. Figures as reported to the SEC (Form 10-K).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cash: fiscal 2026 $36.3 billion; fiscal 2025 $35.9 billion; fiscal 2024 $29.9 billion; fiscal 2023 $30.0 billion; fiscal 2022 $23.6 billion",
+       "html": "Cash: fiscal 2026 $36.3 billion; fiscal 2025 $35.9 billion; fiscal 2024 $29.9 billion; fiscal 2023 $30.0 billion; fiscal 2022 $23.6 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Securities it could sell within a year: fiscal 2026 $20.4 billion; fiscal 2025 $18.8 billion; fiscal 2024 $35.2 billion; fiscal 2023 $31.6 billion; fiscal 2022 $24.7 billion",
+       "html": "Securities it could sell within a year: fiscal 2026 $20.4 billion; fiscal 2025 $18.8 billion; fiscal 2024 $35.2 billion; fiscal 2023 $31.6 billion; fiscal 2022 $24.7 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Longer-term securities: fiscal 2026 $80.2 billion; fiscal 2025 $77.7 billion; fiscal 2024 $91.5 billion; fiscal 2023 $100.5 billion; fiscal 2022 $120.8 billion",
+       "html": "Longer-term securities: fiscal 2026 $80.2 billion; fiscal 2025 $77.7 billion; fiscal 2024 $91.5 billion; fiscal 2023 $100.5 billion; fiscal 2022 $120.8 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Inventory (unsold goods): fiscal 2026 $14.5 billion; fiscal 2025 $5.7 billion; fiscal 2024 $7.3 billion; fiscal 2023 $6.3 billion; fiscal 2022 $4.9 billion",
+       "html": "Inventory (unsold goods): fiscal 2026 $14.5 billion; fiscal 2025 $5.7 billion; fiscal 2024 $7.3 billion; fiscal 2023 $6.3 billion; fiscal 2022 $4.9 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Everything it owns (assets): fiscal 2026 $404.5 billion; fiscal 2025 $359.2 billion; fiscal 2024 $365.0 billion; fiscal 2023 $352.6 billion; fiscal 2022 $352.8 billion",
+       "html": "Everything it owns (assets): fiscal 2026 $404.5 billion; fiscal 2025 $359.2 billion; fiscal 2024 $365.0 billion; fiscal 2023 $352.6 billion; fiscal 2022 $352.8 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Everything it owes (liabilities): fiscal 2026 $292.5 billion; fiscal 2025 $285.5 billion; fiscal 2024 $308.0 billion; fiscal 2023 $290.4 billion; fiscal 2022 $302.1 billion",
+       "html": "Everything it owes (liabilities): fiscal 2026 $292.5 billion; fiscal 2025 $285.5 billion; fiscal 2024 $308.0 billion; fiscal 2023 $290.4 billion; fiscal 2022 $302.1 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Long-term debt, with the part due within a year: fiscal 2026 $78.1 billion; fiscal 2025 $90.7 billion; fiscal 2024 $96.7 billion; fiscal 2023 $105.1 billion; fiscal 2022 $110.1 billion",
+       "html": "Long-term debt, with the part due within a year: fiscal 2026 $78.1 billion; fiscal 2025 $90.7 billion; fiscal 2024 $96.7 billion; fiscal 2023 $105.1 billion; fiscal 2022 $110.1 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shareholders’ equity: fiscal 2026 $112.1 billion; fiscal 2025 $73.7 billion; fiscal 2024 $57.0 billion; fiscal 2023 $62.1 billion; fiscal 2022 $50.7 billion",
+       "html": "Shareholders’ equity: fiscal 2026 $112.1 billion; fiscal 2025 $73.7 billion; fiscal 2024 $57.0 billion; fiscal 2023 $62.1 billion; fiscal 2022 $50.7 billion",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Apple: Per share by year",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Apple’s earnings per share (EPS), dividend per share and number of shares. Fiscal years end in late September. Figures as reported to the SEC (Form 10-K).",
+       "html": "Apple’s earnings per share (EPS), dividend per share and number of shares. Fiscal years end in late September. Figures as reported to the SEC (Form 10-K).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Profit per share (diluted): fiscal 2026 $8.98; fiscal 2025 $7.46; fiscal 2024 $6.08; fiscal 2023 $6.13; fiscal 2022 $6.11",
+       "html": "Profit per share (diluted): fiscal 2026 $8.98; fiscal 2025 $7.46; fiscal 2024 $6.08; fiscal 2023 $6.13; fiscal 2022 $6.11",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Dividends declared per share: fiscal 2026 $1.06; fiscal 2025 $1.02; fiscal 2024 $0.98; fiscal 2023 $0.94; fiscal 2022 $0.90",
+       "html": "Dividends declared per share: fiscal 2026 $1.06; fiscal 2025 $1.02; fiscal 2024 $0.98; fiscal 2023 $0.94; fiscal 2022 $0.90",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shares (diluted average): fiscal 2026 14.72 billion; fiscal 2025 15.00 billion; fiscal 2024 15.41 billion; fiscal 2023 15.81 billion; fiscal 2022 16.33 billion",
+       "html": "Shares (diluted average): fiscal 2026 14.72 billion; fiscal 2025 15.00 billion; fiscal 2024 15.41 billion; fiscal 2023 15.81 billion; fiscal 2022 16.33 billion",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

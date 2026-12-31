@@ -1,0 +1,26 @@
+{
+  "format": "membrick-pack/1",
+  "name": "get-ready-for-the-doctor",
+  "description": "Prepare for visits and understand papers and bills. 9 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/get-ready-for-the-doctor/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 9,
+  "sequence": [
+    "get-ready-for-the-doctor:know-what-to-ask-your-doctor",
+    "get-ready-for-the-doctor:get-through-a-hospital-stay",
+    "get-ready-for-the-doctor:get-a-second-opinion",
+    "get-ready-for-the-doctor:get-your-medical-records",
+    "get-ready-for-the-doctor:years-of-symptoms-and-no-diagnosis",
+    "get-ready-for-the-doctor:could-this-be-perimenopause",
+    "get-ready-for-the-doctor:pay-less-for-medicine",
+    "get-ready-for-the-doctor:ask-the-insurer-to-approve-a-treatment",
+    "get-ready-for-the-doctor:appeal-a-denied-insurance-claim"
+  ],
+  "tags": [
+    "skills",
+    "get-ready-for-the-doctor"
+  ]
+}

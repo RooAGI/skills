@@ -1,0 +1,185 @@
+{
+ "name": "Care for an older relative",
+ "about": "Plan care, share the work and look after yourself",
+ "topic": "Everyday life",
+ "lists": [],
+ "ask": "How do we split caring for Mom?",
+ "version": "1.0.0",
+ "care": "This is general information, not medical advice. Ask a doctor or pharmacist about your own situation, and call emergency services in an emergency.",
+ "skills": [
+  {
+   "id": "share-the-caring",
+   "name": "Share the caring",
+   "when": "Several people help care for a parent or relative and you need to split the work fairly.",
+   "asks": [
+    "Help me coordinate care for my mom.",
+    "My siblings and I need to split caregiving.",
+    "Organize care for a sick family member.",
+    "Set up a care schedule."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/caregiver-coordination",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "hold-a-family-meeting-about-care",
+   "name": "Hold a family meeting about care",
+   "when": "Your family has to decide together about a parent's care and does not agree.",
+   "asks": [
+    "Help me run a family meeting about my mom's care — we don't agree.",
+    "My siblings and I need to decide together about our dad. Facilitate it.",
+    "How do I get my family on the same page about a care decision?",
+    "We keep fighting about our parent's care instead of deciding. Help.",
+    "Structure a family conversation about where our parent should live."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/care-decision-family-meeting",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "choose-the-right-kind-of-care",
+   "name": "Choose the right kind of care",
+   "when": "You are choosing between help at home, assisted living and a nursing home.",
+   "asks": [
+    "What are the care options for my mom who can't live alone anymore?",
+    "In-home care vs assisted living vs nursing home — help me compare.",
+    "Explain long-term care options for my ill father.",
+    "How do I choose a care facility, and what are the red flags?",
+    "My parent has dementia — what care level do they need?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/long-term-care-options",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-a-care-home-contract",
+   "name": "Check a care home contract",
+   "when": "You are about to sign a care home or nursing home contract for a parent.",
+   "asks": [
+    "Review a care-home.",
+    "What does this admission agreement mean?",
+    "Can they raise the fees?",
+    "Can they make my parent leave?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/care-home-contract-decoder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "understand-power-of-attorney",
+   "name": "Understand power of attorney",
+   "when": "You want someone to be able to act for you or a parent on money or health.",
+   "asks": [
+    "What is power of attorney and do I need one?",
+    "Help me set up POA for my elderly mother.",
+    "What's the difference between financial and health power of attorney?",
+    "Which type of POA do I need for someone with dementia?",
+    "How do I make a power of attorney valid, and how do I revoke one?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/power-of-attorney-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "put-your-affairs-in-order",
+   "name": "Put your affairs in order",
+   "when": "You want a checklist for a will, beneficiaries and what your family needs to find.",
+   "asks": [
+    "Help me get my affairs in order.",
+    "Make me an estate-planning checklist — I have two young kids.",
+    "Prepare the document my family needs if something happens to me.",
+    "Where do I start with a will and directives?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/estate-planning-kit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "protect-older-parents-from-scams",
+   "name": "Protect older parents from scams",
+   "when": "You want to talk to an older parent about scams, or they almost sent money to someone.",
+   "asks": [
+    "How do I talk to my parents about scams?",
+    "My mom almost sent money to someone.",
+    "Set up scam protection for my dad.",
+    "What scams target the elderly?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/elder-scam-briefing",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "are-you-burning-out-as-a-carer",
+   "name": "Are you burning out as a carer?",
+   "when": "You are exhausted from caring for someone and need help for yourself.",
+   "asks": [
+    "I'm exhausted caring for my mom — am I burning out?",
+    "I have nothing left to give. Caregiving is destroying me.",
+    "I feel guilty even thinking about taking a break from caregiving.",
+    "How do I take care of myself while caring for my dad full-time?",
+    "Caregiver stress is overwhelming me — help."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/caregiver-burnout-check",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "How do we split caring for Mom?",
+   "share-the-caring"
+  ],
+  [
+   "We cannot agree about where Dad should live",
+   "hold-a-family-meeting-about-care"
+  ],
+  [
+   "Assisted living or a nursing home?",
+   "choose-the-right-kind-of-care"
+  ],
+  [
+   "Can the care home raise the fees?",
+   "check-a-care-home-contract"
+  ],
+  [
+   "What is power of attorney?",
+   "understand-power-of-attorney"
+  ],
+  [
+   "Where do I start with a will?",
+   "put-your-affairs-in-order"
+  ],
+  [
+   "My dad almost sent money to a scammer",
+   "protect-older-parents-from-scams"
+  ],
+  [
+   "I am exhausted from looking after my mother",
+   "are-you-burning-out-as-a-carer"
+  ],
+  [
+   "What does a guarantor sign in a nursing home agreement?",
+   "check-a-care-home-contract"
+  ],
+  [
+   "Make a care schedule for my brothers and sisters",
+   "share-the-caring"
+  ]
+ ]
+}

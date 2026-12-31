@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "get-found-in-search",
+  "description": "Google and AI search. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/get-found-in-search/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "get-found-in-search:find-keywords-people-search-for",
+    "get-found-in-search:check-why-google-does-not-show-your-pages",
+    "get-found-in-search:plan-an-article-that-can-rank",
+    "get-found-in-search:find-old-pages-that-need-an-update",
+    "get-found-in-search:show-up-in-local-searches-and-maps",
+    "get-found-in-search:write-your-google-business-profile",
+    "get-found-in-search:get-mentioned-by-ai-assistants",
+    "get-found-in-search:make-a-page-ai-assistants-can-read",
+    "get-found-in-search:add-structured-data-to-a-page",
+    "get-found-in-search:ask-other-sites-to-link-to-you",
+    "get-found-in-search:move-a-website-without-losing-visitors",
+    "get-found-in-search:make-many-pages-from-one-template"
+  ],
+  "tags": [
+    "skills",
+    "get-found-in-search"
+  ]
+}
