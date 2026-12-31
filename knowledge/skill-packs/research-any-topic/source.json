@@ -3,11 +3,10 @@
  "about": "Find, check and sum up sources",
  "topic": "Research",
  "lists": [
-  "deep-research",
-  "journalism"
+  "deep-research"
  ],
  "ask": "Find out what we know about sleep",
- "version": "1.0.0",
+ "version": "1.1.0",
  "skills": [
   {
    "id": "meta-research",
@@ -138,6 +137,16 @@
    "license": "MIT",
    "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/source-protection-plan",
    "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "read-a-paper-behind-a-paywall",
+   "name": "Read a paper or article behind a paywall",
+   "when": "You cannot read a study, news article or book because it costs money, and want a free and legal copy.",
+   "project": "jamditis/claude-skills-journalism",
+   "author": "jamditis",
+   "license": "MIT",
+   "url": "https://github.com/jamditis/claude-skills-journalism/tree/d58f2afaa80e81ec468c9ec7c50885f7f22b7190/research-toolkit/skills/content-access",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
   }
  ],
  "questions": [
@@ -180,6 +189,14 @@
   [
    "Write a deep research report on electric cars",
    "meta-research"
+  ],
+  [
+   "I can't read this paper because it costs money",
+   "read-a-paper-behind-a-paywall"
+  ],
+  [
+   "Get past a paywall legally",
+   "read-a-paper-behind-a-paywall"
   ]
  ]
 }

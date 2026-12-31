@@ -1,10 +1,10 @@
 ---
 name: study-for-an-exam
-description: "Plan, practise and really understand. Use when the user asks for help with: read something deeply; make an exam study plan; study from your notes the night before; turn messy notes into good study notes; make flashcards that work; test your understanding with questions; learn a hard topic step by step; explain something in simple words; check that you can explain it yourself; mark a practice exam; get feedback on your essay."
+description: "Plan, practise and really understand. Use when the user asks for help with: read something deeply; make an exam study plan; study from your notes the night before; turn messy notes into good study notes; make flashcards that work; test your understanding with questions; learn a hard topic step by step; explain something in simple words; check that you can explain it yourself; mark a practice exam; get feedback on your essay; get help with a math problem."
 license: "MIT"
 metadata:
   source: "https://knowledge.rooagi.com/packs/study-for-an-exam/"
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Study for an exam
@@ -32,3 +32,4 @@ This involves children. Keep their names and private details out of the chat whe
 - [Check that you can explain it yourself](references/check-that-you-can-explain-it-yourself.md): You think you know a topic and want to find the gaps by explaining it.
 - [Mark a practice exam](references/mark-a-practice-exam.md): You answered an old exam paper and want marks and advice.
 - [Get feedback on your essay](references/get-feedback-on-your-essay.md): You wrote an essay and want to know what to fix, without someone rewriting it.
+- [Get help with a math problem](references/get-help-with-a-math-problem.md): You are stuck on a math problem, such as algebra, calculus or statistics, and want hints, or want your answer checked.

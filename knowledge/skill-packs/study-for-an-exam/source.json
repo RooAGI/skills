@@ -6,7 +6,7 @@
   "study-learn"
  ],
  "ask": "Test me on this chapter",
- "version": "1.0.0",
+ "version": "1.1.0",
  "care": "This involves children. Keep their names and private details out of the chat where you can, and check anything important with the school or a professional.",
  "skills": [
   {
@@ -164,6 +164,16 @@
    "license": "MIT",
    "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/essay-feedback-coach",
    "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "get-help-with-a-math-problem",
+   "name": "Get help with a math problem",
+   "when": "You are stuck on a math problem, such as algebra, calculus or statistics, and want hints, or want your answer checked.",
+   "project": "cdmorozov/claude-tutors",
+   "author": "cdmorozov",
+   "license": "MIT",
+   "url": "https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/math-tutor",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Joined the main file with its list of common mistakes."
   }
  ],
  "questions": [
@@ -210,6 +220,14 @@
   [
    "Help me understand this book chapter by chapter",
    "deepread"
+  ],
+  [
+   "I'm stuck on this algebra problem, give me a hint",
+   "get-help-with-a-math-problem"
+  ],
+  [
+   "Why is my math answer wrong?",
+   "get-help-with-a-math-problem"
   ]
  ]
 }

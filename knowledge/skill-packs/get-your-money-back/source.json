@@ -4,7 +4,7 @@
  "topic": "Everyday life",
  "lists": [],
  "ask": "How do I get a refund for this?",
- "version": "1.0.0",
+ "version": "1.1.0",
  "care": "This is general information, not legal advice. Laws differ between countries and states, so check the local rules, and ask a lawyer about anything important.",
  "skills": [
   {
@@ -153,6 +153,16 @@
    "license": "MIT",
    "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/class-action-claim-finder",
    "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "list-your-belongings-for-insurance",
+   "name": "List your belongings for insurance",
+   "when": "You want a home inventory of what you own, with photos and receipts, before or after a fire, flood or theft.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/cowork-home-inventory",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Added what to do after a loss."
   }
  ],
  "questions": [
@@ -195,6 +205,14 @@
   [
    "Write a complaint about a broken washing machine",
    "complain-and-ask-for-a-refund"
+  ],
+  [
+   "List everything I own for the insurance",
+   "list-your-belongings-for-insurance"
+  ],
+  [
+   "Make a home inventory from my photos and receipts",
+   "list-your-belongings-for-insurance"
   ]
  ]
 }

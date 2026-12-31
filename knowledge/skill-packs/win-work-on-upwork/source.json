@@ -1,0 +1,107 @@
+{
+ "name": "Win work on Upwork",
+ "about": "Profile, job choice, proposals, invitations and client messages",
+ "topic": "Jobs",
+ "lists": [],
+ "ask": "Is this Upwork job worth applying to?",
+ "version": "1.0.0",
+ "care": "This pack is not connected with Upwork. Its rules, fees and numbers change, so check Upwork's own help pages before you rely on one.",
+ "skills": [
+  {
+   "id": "improve-your-upwork-profile",
+   "name": "Improve your Upwork profile",
+   "when": "You are not getting invites, invitations or views on Upwork and want a better profile title, overview and portfolio.",
+   "project": "abullaisi/upwork-skills",
+   "author": "abullaisi",
+   "license": "MIT",
+   "url": "https://github.com/abullaisi/upwork-skills/tree/ec228e09b8e7580b9acd72e2beaca2f9a2ca3651/upwork-profile-optimizer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "decide-if-an-upwork-job-is-worth-it",
+   "name": "Decide if an Upwork job is worth it",
+   "when": "You found a job post on Upwork and want to know if you should apply or skip it, or if the client is a scam.",
+   "project": "abullaisi/upwork-skills",
+   "author": "abullaisi",
+   "license": "MIT",
+   "url": "https://github.com/abullaisi/upwork-skills/tree/ec228e09b8e7580b9acd72e2beaca2f9a2ca3651/upwork-job-qualifier",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-an-upwork-proposal",
+   "name": "Write an Upwork proposal",
+   "when": "You want to apply for an Upwork job and need a proposal or cover letter, or a review of your draft.",
+   "project": "abullaisi/upwork-skills",
+   "author": "abullaisi",
+   "license": "MIT",
+   "url": "https://github.com/abullaisi/upwork-skills/tree/ec228e09b8e7580b9acd72e2beaca2f9a2ca3651/upwork-proposal-writer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "answer-an-upwork-invitation",
+   "name": "Answer an Upwork invitation",
+   "when": "A client invited you to a job or an interview on Upwork and you want to say yes, or say no politely because you do not want it.",
+   "project": "abullaisi/upwork-skills",
+   "author": "abullaisi",
+   "license": "MIT",
+   "url": "https://github.com/abullaisi/upwork-skills/tree/ec228e09b8e7580b9acd72e2beaca2f9a2ca3651/upwork-invitation-responder",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-to-your-upwork-client",
+   "name": "Write to your Upwork client",
+   "when": "You must tell your client that work will be late, that extra work costs more, that your rate goes up or that the contract ends, or ask for a review.",
+   "project": "abullaisi/upwork-skills",
+   "author": "abullaisi",
+   "license": "MIT",
+   "url": "https://github.com/abullaisi/upwork-skills/tree/ec228e09b8e7580b9acd72e2beaca2f9a2ca3651/upwork-client-messenger",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "Why am I not getting invites on Upwork?",
+   "improve-your-upwork-profile"
+  ],
+  [
+   "Review my Upwork profile title and overview",
+   "improve-your-upwork-profile"
+  ],
+  [
+   "Is this Upwork job worth applying to?",
+   "decide-if-an-upwork-job-is-worth-it"
+  ],
+  [
+   "Is this client a scam?",
+   "decide-if-an-upwork-job-is-worth-it"
+  ],
+  [
+   "Write a cover letter for this Upwork job",
+   "write-an-upwork-proposal"
+  ],
+  [
+   "Review my proposal before I send it",
+   "write-an-upwork-proposal"
+  ],
+  [
+   "A client invited me to a job I don't want",
+   "answer-an-upwork-invitation"
+  ],
+  [
+   "Reply to this interview invitation",
+   "answer-an-upwork-invitation"
+  ],
+  [
+   "Tell my client the work will be late",
+   "write-to-your-upwork-client"
+  ],
+  [
+   "I want to raise my rate with a long-term client",
+   "write-to-your-upwork-client"
+  ],
+  [
+   "How do I ask my client for a review?",
+   "write-to-your-upwork-client"
+  ]
+ ]
+}

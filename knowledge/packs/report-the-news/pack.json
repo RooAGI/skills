@@ -1,0 +1,24 @@
+{
+  "format": "membrick-pack/1",
+  "name": "report-the-news",
+  "description": "Interviews, checking photos and claims, news style and corrections. 7 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/report-the-news/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 7,
+  "sequence": [
+    "report-the-news:prepare-for-a-news-interview",
+    "report-the-news:write-in-news-style",
+    "report-the-news:cover-breaking-news",
+    "report-the-news:write-a-correction-or-public-statement",
+    "report-the-news:check-if-a-photo-or-video-is-real",
+    "report-the-news:check-if-accounts-work-together",
+    "report-the-news:fact-check-what-someone-said"
+  ],
+  "tags": [
+    "skills",
+    "report-the-news"
+  ]
+}

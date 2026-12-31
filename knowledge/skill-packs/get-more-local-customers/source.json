@@ -1,0 +1,137 @@
+{
+ "name": "Get more local customers",
+ "about": "Google Maps, reviews and local pages for shops and services",
+ "topic": "Marketing",
+ "lists": [],
+ "ask": "How do I get more Google reviews?",
+ "version": "1.0.0",
+ "care": "Google changes its rules and screens often. Check its help pages before you rely on a detail here.",
+ "skills": [
+  {
+   "id": "post-updates-on-your-google-profile",
+   "name": "Post updates on your Google profile",
+   "when": "You want ideas and text for posts on your Google Business Profile: news, offers and events.",
+   "project": "garrettjsmith/localseoskills",
+   "author": "garrettjsmith",
+   "license": "MIT",
+   "url": "https://github.com/garrettjsmith/localseoskills/tree/fe9818c9f5f21e99c7bcf281ad29f60a6b502a08/skills/gbp-posts",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Removed claims about Google rankings that we could not check."
+  },
+  {
+   "id": "get-a-suspended-google-profile-back",
+   "name": "Get a suspended Google profile back",
+   "when": "Your business disappeared from Google Maps, or Google suspended, disabled or removed your Business Profile.",
+   "project": "garrettjsmith/localseoskills",
+   "author": "garrettjsmith",
+   "license": "MIT",
+   "url": "https://github.com/garrettjsmith/localseoskills/tree/fe9818c9f5f21e99c7bcf281ad29f60a6b502a08/skills/gbp-suspension-recovery",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Rewrote the appeal steps from Google's current help pages."
+  },
+  {
+   "id": "get-more-reviews-and-answer-bad-ones",
+   "name": "Get more reviews and answer bad ones",
+   "when": "You want more Google reviews from customers, or must reply to a bad, one-star or fake review.",
+   "project": "garrettjsmith/localseoskills",
+   "author": "garrettjsmith",
+   "license": "MIT",
+   "url": "https://github.com/garrettjsmith/localseoskills/tree/fe9818c9f5f21e99c7bcf281ad29f60a6b502a08/skills/review-management",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Removed claims about rankings that we could not check, and steps against Google's rules."
+  },
+  {
+   "id": "fix-your-address-and-phone-number-online",
+   "name": "Fix your address and phone number online",
+   "when": "Your business moved or changed its phone number, and old or wrong details are still online in maps and directories.",
+   "project": "garrettjsmith/localseoskills",
+   "author": "garrettjsmith",
+   "license": "MIT",
+   "url": "https://github.com/garrettjsmith/localseoskills/tree/fe9818c9f5f21e99c7bcf281ad29f60a6b502a08/skills/local-citations",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "see-why-competitors-rank-above-you",
+   "name": "See why competitors rank above you on Google Maps",
+   "when": "Another plumber, shop or restaurant shows up above you on Google Maps, and you want to know why and what to do.",
+   "project": "garrettjsmith/localseoskills",
+   "author": "garrettjsmith",
+   "license": "MIT",
+   "url": "https://github.com/garrettjsmith/localseoskills/tree/fe9818c9f5f21e99c7bcf281ad29f60a6b502a08/skills/local-competitor-analysis",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "get-found-when-you-go-to-the-customer",
+   "name": "Get found when you go to the customer",
+   "when": "You have no shop and work at the customer's place: you clean homes, repair pipes, paint or garden, and want people to find you.",
+   "project": "garrettjsmith/localseoskills",
+   "author": "garrettjsmith",
+   "license": "MIT",
+   "url": "https://github.com/garrettjsmith/localseoskills/tree/fe9818c9f5f21e99c7bcf281ad29f60a6b502a08/skills/service-area-seo",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Corrected the service area rules from Google's help pages and removed ranking claims we could not check."
+  },
+  {
+   "id": "make-a-page-for-each-town-you-serve",
+   "name": "Make a page for each town you serve",
+   "when": "You want web pages for each city, town or branch that people can find, without copying the same text.",
+   "project": "garrettjsmith/localseoskills",
+   "author": "garrettjsmith",
+   "license": "MIT",
+   "url": "https://github.com/garrettjsmith/localseoskills/tree/fe9818c9f5f21e99c7bcf281ad29f60a6b502a08/skills/local-landing-pages",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "get-local-websites-to-link-to-you",
+   "name": "Get local websites to link to you",
+   "when": "You want the chamber of commerce, clubs, newspapers and partners in your town to link to your website.",
+   "project": "garrettjsmith/localseoskills",
+   "author": "garrettjsmith",
+   "license": "MIT",
+   "url": "https://github.com/garrettjsmith/localseoskills/tree/fe9818c9f5f21e99c7bcf281ad29f60a6b502a08/skills/local-link-building",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "How do I get more Google reviews?",
+   "get-more-reviews-and-answer-bad-ones"
+  ],
+  [
+   "Reply to a one-star review",
+   "get-more-reviews-and-answer-bad-ones"
+  ],
+  [
+   "Someone left a fake review of my shop",
+   "get-more-reviews-and-answer-bad-ones"
+  ],
+  [
+   "Google suspended my business profile",
+   "get-a-suspended-google-profile-back"
+  ],
+  [
+   "My business disappeared from Google Maps",
+   "get-a-suspended-google-profile-back"
+  ],
+  [
+   "What should I post on my Google profile this month?",
+   "post-updates-on-your-google-profile"
+  ],
+  [
+   "We moved and the old address is still online",
+   "fix-your-address-and-phone-number-online"
+  ],
+  [
+   "Why does another plumber show up above me on Google Maps?",
+   "see-why-competitors-rank-above-you"
+  ],
+  [
+   "I clean homes and have no shop, how do people find me?",
+   "get-found-when-you-go-to-the-customer"
+  ],
+  [
+   "Make a web page for each town we work in",
+   "make-a-page-for-each-town-you-serve"
+  ],
+  [
+   "Which local organizations could link to our website?",
+   "get-local-websites-to-link-to-you"
+  ]
+ ]
+}

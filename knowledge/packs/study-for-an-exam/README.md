@@ -17,6 +17,7 @@ This involves children. Keep their names and private details out of the chat whe
 - **Check that you can explain it yourself:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/feynman-explainer Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Mark a practice exam:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/past-paper-marker Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
 - **Get feedback on your essay:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/essay-feedback-coach Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Get help with a math problem:** By cdmorozov, MIT license. Original: https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/math-tutor Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills. Joined the main file with its list of common mistakes.
 
 The license texts are in `LICENSES.txt`. The authors are not connected with
 Membrick Knowledge and do not endorse it.

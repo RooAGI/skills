@@ -1,13 +1,13 @@
 {
   "format": "membrick-pack/1",
   "name": "get-your-money-back",
-  "description": "Complaints, refunds, disputes and lower bills. 9 how-tos for your assistant.",
+  "description": "Complaints, refunds, disputes and lower bills. 10 how-tos for your assistant.",
   "author": "RooAGI and the authors named in each how-to",
   "source": "https://knowledge.rooagi.com/packs/get-your-money-back/",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "created_at": "2026-12-30T00:00:00Z",
-  "document_count": 9,
+  "document_count": 10,
   "sequence": [
     "get-your-money-back:complain-and-ask-for-a-refund",
     "get-your-money-back:dispute-a-wrong-charge",
@@ -17,7 +17,8 @@
     "get-your-money-back:ask-for-a-price-match",
     "get-your-money-back:check-a-medical-bill",
     "get-your-money-back:answer-a-debt-collector",
-    "get-your-money-back:claim-from-a-class-action"
+    "get-your-money-back:claim-from-a-class-action",
+    "get-your-money-back:list-your-belongings-for-insurance"
   ],
   "tags": [
     "skills",

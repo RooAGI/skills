@@ -1,0 +1,133 @@
+{
+ "name": "Report the news",
+ "about": "Interviews, checking photos and claims, news style and corrections",
+ "topic": "Writing",
+ "lists": [
+  "journalism"
+ ],
+ "ask": "Is this photo real?",
+ "version": "1.0.0",
+ "care": "This is general information, not legal advice. Laws on recording and privacy differ between places, so check the local rules before you record or publish.",
+ "skills": [
+  {
+   "id": "prepare-for-a-news-interview",
+   "name": "Prepare for a news interview",
+   "when": "You will interview someone for a story and need questions, recording consent, and rules such as off the record.",
+   "project": "jamditis/claude-skills-journalism",
+   "author": "jamditis",
+   "license": "MIT",
+   "url": "https://github.com/jamditis/claude-skills-journalism/tree/d58f2afaa80e81ec468c9ec7c50885f7f22b7190/journalism-core/skills/interview-prep",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-in-news-style",
+   "name": "Write in news style",
+   "when": "You write a news story, headline or first paragraph and want AP Style for numbers, names, dates and quotes.",
+   "project": "jamditis/claude-skills-journalism",
+   "author": "jamditis",
+   "license": "MIT",
+   "url": "https://github.com/jamditis/claude-skills-journalism/tree/d58f2afaa80e81ec468c9ec7c50885f7f22b7190/journalism-core/skills/newsroom-style",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "cover-breaking-news",
+   "name": "Cover breaking news",
+   "when": "Something big is happening right now, such as a fire, a storm or an accident, and you must check facts fast and decide what to publish first.",
+   "project": "jamditis/claude-skills-journalism",
+   "author": "jamditis",
+   "license": "MIT",
+   "url": "https://github.com/jamditis/claude-skills-journalism/tree/d58f2afaa80e81ec468c9ec7c50885f7f22b7190/journalism-core/skills/crisis-communications",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Uses about half of the original; the rest is in \"Write a correction or public statement\"."
+  },
+  {
+   "id": "write-a-correction-or-public-statement",
+   "name": "Write a correction or public statement",
+   "when": "You published a mistake and need a correction, or must make a first statement or answer a false rumor.",
+   "project": "jamditis/claude-skills-journalism",
+   "author": "jamditis",
+   "license": "MIT",
+   "url": "https://github.com/jamditis/claude-skills-journalism/tree/d58f2afaa80e81ec468c9ec7c50885f7f22b7190/journalism-core/skills/crisis-communications",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Uses about half of the original; the rest is in \"Cover breaking news\"."
+  },
+  {
+   "id": "check-if-a-photo-or-video-is-real",
+   "name": "Check if a photo or video is real",
+   "when": "You want to know if a photo, video, document or account is real, fake, old or made with AI.",
+   "project": "jamditis/claude-skills-journalism",
+   "author": "jamditis",
+   "license": "MIT",
+   "url": "https://github.com/jamditis/claude-skills-journalism/tree/d58f2afaa80e81ec468c9ec7c50885f7f22b7190/journalism-core/skills/source-verification",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Joined the main file with five of its reference files and shortened them."
+  },
+  {
+   "id": "check-if-accounts-work-together",
+   "name": "Check if accounts work together",
+   "when": "Many accounts post the same message and you want to know if they are bots or an organized campaign.",
+   "project": "jamditis/claude-skills-journalism",
+   "author": "jamditis",
+   "license": "MIT",
+   "url": "https://github.com/jamditis/claude-skills-journalism/tree/d58f2afaa80e81ec468c9ec7c50885f7f22b7190/journalism-core/skills/social-media-intelligence",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Replaced the program with steps by hand."
+  },
+  {
+   "id": "fact-check-what-someone-said",
+   "name": "Fact-check what someone said",
+   "when": "A politician, company or post made a claim and you want to rate it true or false and publish a fact check.",
+   "project": "jamditis/claude-skills-journalism",
+   "author": "jamditis",
+   "license": "MIT",
+   "url": "https://github.com/jamditis/claude-skills-journalism/tree/d58f2afaa80e81ec468c9ec7c50885f7f22b7190/journalism-core/skills/fact-check-workflow",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills. Removed the joke rating."
+  }
+ ],
+ "questions": [
+  [
+   "Is this photo real?",
+   "check-if-a-photo-or-video-is-real"
+  ],
+  [
+   "Was this video made with AI?",
+   "check-if-a-photo-or-video-is-real"
+  ],
+  [
+   "What does off the record mean?",
+   "prepare-for-a-news-interview"
+  ],
+  [
+   "Questions for my interview with the mayor",
+   "prepare-for-a-news-interview"
+  ],
+  [
+   "Do I need permission to record a phone call?",
+   "prepare-for-a-news-interview"
+  ],
+  [
+   "Write this headline in AP Style",
+   "write-in-news-style"
+  ],
+  [
+   "There is a big fire downtown, what do we publish first?",
+   "cover-breaking-news"
+  ],
+  [
+   "We made a mistake in an article and need a correction",
+   "write-a-correction-or-public-statement"
+  ],
+  [
+   "Answer a false rumor about our school",
+   "write-a-correction-or-public-statement"
+  ],
+  [
+   "Are these accounts bots?",
+   "check-if-accounts-work-together"
+  ],
+  [
+   "Is what the senator said about crime true?",
+   "fact-check-what-someone-said"
+  ],
+  [
+   "Rate this claim true or false",
+   "fact-check-what-someone-said"
+  ]
+ ]
+}

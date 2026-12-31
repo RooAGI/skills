@@ -15,6 +15,7 @@ This is general information, not legal advice. Laws differ between countries and
 - **Check a medical bill:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/medical-bill-decoder Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Answer a debt collector:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/debt-collector-response Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Claim from a class action:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/class-action-claim-finder Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
+- **List your belongings for insurance:** By OneWave-AI, MIT license. Original: https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/cowork-home-inventory Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills. Added what to do after a loss.
 
 The license texts are in `LICENSES.txt`. The authors are not connected with
 Membrick Knowledge and do not endorse it.
