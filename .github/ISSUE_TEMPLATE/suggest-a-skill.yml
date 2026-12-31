@@ -1,0 +1,28 @@
+name: Suggest a skill
+description: Tell us about a skill or how-to we should add to Membrick Knowledge.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you! We read every suggestion. We can only add work with an open license, such as MIT or Apache 2.0.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the skill on GitHub
+      placeholder: https://github.com/someone/their-skills
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: What does it help people do?
+      placeholder: Plan meals for a week and write the shopping list
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Did you write it?
+      description: If you did, we can add it with your permission, even without a license.
+      placeholder: Yes, or no

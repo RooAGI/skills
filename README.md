@@ -74,6 +74,14 @@ A weekly workflow opens that pull request when an upstream source has moved.
 Another weekly workflow does the same for the links in `community/`
 (`scripts/refresh-community.mjs`).
 
+A third weekly workflow compares the how-tos in `knowledge/` with their originals
+(`scripts/check-originals.mjs`). It keeps one issue, labeled `originals`, with the
+ones that changed since we read them. Our copies never change by themselves.
+
+When someone sends the "Suggest a skill" form, `scripts/check-suggestion.mjs`
+replies with a first check: license, number of skills, and whether we already have
+the project. A person still reads the skill before we add anything.
+
 ## Skill packs
 
 RooAGI Desktop downloads skills at runtime as **packs**, the way it downloads

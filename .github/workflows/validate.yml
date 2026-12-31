@@ -1,6 +1,7 @@
 name: Validate skills
 
 on:
+  workflow_dispatch: # the weekly jobs start it, because GitHub doesn't run checks on their pull requests
   pull_request:
   push:
     branches: [main]
@@ -24,4 +25,4 @@ jobs:
       - run: node scripts/index-community.mjs --check
       - run: node site/scripts/build-catalog.mjs
       - run: node scripts/build-skill-packs.mjs --out dist-skills
-      - run: node --test scripts/build-skill-packs.test.mjs
+      - run: node --test scripts/build-skill-packs.test.mjs scripts/check-suggestion.test.mjs
