@@ -1,0 +1,24 @@
+{
+  "format": "membrick-pack/1",
+  "name": "trace-your-family-history",
+  "description": "Find records, solve conflicts and prove who your ancestors were. 7 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/trace-your-family-history/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 7,
+  "sequence": [
+    "trace-your-family-history:plan-your-family-history-research",
+    "trace-your-family-history:find-records-about-an-ancestor",
+    "trace-your-family-history:get-unstuck-when-you-cannot-find-an-ancestor",
+    "trace-your-family-history:keep-a-research-log",
+    "trace-your-family-history:decide-what-is-right-when-records-disagree",
+    "trace-your-family-history:check-if-a-family-link-is-proven",
+    "trace-your-family-history:cite-your-family-history-sources"
+  ],
+  "tags": [
+    "skills",
+    "trace-your-family-history"
+  ]
+}

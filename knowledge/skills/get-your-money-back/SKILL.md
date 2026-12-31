@@ -1,10 +1,10 @@
 ---
 name: get-your-money-back
-description: "Complaints, refunds, disputes and lower bills. Use when the user asks for help with: complain and ask for a refund; dispute a wrong charge; lower a bill; get a bank fee refunded; claim for a delayed or cancelled flight; ask for a price match; check a medical bill; answer a debt collector; claim from a class action."
+description: "Complaints, refunds, disputes and lower bills. Use when the user asks for help with: complain and ask for a refund; dispute a wrong charge; lower a bill; get a bank fee refunded; claim for a delayed or cancelled flight; ask for a price match; check a medical bill; answer a debt collector; claim from a class action; list your belongings for insurance."
 license: "MIT"
 metadata:
   source: "https://knowledge.rooagi.com/packs/get-your-money-back/"
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Get your money back
@@ -30,3 +30,4 @@ This is general information, not legal advice. Laws differ between countries and
 - [Check a medical bill](references/check-a-medical-bill.md): A hospital or doctor sent a big bill and you want to know what is wrong or can be reduced.
 - [Answer a debt collector](references/answer-a-debt-collector.md): A debt collector contacted you and you want to know your rights and what to write.
 - [Claim from a class action](references/claim-from-a-class-action.md): You heard you may be owed money from a settlement and want to check and claim.
+- [List your belongings for insurance](references/list-your-belongings-for-insurance.md): You want a home inventory of what you own, with photos and receipts, before or after a fire, flood or theft.

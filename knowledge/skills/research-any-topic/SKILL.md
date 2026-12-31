@@ -1,10 +1,10 @@
 ---
 name: research-any-topic
-description: "Find, check and sum up sources. Use when the user asks for help with: research a big question; research a question from your desk; compare sources that disagree; judge how strong the evidence is; check the facts in a text; cite your sources and references; prepare to interview an expert; ask the government for records; keep your source anonymous."
+description: "Find, check and sum up sources. Use when the user asks for help with: research a big question; research a question from your desk; compare sources that disagree; judge how strong the evidence is; check the facts in a text; cite your sources and references; prepare to interview an expert; ask the government for records; keep your source anonymous; read a paper or article behind a paywall."
 license: "MIT"
 metadata:
   source: "https://knowledge.rooagi.com/packs/research-any-topic/"
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Research any topic
@@ -28,3 +28,4 @@ Find, check and sum up sources.
 - [Prepare to interview an expert](references/prepare-to-interview-an-expert.md): You will talk to an expert and want good questions that get useful answers.
 - [Ask the government for records](references/ask-the-government-for-records.md): You want documents from a public office with a freedom of information request.
 - [Keep your source anonymous](references/keep-your-source-anonymous.md): A person gives you sensitive information in secret and nobody may find out who they are.
+- [Read a paper or article behind a paywall](references/read-a-paper-behind-a-paywall.md): You cannot read a study, news article or book because it costs money, and want a free and legal copy.

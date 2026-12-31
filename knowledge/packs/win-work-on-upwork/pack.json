@@ -1,0 +1,22 @@
+{
+  "format": "membrick-pack/1",
+  "name": "win-work-on-upwork",
+  "description": "Profile, job choice, proposals, invitations and client messages. 5 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/win-work-on-upwork/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 5,
+  "sequence": [
+    "win-work-on-upwork:improve-your-upwork-profile",
+    "win-work-on-upwork:decide-if-an-upwork-job-is-worth-it",
+    "win-work-on-upwork:write-an-upwork-proposal",
+    "win-work-on-upwork:answer-an-upwork-invitation",
+    "win-work-on-upwork:write-to-your-upwork-client"
+  ],
+  "tags": [
+    "skills",
+    "win-work-on-upwork"
+  ]
+}
