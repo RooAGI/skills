@@ -1,0 +1,32 @@
+{
+  "format": "membrick-pack/1",
+  "name": "make-a-page-that-sells",
+  "description": "Landing pages, forms and tests. 15 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/make-a-page-that-sells/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 15,
+  "sequence": [
+    "make-a-page-that-sells:popup-cro",
+    "make-a-page-that-sells:paywall-upgrade-cro",
+    "make-a-page-that-sells:write-a-landing-page",
+    "make-a-page-that-sells:write-a-long-sales-page",
+    "make-a-page-that-sells:write-a-product-description",
+    "make-a-page-that-sells:say-what-you-do-in-one-sentence",
+    "make-a-page-that-sells:ask-a-customer-for-a-testimonial",
+    "make-a-page-that-sells:pick-the-best-quote-from-a-review",
+    "make-a-page-that-sells:get-visitors-to-leave-their-email",
+    "make-a-page-that-sells:make-a-form-people-finish",
+    "make-a-page-that-sells:find-out-why-a-page-does-not-sell",
+    "make-a-page-that-sells:plan-how-to-improve-a-page",
+    "make-a-page-that-sells:learn-from-another-website-s-page",
+    "make-a-page-that-sells:plan-an-a-b-test",
+    "make-a-page-that-sells:read-the-result-of-an-a-b-test"
+  ],
+  "tags": [
+    "skills",
+    "make-a-page-that-sells"
+  ]
+}

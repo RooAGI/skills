@@ -1,0 +1,247 @@
+{
+ "name": "Write a paper or thesis",
+ "about": "Read research, plan, write and answer reviewers",
+ "topic": "Research",
+ "lists": [
+  "read-papers",
+  "write-papers"
+ ],
+ "ask": "Help me outline my thesis",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "outline-your-thesis",
+   "name": "Outline your thesis",
+   "when": "You must write a thesis and need a structure and a clear argument.",
+   "asks": [
+    "Outline my thesis.",
+    "Structure my dissertation.",
+    "Plan my capstone.",
+    "Organize my research into chapters."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/thesis-outline",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "plan-one-thesis-chapter",
+   "name": "Plan one thesis chapter",
+   "when": "You are stuck on a chapter and want a plan for its sections.",
+   "asks": [
+    "Plan my discussion chapter. Here are my three main findings.",
+    "My literature review is 15,000 words of summaries. Help me restructure it.",
+    "Break my methods chapter into sections with word counts.",
+    "I have six weeks for chapter four. Make a writing schedule."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/thesis-chapter-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-literature-review",
+   "name": "Write a literature review",
+   "when": "You have a list of papers and must turn them into an argued review.",
+   "asks": [
+    "Structure a literature review.",
+    "Organize my sources.",
+    "Synthesize these papers.",
+    "Find the gap for my thesis."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/literature-review-builder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-research-plan",
+   "name": "Write a research plan",
+   "when": "You need a protocol that says what you will study and how, before you start.",
+   "asks": [
+    "Write the methodology for my research proposal"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/research-protocol",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "design-an-experiment",
+   "name": "Design an experiment",
+   "when": "You want to test something in a lab or study and need groups, controls and sample size.",
+   "asks": [
+    "Plan this experiment with the right controls",
+    "Check my design before I start",
+    "What would each outcome mean?",
+    "Write an experimental plan for my supervisor"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/experiment-plan-with-controls",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-your-paper-reviewed-before-you-submit",
+   "name": "Get your paper reviewed before you submit",
+   "when": "Your paper is nearly done and you want the hard questions a journal reviewer would ask.",
+   "project": "pedrohcgs/claude-code-my-workflow",
+   "author": "pedrohcgs",
+   "license": "MIT",
+   "url": "https://github.com/pedrohcgs/claude-code-my-workflow/tree/fe7077463c06e6d1572bb6c13d1b00525a4ff28e/.claude/skills/review-paper",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "answer-the-reviewers-of-your-paper",
+   "name": "Answer the reviewers of your paper",
+   "when": "A journal sent back comments and you must write a reply to each one.",
+   "asks": [
+    "We got major revisions. Here are the reviews. Draft the response letter.",
+    "Reviewer 2 wants an experiment we cannot run. How do we reply?",
+    "The two reviewers contradict each other on the framing. What do we tell the editor?",
+    "Check that my rebuttal letter matches the revised manuscript."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/reviewer-rebuttal-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "update-your-supervisor",
+   "name": "Update your supervisor",
+   "when": "You meet your PhD supervisor and want a short update and clear questions.",
+   "asks": [
+    "Write my update for Thursday's supervision from these notes.",
+    "I got nothing to work for three weeks. How do I tell my supervisor?",
+    "Turn this into an agenda for a 30-minute meeting with my advisor.",
+    "Help me phrase the questions I need answered about my methods chapter."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/phd-supervisor-update",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "prepare-for-your-viva",
+   "name": "Prepare for your viva",
+   "when": "Your oral exam is coming and you want likely questions about your thesis.",
+   "asks": [
+    "My viva is in three weeks. Build me a preparation pack from my abstract and chapter list.",
+    "What will examiners ask about a small-sample qualitative study?",
+    "Help me say my contribution in one sentence.",
+    "My external examiner works on a rival theory. Where will they push?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/viva-prep-pack",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "practice-your-thesis-defense",
+   "name": "Practice your thesis defense",
+   "when": "You want a mock defense with a tough committee.",
+   "asks": [
+    "Simulate my thesis defense.",
+    "Grill me on my dissertation.",
+    "What will my committee ask?",
+    "Prep me for my viva."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/the-thesis-defense",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "propose-a-talk-for-a-conference",
+   "name": "Propose a talk for a conference",
+   "when": "You want to speak at a conference and need a title and an abstract.",
+   "asks": [
+    "Submit a talk to this CFP.",
+    "Propose a talk.",
+    "Write a session abstract.",
+    "Help me get accepted at this conference."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/conference-talk-proposal",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-scholarship-essay",
+   "name": "Write a scholarship essay",
+   "when": "You apply for a scholarship or grant and need a strong personal essay.",
+   "asks": [
+    "Help me write my scholarship essay — here's the prompt.",
+    "Make my application essay stand out from the crowd.",
+    "I don't know what angle to take for this scholarship — help.",
+    "Why-I-deserve-this-scholarship essay, but not cheesy.",
+    "Strengthen my draft scholarship essay."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/scholarship-essay",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Structure for my master thesis",
+   "outline-your-thesis"
+  ],
+  [
+   "I am stuck on chapter two of my thesis",
+   "plan-one-thesis-chapter"
+  ],
+  [
+   "Turn these papers into a literature review",
+   "write-a-literature-review"
+  ],
+  [
+   "Write a research protocol for my study",
+   "write-a-research-plan"
+  ],
+  [
+   "Design an experiment with a control group",
+   "design-an-experiment"
+  ],
+  [
+   "Review my paper like a journal referee",
+   "get-your-paper-reviewed-before-you-submit"
+  ],
+  [
+   "How do I answer reviewer 2?",
+   "answer-the-reviewers-of-your-paper"
+  ],
+  [
+   "Meeting with my supervisor tomorrow",
+   "update-your-supervisor"
+  ],
+  [
+   "Likely viva questions about my thesis",
+   "prepare-for-your-viva"
+  ],
+  [
+   "Mock thesis defense with a tough committee",
+   "practice-your-thesis-defense"
+  ],
+  [
+   "Abstract for a conference talk",
+   "propose-a-talk-for-a-conference"
+  ],
+  [
+   "Help with my scholarship essay",
+   "write-a-scholarship-essay"
+  ]
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "name": "Write a story",
+ "about": "Characters, plot, scenes and editing",
+ "topic": "Writing",
+ "lists": [
+  "stories"
+ ],
+ "ask": "My middle chapters are boring",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "choose-the-shape-of-your-story",
+   "name": "Choose the shape of your story",
+   "when": "You have an idea for a novel or short story and need a plot with a beginning, middle and end.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/plot-structure",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-scene-work",
+   "name": "Make a scene work",
+   "when": "A scene feels flat or slow, or you do not know how to open a chapter.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/scene-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-better-dialogue",
+   "name": "Write better dialogue",
+   "when": "Your characters all sound the same or say exactly what they think.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/scene-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-mystery-or-crime-story",
+   "name": "Write a mystery or crime story",
+   "when": "You write a detective or crime story and need clues, false trails and a fair ending.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-romance-or-love-story",
+   "name": "Write a romance or love story",
+   "when": "Two people fall in love in your story and you want the right moments in the right order.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-thriller",
+   "name": "Write a thriller",
+   "when": "You want tension, a ticking clock and chapters people cannot put down.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-horror-story",
+   "name": "Write a horror story",
+   "when": "You want to scare readers with dread, monsters and quiet moments.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-fantasy-or-science-fiction",
+   "name": "Write fantasy or science fiction",
+   "when": "Your story has magic, new worlds or future technology and needs rules that hold.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-historical-fiction",
+   "name": "Write historical fiction",
+   "when": "Your story is set in the past and must feel true to the period.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-for-children-and-teens",
+   "name": "Write for children and teens",
+   "when": "You write a middle grade or young adult book for readers aged about 8 to 18.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-something-funny",
+   "name": "Write something funny",
+   "when": "You want a comic story or funny scenes with jokes that build.",
+   "project": "danjdewhurst/story-skills",
+   "author": "danjdewhurst",
+   "license": "MIT",
+   "url": "https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "keep-track-of-your-characters-and-world",
+   "name": "Keep track of your characters and world",
+   "when": "You write a series or a long book and keep forgetting names, dates and rules.",
+   "asks": [
+    "Make a series bible from my notes",
+    "Track my characters and timeline",
+    "Find continuity errors in these chapters",
+    "What threads are still open?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/series-bible-builder",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "turn-your-life-into-a-memoir",
+   "name": "Turn your life into a memoir",
+   "when": "You want to write down your own memories, or a parent's, as a story.",
+   "asks": [
+    "Help me capture my grandmother's life story before it's too late.",
+    "I want to write a memoir but don't know where to start.",
+    "What questions should I ask my dad about his life?",
+    "How do I turn my parent's memories into a keepsake?",
+    "Help me record and organize my family's history."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/memoir-story-capture",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "revise-your-first-draft",
+   "name": "Revise your first draft",
+   "when": "Your draft is finished and you want to know what to fix first.",
+   "asks": [
+    "Plan my revision from this editorial letter",
+    "How should I respond to my editor's notes?",
+    "What order should I do these edits in?",
+    "Draft a reply to my editor"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/editorial-revision-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-synopsis-of-your-novel",
+   "name": "Write a synopsis of your novel",
+   "when": "An agent or publisher asks for a one or two page summary of the whole plot.",
+   "asks": [
+    "Write a synopsis of my novel",
+    "Cut my synopsis to one page",
+    "Does my synopsis show cause and effect?",
+    "Turn this chapter summary into a synopsis"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/novel-synopsis-writer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-to-a-literary-agent",
+   "name": "Write to a literary agent",
+   "when": "Your book is finished and you want an agent to represent you.",
+   "asks": [
+    "Write my query letter",
+    "Pitch my novel to agents",
+    "Tighten this query",
+    "Does this query follow the agent's guidelines?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/agent-query-letter",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "I have an idea for a novel, help me plot it",
+   "choose-the-shape-of-your-story"
+  ],
+  [
+   "This scene feels boring",
+   "make-a-scene-work"
+  ],
+  [
+   "My characters all sound the same when they talk",
+   "write-better-dialogue"
+  ],
+  [
+   "Help me hide clues in my detective story",
+   "write-a-mystery-or-crime-story"
+  ],
+  [
+   "My love story needs a better middle",
+   "write-a-romance-or-love-story"
+  ],
+  [
+   "Make my thriller more tense",
+   "write-a-thriller"
+  ],
+  [
+   "Write a scary monster story",
+   "write-a-horror-story"
+  ],
+  [
+   "Rules for the magic in my fantasy world",
+   "write-fantasy-or-science-fiction"
+  ],
+  [
+   "A story set in Paris in 1890, the past must feel true",
+   "write-historical-fiction"
+  ],
+  [
+   "A book for ten year old children",
+   "write-for-children-and-teens"
+  ],
+  [
+   "Keep track of names and dates in my series",
+   "keep-track-of-your-characters-and-world"
+  ],
+  [
+   "Write down my grandmother's life story",
+   "turn-your-life-into-a-memoir"
+  ],
+  [
+   "I finished my first draft, what should I fix?",
+   "revise-your-first-draft"
+  ],
+  [
+   "Letter to a literary agent",
+   "write-to-a-literary-agent"
+  ],
+  [
+   "Synopsis of my novel for a publisher",
+   "write-a-synopsis-of-your-novel"
+  ]
+ ]
+}

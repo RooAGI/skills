@@ -1,0 +1,30 @@
+{
+  "format": "membrick-pack/1",
+  "name": "write-newsletters-and-articles",
+  "description": "Plan, write and reuse content. 13 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/write-newsletters-and-articles/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 13,
+  "sequence": [
+    "write-newsletters-and-articles:write-a-newsletter-issue",
+    "write-newsletters-and-articles:plan-and-grow-a-newsletter",
+    "write-newsletters-and-articles:write-a-better-headline",
+    "write-newsletters-and-articles:plan-a-content-calendar",
+    "write-newsletters-and-articles:update-an-old-article",
+    "write-newsletters-and-articles:write-a-series-of-emails",
+    "write-newsletters-and-articles:keep-your-emails-out-of-spam",
+    "write-newsletters-and-articles:write-a-press-release",
+    "write-newsletters-and-articles:ask-a-journalist-to-cover-your-story",
+    "write-newsletters-and-articles:pitch-an-article-to-an-editor",
+    "write-newsletters-and-articles:practice-for-a-press-interview",
+    "write-newsletters-and-articles:adapt-a-slogan-for-another-country",
+    "write-newsletters-and-articles:write-an-faq-page"
+  ],
+  "tags": [
+    "skills",
+    "write-newsletters-and-articles"
+  ]
+}

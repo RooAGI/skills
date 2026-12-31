@@ -1,0 +1,185 @@
+{
+ "name": "Research any topic",
+ "about": "Find, check and sum up sources",
+ "topic": "Research",
+ "lists": [
+  "deep-research",
+  "journalism"
+ ],
+ "ask": "Find out what we know about sleep",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "meta-research",
+   "guide": true,
+   "when": "You have a big question and want a full, careful research report with sources."
+  },
+  {
+   "id": "research-a-question-from-your-desk",
+   "name": "Research a question from your desk",
+   "when": "You need to get up to speed on a topic quickly, in a set amount of time.",
+   "asks": [
+    "Research this market/tool/topic by Friday.",
+    "I have two hours to get smart on X.",
+    "Structure my desk research.",
+    "I keep researching and never concluding."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/desk-research-sprint",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "compare-sources-that-disagree",
+   "name": "Compare sources that disagree",
+   "when": "Two or more sources say different things and you want to know what to believe.",
+   "asks": [
+    "Is this claim actually true?",
+    "Verify this stat before the deck.",
+    "How solid is this source?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/source-triangulation",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "judge-how-strong-the-evidence-is",
+   "name": "Judge how strong the evidence is",
+   "when": "You want to know how sure you can be about a claim or study.",
+   "asks": [
+    "How strong is our evidence for this?",
+    "Grade what we know before the decision.",
+    "Is this enough to bet on?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/evidence-grading",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-the-facts-in-a-text",
+   "name": "Check the facts in a text",
+   "when": "An article, speech or report is finished and every fact must be checked before it goes out.",
+   "asks": [
+    "Fact-check a piece.",
+    "Verify claims before publishing.",
+    "Do editorial verification."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/fact-check-pass",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "cite-your-sources-properly",
+   "name": "Cite your sources properly",
+   "when": "You want every claim linked to a real source, with no made-up references.",
+   "asks": [
+    "Check the sourcing in this deck.",
+    "Does every claim in this memo have a source?",
+    "Do these links actually say what we claim?",
+    "Set citation norms for the team."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/citation-hygiene",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "prepare-to-interview-an-expert",
+   "name": "Prepare to interview an expert",
+   "when": "You will talk to an expert and want good questions that get useful answers.",
+   "asks": [
+    "Prep me for the expert call.",
+    "What should I ask this advisor/analyst/practitioner?",
+    "We get an hour with X.",
+    "Our expert calls are pleasant but shallow."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/expert-interview-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "ask-the-government-for-records",
+   "name": "Ask the government for records",
+   "when": "You want documents from a public office with a freedom of information request.",
+   "asks": [
+    "Write a FOIA request.",
+    "Write a freedom of information request to the council.",
+    "Request these public records.",
+    "Make this records request hard to deny."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/foia-request",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "protect-someone-who-tells-you-a-secret",
+   "name": "Protect someone who tells you a secret",
+   "when": "A person shares sensitive information with you and must not be exposed.",
+   "asks": [
+    "I'm working with a confidential source.",
+    "How do I protect a whistleblower's identity?",
+    "Assess the risk of exposing my source.",
+    "We have leaked documents: how do we protect who sent them?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/source-protection-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "I need to learn about heat pumps in two hours",
+   "research-a-question-from-your-desk"
+  ],
+  [
+   "These two articles disagree, which one is right?",
+   "compare-sources-that-disagree"
+  ],
+  [
+   "How strong is the evidence for this study?",
+   "judge-how-strong-the-evidence-is"
+  ],
+  [
+   "Check the facts in my article before I publish",
+   "check-the-facts-in-a-text"
+  ],
+  [
+   "Make sure my references are real",
+   "cite-your-sources-properly"
+  ],
+  [
+   "Questions to ask an expert on housing",
+   "prepare-to-interview-an-expert"
+  ],
+  [
+   "Request public records from the city",
+   "ask-the-government-for-records"
+  ],
+  [
+   "Freedom of information letter",
+   "ask-the-government-for-records"
+  ],
+  [
+   "Keep my source anonymous",
+   "protect-someone-who-tells-you-a-secret"
+  ],
+  [
+   "Write a deep research report on electric cars",
+   "meta-research"
+  ]
+ ]
+}

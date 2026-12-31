@@ -1,0 +1,215 @@
+{
+ "name": "Study for an exam",
+ "about": "Plan, practise and really understand",
+ "topic": "Learning",
+ "lists": [
+  "study-learn"
+ ],
+ "ask": "Test me on this chapter",
+ "version": "1.0.0",
+ "care": "This involves children. Keep their names and private details out of the chat where you can, and check anything important with the school or a professional.",
+ "skills": [
+  {
+   "id": "deepread",
+   "guide": true,
+   "when": "You have a book or long text and want to understand it properly, chapter by chapter."
+  },
+  {
+   "id": "make-an-exam-study-plan",
+   "name": "Make an exam study plan",
+   "when": "Exams are coming and you need a day by day study plan.",
+   "asks": [
+    "Plan my exam prep.",
+    "Make a study schedule.",
+    "I have N weeks until finals.",
+    "How do I study for multiple exams?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/exam-prep-planner",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "study-from-your-notes-the-night-before",
+   "name": "Study from your notes the night before",
+   "when": "The exam is tomorrow and you only have your notes and a list of topics.",
+   "project": "github/awesome-copilot",
+   "author": "github",
+   "license": "MIT",
+   "url": "https://github.com/github/awesome-copilot/tree/ea868734db309b254d2aad21a2e6bc04b71f2304/skills/exam-ready",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "turn-messy-notes-into-good-study-notes",
+   "name": "Turn messy notes into good study notes",
+   "when": "You have lecture notes, slides and readings and want one clear set.",
+   "asks": [
+    "Make a study guide.",
+    "Combine my notes.",
+    "Prep me for the exam.",
+    "Organize this course material."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/study-notes-synthesizer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-flashcards-that-work",
+   "name": "Make flashcards that work",
+   "when": "You need to memorize words, facts or formulas and keep forgetting them.",
+   "asks": [
+    "Set up spaced repetition for learning Spanish vocab.",
+    "Help me make Anki cards that actually work for my exam.",
+    "How do I remember what I study instead of forgetting it?",
+    "I keep cramming and forgetting — set me up a real system.",
+    "What should I make flashcards for vs. not?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/spaced-repetition-setup",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "test-your-understanding-with-questions",
+   "name": "Test your understanding with questions",
+   "when": "You want to be asked questions until you find what you do not understand.",
+   "project": "tronghieu/agent-skills",
+   "author": "tronghieu",
+   "license": "MIT",
+   "url": "https://github.com/tronghieu/agent-skills/tree/1c8bd145c672aa06f9b3e20846bad124a89b8727/skills/socratic-questor",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "learn-a-hard-topic-step-by-step",
+   "name": "Learn a hard topic step by step",
+   "when": "A topic is too hard and you want to start simple and go deeper.",
+   "asks": [
+    "Explain how the immune system works, in layers.",
+    "Teach me blockchain from simple to deep.",
+    "I need to understand inflation progressively — start simple.",
+    "Explain quantum computing, building up gradually.",
+    "Give me the gist first, then go deeper if I get it."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/teach-me-in-layers",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "explain-something-in-simple-words",
+   "name": "Explain something in simple words",
+   "when": "You want one hard idea explained like you are new to it.",
+   "asks": [
+    "What does 'APR' actually mean in plain English?",
+    "Break down what this medical term means for me.",
+    "ELI5 how a Roth IRA works.",
+    "What is this news story actually about?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/explain-simply",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-that-you-can-explain-it-yourself",
+   "name": "Check that you can explain it yourself",
+   "when": "You think you know a topic and want to find the gaps by explaining it.",
+   "asks": [
+    "Help me really understand how interest rates work — I'll explain, you find my gaps.",
+    "Use the Feynman technique on this concept with me.",
+    "Let me explain this back — do I actually get it?",
+    "I think I understand recursion but I'm not sure. Test me.",
+    "Check my understanding of this by making me explain it simply."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/feynman-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "mark-a-practice-exam",
+   "name": "Mark a practice exam",
+   "when": "You answered an old exam paper and want marks and advice.",
+   "asks": [
+    "Mark this answer against the mark scheme.",
+    "How many marks would this get?",
+    "Why did I lose marks on this question?",
+    "Mark my past paper."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/past-paper-marker",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "get-feedback-on-your-essay",
+   "name": "Get feedback on your essay",
+   "when": "You wrote an essay and want to know what to fix, without someone rewriting it.",
+   "asks": [
+    "Give me feedback on my essay, but do not rewrite it.",
+    "Check this draft against the rubric.",
+    "Is my argument clear?",
+    "What should I fix first?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/essay-feedback-coach",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "I have three exams in June, make a study plan",
+   "make-an-exam-study-plan"
+  ],
+  [
+   "My exam is tomorrow and I only have my notes",
+   "study-from-your-notes-the-night-before"
+  ],
+  [
+   "Turn my messy lecture notes into study notes",
+   "turn-messy-notes-into-good-study-notes"
+  ],
+  [
+   "I keep forgetting vocabulary, make flashcards",
+   "make-flashcards-that-work"
+  ],
+  [
+   "Ask me questions to test what I understand",
+   "test-your-understanding-with-questions"
+  ],
+  [
+   "Teach me calculus step by step, from easy to hard",
+   "learn-a-hard-topic-step-by-step"
+  ],
+  [
+   "Explain inflation in simple words",
+   "explain-something-in-simple-words"
+  ],
+  [
+   "Let me explain photosynthesis and find my gaps",
+   "check-that-you-can-explain-it-yourself"
+  ],
+  [
+   "Mark my answers to this old exam paper",
+   "mark-a-practice-exam"
+  ],
+  [
+   "Feedback on my essay without rewriting it",
+   "get-feedback-on-your-essay"
+  ],
+  [
+   "Help me understand this book chapter by chapter",
+   "deepread"
+  ]
+ ]
+}

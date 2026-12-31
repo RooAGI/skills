@@ -1,0 +1,282 @@
+{
+ "name": "Teach a class",
+ "about": "Lessons, tests and feedback",
+ "topic": "Learning",
+ "lists": [
+  "teach"
+ ],
+ "ask": "Plan a lesson about volcanoes",
+ "version": "1.0.0",
+ "care": "This involves children. Keep their names and private details out of the chat where you can, and check anything important with the school or a professional.",
+ "skills": [
+  {
+   "id": "write-a-lesson-plan",
+   "name": "Write a lesson plan",
+   "when": "You teach a class and need a plan for one lesson.",
+   "asks": [
+    "Write a lesson plan.",
+    "Plan a class.",
+    "Design a teaching session.",
+    "Structure instruction for a topic.",
+    "Align a lesson to a standard.",
+    "Turn a topic into a class period."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/lesson-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "say-what-students-will-learn",
+   "name": "Say what students will learn",
+   "when": "You are planning a course and need clear goals for each lesson.",
+   "asks": [
+    "Write learning outcomes for this unit.",
+    "What should a learner be able to do after this lesson?",
+    "Spec the learning goals for this feature.",
+    "Does our lesson teach what we think it teaches?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/learning-outcome-spec",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-if-a-lesson-is-too-hard-or-too-easy",
+   "name": "Check if a lesson is too hard or too easy",
+   "when": "You are not sure a lesson fits the level of your class.",
+   "asks": [
+    "Why do learners fail this lesson?",
+    "Find the difficulty spike in this level.",
+    "Is this unit too easy?",
+    "Calibrate the difficulty of these exercises from this data."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/lesson-difficulty-calibration",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-a-worksheet",
+   "name": "Make a worksheet",
+   "when": "You want a worksheet or workbook children can use on their own.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/verticals/education/skills/education/learning-materials-design",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-quiz-or-test",
+   "name": "Make a quiz or test",
+   "when": "You need questions with an answer key for your class.",
+   "asks": [
+    "Create a quiz.",
+    "Write a test.",
+    "Make practice questions.",
+    "Build an assessment."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/quiz-generator",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-two-versions-of-a-test",
+   "name": "Make two versions of a test",
+   "when": "You want a second version of a test that is just as hard.",
+   "asks": [
+    "The class has seen the key. Make a Form B that still tests the same steps.",
+    "Check these two quiz versions for shortcuts before I photocopy them."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/parallel-quiz-forms",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-a-grading-rubric",
+   "name": "Make a grading rubric",
+   "when": "You need clear rules for grading an assignment.",
+   "asks": [
+    "Build a rubric.",
+    "Create grading criteria.",
+    "Design an assessment scoring guide.",
+    "Make grading more objective."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/rubric-builder",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-feedback-for-a-student",
+   "name": "Write feedback for a student",
+   "when": "You are grading work and want comments that help the student improve.",
+   "asks": [
+    "Give feedback on a student's work.",
+    "Write grading comments.",
+    "Respond to an essay.",
+    "Coach a learner."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/student-feedback",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "read-answers-from-the-end-of-class",
+   "name": "Read answers from the end of class",
+   "when": "You asked a question at the end of class and want to know what the answers show.",
+   "asks": [
+    "These exit slips split two ways. Did my wording cause it?",
+    "Sort these anonymous end-of-class answers and give me one question to ask tomorrow."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/exit-ticket-triage",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-yesterday-s-lesson-the-next-day",
+   "name": "Check yesterday's lesson the next day",
+   "when": "Many students got something wrong and you want a short check at the start of class.",
+   "asks": [
+    "Here is yesterday's Recheck brief. What can I put on the board in six minutes?",
+    "We tried both questions. Here are the two anonymous tallies. What still needs checking?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/next-day-recheck",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-goals-for-a-student-with-special-needs",
+   "name": "Write goals for a student with special needs",
+   "when": "A student has an IEP or needs extra support and you need goals you can measure.",
+   "asks": [
+    "Write an IEP goal.",
+    "Draft special-education goals.",
+    "List accommodations.",
+    "Write a present-levels statement.",
+    "Make this goal measurable.",
+    "Draft annual goals for a student with a 504 plan."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/iep-goal-support",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "help-a-student-who-disrupts-class",
+   "name": "Help a student who disrupts class",
+   "when": "A boy or girl keeps disrupting class and you want a plan that helps.",
+   "asks": [
+    "Plan a behavior intervention.",
+    "Address a disruptive.",
+    "Write a BIP.",
+    "Set up positive behavior supports."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/behavior-intervention-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-to-a-parent",
+   "name": "Write to a parent",
+   "when": "You need to email a parent about good news or a problem.",
+   "asks": [
+    "Email a parent.",
+    "Write home about a student.",
+    "Raise a concern with a guardian.",
+    "Share an update."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/parent-communication",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "prepare-for-a-meeting-with-parents",
+   "name": "Prepare for a meeting with parents",
+   "when": "You are a teacher and need to get ready for parent evening or a hard talk.",
+   "asks": [
+    "Prep for a parent conference.",
+    "Plan what to say to a parent.",
+    "Handle a difficult conversation about a student's behavior."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/parent-conference-prep",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "Lesson plan about volcanoes for grade 5",
+   "write-a-lesson-plan"
+  ],
+  [
+   "What should students be able to do after my course?",
+   "say-what-students-will-learn"
+  ],
+  [
+   "Is this lesson too hard for my class?",
+   "check-if-a-lesson-is-too-hard-or-too-easy"
+  ],
+  [
+   "Make a fractions worksheet for children",
+   "make-a-worksheet"
+  ],
+  [
+   "Make a quiz with an answer key",
+   "make-a-quiz-or-test"
+  ],
+  [
+   "Second version of this test to stop copying",
+   "make-two-versions-of-a-test"
+  ],
+  [
+   "Grading rubric for a history essay",
+   "make-a-grading-rubric"
+  ],
+  [
+   "Write comments on this student's work",
+   "write-feedback-for-a-student"
+  ],
+  [
+   "What do these end of class answers show?",
+   "read-answers-from-the-end-of-class"
+  ],
+  [
+   "IEP goal for reading",
+   "write-goals-for-a-student-with-special-needs"
+  ],
+  [
+   "A boy keeps disrupting my class",
+   "help-a-student-who-disrupts-class"
+  ],
+  [
+   "Email a parent about missing homework",
+   "write-to-a-parent"
+  ],
+  [
+   "Get ready for parent evening",
+   "prepare-for-a-meeting-with-parents"
+  ]
+ ]
+}

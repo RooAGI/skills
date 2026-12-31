@@ -1,0 +1,25 @@
+# Write a story
+
+Characters, plot, scenes and editing. Then ask: *My middle chapters are boring*
+
+## What's inside, and who wrote it
+
+- **Choose the shape of your story:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/plot-structure Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Make a scene work:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/scene-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write better dialogue:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/scene-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write a mystery or crime story:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write a romance or love story:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write a thriller:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write a horror story:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write fantasy or science fiction:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write historical fiction:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write for children and teens:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write something funny:** By danjdewhurst, MIT license. Original: https://github.com/danjdewhurst/story-skills/tree/f2afa9ad560096634831d56f9bedbab21bc65b02/skills/genre-craft Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Keep track of your characters and world:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/series-bible-builder Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Turn your life into a memoir:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/memoir-story-capture Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Revise your first draft:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/editorial-revision-plan Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
+- **Write a synopsis of your novel:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/novel-synopsis-writer Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write to a literary agent:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/agent-query-letter Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
+
+The license texts are in `LICENSES.txt`. The authors are not connected with
+Membrick Knowledge and do not endorse it.

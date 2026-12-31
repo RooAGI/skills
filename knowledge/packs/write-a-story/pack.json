@@ -1,0 +1,33 @@
+{
+  "format": "membrick-pack/1",
+  "name": "write-a-story",
+  "description": "Characters, plot, scenes and editing. 16 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/write-a-story/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 16,
+  "sequence": [
+    "write-a-story:choose-the-shape-of-your-story",
+    "write-a-story:make-a-scene-work",
+    "write-a-story:write-better-dialogue",
+    "write-a-story:write-a-mystery-or-crime-story",
+    "write-a-story:write-a-romance-or-love-story",
+    "write-a-story:write-a-thriller",
+    "write-a-story:write-a-horror-story",
+    "write-a-story:write-fantasy-or-science-fiction",
+    "write-a-story:write-historical-fiction",
+    "write-a-story:write-for-children-and-teens",
+    "write-a-story:write-something-funny",
+    "write-a-story:keep-track-of-your-characters-and-world",
+    "write-a-story:turn-your-life-into-a-memoir",
+    "write-a-story:revise-your-first-draft",
+    "write-a-story:write-a-synopsis-of-your-novel",
+    "write-a-story:write-to-a-literary-agent"
+  ],
+  "tags": [
+    "skills",
+    "write-a-story"
+  ]
+}
