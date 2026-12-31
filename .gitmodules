@@ -17,9 +17,11 @@
 [submodule "upstream/cloudflare-security-audit"]
 	path = upstream/cloudflare-security-audit
 	url = https://github.com/cloudflare/security-audit-skill.git
+
 [submodule "upstream/vulnhunter"]
 	path = upstream/vulnhunter
 	url = https://github.com/capitalone/VulnHunter.git
+
 [submodule "upstream/playwright-cli"]
 	path = upstream/playwright-cli
 	url = https://github.com/microsoft/playwright-cli.git
@@ -60,9 +62,21 @@
 	update = none
 	shallow = true
 
+[submodule "community/abullaisi/upwork-skills"]
+	path = community/abullaisi/upwork-skills
+	url = https://github.com/abullaisi/upwork-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/adaptyteam/paywall-expert"]
 	path = community/adaptyteam/paywall-expert
 	url = https://github.com/adaptyteam/paywall-expert.git
+	update = none
+	shallow = true
+
+[submodule "community/adaptyvbio/protein-design-skills"]
+	path = community/adaptyvbio/protein-design-skills
+	url = https://github.com/adaptyvbio/protein-design-skills.git
 	update = none
 	shallow = true
 
@@ -96,9 +110,21 @@
 	update = none
 	shallow = true
 
+[submodule "community/agamm/claude-code-owasp"]
+	path = community/agamm/claude-code-owasp
+	url = https://github.com/agamm/claude-code-owasp.git
+	update = none
+	shallow = true
+
 [submodule "community/Agents365-ai/drawio-skill"]
 	path = community/Agents365-ai/drawio-skill
 	url = https://github.com/Agents365-ai/drawio-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/AgriciDaniel/chatgpt-seo"]
+	path = community/AgriciDaniel/chatgpt-seo
+	url = https://github.com/AgriciDaniel/chatgpt-seo.git
 	update = none
 	shallow = true
 
@@ -120,9 +146,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/AgriciDaniel/claude-seo"]
+	path = community/AgriciDaniel/claude-seo
+	url = https://github.com/AgriciDaniel/claude-seo.git
+	update = none
+	shallow = true
+
 [submodule "community/ahacker-1/cre-agent-skills"]
 	path = community/ahacker-1/cre-agent-skills
 	url = https://github.com/ahacker-1/cre-agent-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/ai-job-search-dev/ai-job-search"]
+	path = community/ai-job-search-dev/ai-job-search
+	url = https://github.com/ai-job-search-dev/ai-job-search.git
+	update = none
+	shallow = true
+
+[submodule "community/AIDevGTM/gtm-cofounder"]
+	path = community/AIDevGTM/gtm-cofounder
+	url = https://github.com/AIDevGTM/gtm-cofounder.git
 	update = none
 	shallow = true
 
@@ -141,6 +185,12 @@
 [submodule "community/aiwithremy/content-principles"]
 	path = community/aiwithremy/content-principles
 	url = https://github.com/aiwithremy/content-principles.git
+	update = none
+	shallow = true
+
+[submodule "community/aiworkskills/wechat-article-skills"]
+	path = community/aiworkskills/wechat-article-skills
+	url = https://github.com/aiworkskills/wechat-article-skills.git
 	update = none
 	shallow = true
 
@@ -168,9 +218,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/alexyc9381/court-skill"]
+	path = community/alexyc9381/court-skill
+	url = https://github.com/alexyc9381/court-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/alexyc9381/hiring-panel-skill"]
+	path = community/alexyc9381/hiring-panel-skill
+	url = https://github.com/alexyc9381/hiring-panel-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/ali2000hos/persian-writing"]
 	path = community/ali2000hos/persian-writing
 	url = https://github.com/ali2000hos/persian-writing.git
+	update = none
+	shallow = true
+
+[submodule "community/AltimateAI/data-engineering-skills"]
+	path = community/AltimateAI/data-engineering-skills
+	url = https://github.com/AltimateAI/data-engineering-skills.git
 	update = none
 	shallow = true
 
@@ -180,15 +248,39 @@
 	update = none
 	shallow = true
 
+[submodule "community/anhnx000/viet-nhu-nguoi"]
+	path = community/anhnx000/viet-nhu-nguoi
+	url = https://github.com/anhnx000/viet-nhu-nguoi.git
+	update = none
+	shallow = true
+
 [submodule "community/antfu/skills"]
 	path = community/antfu/skills
 	url = https://github.com/antfu/skills.git
 	update = none
 	shallow = true
 
+[submodule "community/anthropics/claude-plugins-official"]
+	path = community/anthropics/claude-plugins-official
+	url = https://github.com/anthropics/claude-plugins-official.git
+	update = none
+	shallow = true
+
+[submodule "community/anthropics/financial-services"]
+	path = community/anthropics/financial-services
+	url = https://github.com/anthropics/financial-services.git
+	update = none
+	shallow = true
+
 [submodule "community/antonbabenko/terraform-skill"]
 	path = community/antonbabenko/terraform-skill
 	url = https://github.com/antonbabenko/terraform-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/Aperivue/medsci-skills"]
+	path = community/Aperivue/medsci-skills
+	url = https://github.com/Aperivue/medsci-skills.git
 	update = none
 	shallow = true
 
@@ -210,6 +302,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/appautomaton/document-SKILLs"]
+	path = community/appautomaton/document-SKILLs
+	url = https://github.com/appautomaton/document-SKILLs.git
+	update = none
+	shallow = true
+
 [submodule "community/appeeky/aso-skills"]
 	path = community/appeeky/aso-skills
 	url = https://github.com/appeeky/aso-skills.git
@@ -222,9 +320,21 @@
 	update = none
 	shallow = true
 
+[submodule "community/archlizheng/frontend-slides-editable"]
+	path = community/archlizheng/frontend-slides-editable
+	url = https://github.com/archlizheng/frontend-slides-editable.git
+	update = none
+	shallow = true
+
 [submodule "community/arjun988/blender-skills"]
 	path = community/arjun988/blender-skills
 	url = https://github.com/arjun988/blender-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/arpitg1304/robotics-agent-skills"]
+	path = community/arpitg1304/robotics-agent-skills
+	url = https://github.com/arpitg1304/robotics-agent-skills.git
 	update = none
 	shallow = true
 
@@ -237,6 +347,36 @@
 [submodule "community/artemnovitckii/claude-animation-skills"]
 	path = community/artemnovitckii/claude-animation-skills
 	url = https://github.com/artemnovitckii/claude-animation-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/ArtemXTech/personal-os-skills"]
+	path = community/ArtemXTech/personal-os-skills
+	url = https://github.com/ArtemXTech/personal-os-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/AshExplained/roblox-skills"]
+	path = community/AshExplained/roblox-skills
+	url = https://github.com/AshExplained/roblox-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/Ashutos1997/claude-design-auditor-skill"]
+	path = community/Ashutos1997/claude-design-auditor-skill
+	url = https://github.com/Ashutos1997/claude-design-auditor-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/aspi6246/Claude-Code-Skills-for-Academics"]
+	path = community/aspi6246/Claude-Code-Skills-for-Academics
+	url = https://github.com/aspi6246/Claude-Code-Skills-for-Academics.git
+	update = none
+	shallow = true
+
+[submodule "community/assafkip/claudemy"]
+	path = community/assafkip/claudemy
+	url = https://github.com/assafkip/claudemy.git
 	update = none
 	shallow = true
 
@@ -258,9 +398,51 @@
 	update = none
 	shallow = true
 
+[submodule "community/awesome-skills/code-review-skill"]
+	path = community/awesome-skills/code-review-skill
+	url = https://github.com/awesome-skills/code-review-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/awesome-skills/first-principles-skill"]
+	path = community/awesome-skills/first-principles-skill
+	url = https://github.com/awesome-skills/first-principles-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/awslabs/agent-plugins"]
+	path = community/awslabs/agent-plugins
+	url = https://github.com/awslabs/agent-plugins.git
+	update = none
+	shallow = true
+
+[submodule "community/axtonliu/axton-obsidian-visual-skills"]
+	path = community/axtonliu/axton-obsidian-visual-skills
+	url = https://github.com/axtonliu/axton-obsidian-visual-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/axtonliu/smart-illustrator"]
+	path = community/axtonliu/smart-illustrator
+	url = https://github.com/axtonliu/smart-illustrator.git
+	update = none
+	shallow = true
+
 [submodule "community/ayghri/i-have-adhd"]
 	path = community/ayghri/i-have-adhd
 	url = https://github.com/ayghri/i-have-adhd.git
+	update = none
+	shallow = true
+
+[submodule "community/b1rdmania/hinge-profile-optimizer"]
+	path = community/b1rdmania/hinge-profile-optimizer
+	url = https://github.com/b1rdmania/hinge-profile-optimizer.git
+	update = none
+	shallow = true
+
+[submodule "community/BaratiLab/mechanical-engineering-skills"]
+	path = community/BaratiLab/mechanical-engineering-skills
+	url = https://github.com/BaratiLab/mechanical-engineering-skills.git
 	update = none
 	shallow = true
 
@@ -270,9 +452,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/bestagentkits/motion-video-skill"]
+	path = community/bestagentkits/motion-video-skill
+	url = https://github.com/bestagentkits/motion-video-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/bevibing/socrates-skill"]
+	path = community/bevibing/socrates-skill
+	url = https://github.com/bevibing/socrates-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/bitwize-music-studio/claude-ai-music-skills"]
 	path = community/bitwize-music-studio/claude-ai-music-skills
 	url = https://github.com/bitwize-music-studio/claude-ai-music-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/black-forest-labs/skills"]
+	path = community/black-forest-labs/skills
+	url = https://github.com/black-forest-labs/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/blacktwist/social-media-skills"]
+	path = community/blacktwist/social-media-skills
+	url = https://github.com/blacktwist/social-media-skills.git
 	update = none
 	shallow = true
 
@@ -288,6 +494,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/boraiks/illustrate"]
+	path = community/boraiks/illustrate
+	url = https://github.com/boraiks/illustrate.git
+	update = none
+	shallow = true
+
 [submodule "community/borghei/Claude-Skills"]
 	path = community/borghei/Claude-Skills
 	url = https://github.com/borghei/Claude-Skills.git
@@ -300,9 +512,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/bradfeld/ceos"]
+	path = community/bradfeld/ceos
+	url = https://github.com/bradfeld/ceos.git
+	update = none
+	shallow = true
+
 [submodule "community/brianlee0113/hire-your-mck"]
 	path = community/brianlee0113/hire-your-mck
 	url = https://github.com/brianlee0113/hire-your-mck.git
+	update = none
+	shallow = true
+
+[submodule "community/BRO3886/gtasks"]
+	path = community/BRO3886/gtasks
+	url = https://github.com/BRO3886/gtasks.git
+	update = none
+	shallow = true
+
+[submodule "community/BRO3886/rem"]
+	path = community/BRO3886/rem
+	url = https://github.com/BRO3886/rem.git
 	update = none
 	shallow = true
 
@@ -315,6 +545,30 @@
 [submodule "community/brycewang-stanford/Auto-Empirical-Research-Skills"]
 	path = community/brycewang-stanford/Auto-Empirical-Research-Skills
 	url = https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills.git
+	update = none
+	shallow = true
+
+[submodule "community/BubbleBrainBB/BB-Video"]
+	path = community/BubbleBrainBB/BB-Video
+	url = https://github.com/BubbleBrainBB/BB-Video.git
+	update = none
+	shallow = true
+
+[submodule "community/Calibre-Labs/reforge-ai-evals"]
+	path = community/Calibre-Labs/reforge-ai-evals
+	url = https://github.com/Calibre-Labs/reforge-ai-evals.git
+	update = none
+	shallow = true
+
+[submodule "community/Calix-L/awesome-latex-skills"]
+	path = community/Calix-L/awesome-latex-skills
+	url = https://github.com/Calix-L/awesome-latex-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/CaoGongce02/insight-research-skills"]
+	path = community/CaoGongce02/insight-research-skills
+	url = https://github.com/CaoGongce02/insight-research-skills.git
 	update = none
 	shallow = true
 
@@ -342,9 +596,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/cdmorozov/claude-tutors"]
+	path = community/cdmorozov/claude-tutors
+	url = https://github.com/cdmorozov/claude-tutors.git
+	update = none
+	shallow = true
+
+[submodule "community/ChangWenC/understanding-ladder"]
+	path = community/ChangWenC/understanding-ladder
+	url = https://github.com/ChangWenC/understanding-ladder.git
+	update = none
+	shallow = true
+
 [submodule "community/chrichuang218/ai-learning-coach"]
 	path = community/chrichuang218/ai-learning-coach
 	url = https://github.com/chrichuang218/ai-learning-coach.git
+	update = none
+	shallow = true
+
+[submodule "community/ChromeDevTools/chrome-devtools-mcp"]
+	path = community/ChromeDevTools/chrome-devtools-mcp
+	url = https://github.com/ChromeDevTools/chrome-devtools-mcp.git
 	update = none
 	shallow = true
 
@@ -366,9 +638,63 @@
 	update = none
 	shallow = true
 
+[submodule "community/cjh-solver/MathModeling-Skills-Arsenal"]
+	path = community/cjh-solver/MathModeling-Skills-Arsenal
+	url = https://github.com/cjh-solver/MathModeling-Skills-Arsenal.git
+	update = none
+	shallow = true
+
 [submodule "community/cjpatten/canadian-finance-planner-skill"]
 	path = community/cjpatten/canadian-finance-planner-skill
 	url = https://github.com/cjpatten/canadian-finance-planner-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/CK42BB/vox-explainer-skill"]
+	path = community/CK42BB/vox-explainer-skill
+	url = https://github.com/CK42BB/vox-explainer-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/claesbackman/AI-research-feedback"]
+	path = community/claesbackman/AI-research-feedback
+	url = https://github.com/claesbackman/AI-research-feedback.git
+	update = none
+	shallow = true
+
+[submodule "community/clawyi-com/china-market-data"]
+	path = community/clawyi-com/china-market-data
+	url = https://github.com/clawyi-com/china-market-data.git
+	update = none
+	shallow = true
+
+[submodule "community/cLin-c/paper-skill"]
+	path = community/cLin-c/paper-skill
+	url = https://github.com/cLin-c/paper-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/cloveric/claude-drawing-skill"]
+	path = community/cloveric/claude-drawing-skill
+	url = https://github.com/cloveric/claude-drawing-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/Cocoon-AI/architecture-diagram-generator"]
+	path = community/Cocoon-AI/architecture-diagram-generator
+	url = https://github.com/Cocoon-AI/architecture-diagram-generator.git
+	update = none
+	shallow = true
+
+[submodule "community/cognyai/claude-code-marketing-skills"]
+	path = community/cognyai/claude-code-marketing-skills
+	url = https://github.com/cognyai/claude-code-marketing-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/coleam00/skills"]
+	path = community/coleam00/skills
+	url = https://github.com/coleam00/skills.git
 	update = none
 	shallow = true
 
@@ -396,6 +722,30 @@
 	update = none
 	shallow = true
 
+[submodule "community/CosmoBlk/email-marketing-bible"]
+	path = community/CosmoBlk/email-marketing-bible
+	url = https://github.com/CosmoBlk/email-marketing-bible.git
+	update = none
+	shallow = true
+
+[submodule "community/criptogus/juridico-open"]
+	path = community/criptogus/juridico-open
+	url = https://github.com/criptogus/juridico-open.git
+	update = none
+	shallow = true
+
+[submodule "community/czlonkowski/n8n-skills"]
+	path = community/czlonkowski/n8n-skills
+	url = https://github.com/czlonkowski/n8n-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/dadederk/iOS-Accessibility-Agent-Skill"]
+	path = community/dadederk/iOS-Accessibility-Agent-Skill
+	url = https://github.com/dadederk/iOS-Accessibility-Agent-Skill.git
+	update = none
+	shallow = true
+
 [submodule "community/danilo-znamerovszkij/draw-your-font"]
 	path = community/danilo-znamerovszkij/draw-your-font
 	url = https://github.com/danilo-znamerovszkij/draw-your-font.git
@@ -408,9 +758,51 @@
 	update = none
 	shallow = true
 
+[submodule "community/danyuchn/asd-ste100-skill"]
+	path = community/danyuchn/asd-ste100-skill
+	url = https://github.com/danyuchn/asd-ste100-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/danyuchn/iso-24495-skill"]
 	path = community/danyuchn/iso-24495-skill
 	url = https://github.com/danyuchn/iso-24495-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/datadog-labs/agent-skills"]
+	path = community/datadog-labs/agent-skills
+	url = https://github.com/datadog-labs/agent-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction"]
+	path = community/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction
+	url = https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction.git
+	update = none
+	shallow = true
+
+[submodule "community/davidortinau/maui-skills"]
+	path = community/davidortinau/maui-skills
+	url = https://github.com/davidortinau/maui-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/Davidvandijcke/coarse"]
+	path = community/Davidvandijcke/coarse
+	url = https://github.com/Davidvandijcke/coarse.git
+	update = none
+	shallow = true
+
+[submodule "community/daxaur/openpaw"]
+	path = community/daxaur/openpaw
+	url = https://github.com/daxaur/openpaw.git
+	update = none
+	shallow = true
+
+[submodule "community/dbt-labs/dbt-agent-skills"]
+	path = community/dbt-labs/dbt-agent-skills
+	url = https://github.com/dbt-labs/dbt-agent-skills.git
 	update = none
 	shallow = true
 
@@ -462,6 +854,18 @@
 	update = none
 	shallow = true
 
+[submodule "community/docker/skills"]
+	path = community/docker/skills
+	url = https://github.com/docker/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/docwriter-org/plain-writing-skill"]
+	path = community/docwriter-org/plain-writing-skill
+	url = https://github.com/docwriter-org/plain-writing-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/DogInfantry/claude-skill-management-consultant-B1"]
 	path = community/DogInfantry/claude-skill-management-consultant-B1
 	url = https://github.com/DogInfantry/claude-skill-management-consultant-B1.git
@@ -471,6 +875,18 @@
 [submodule "community/dominikmartn/hue"]
 	path = community/dominikmartn/hue
 	url = https://github.com/dominikmartn/hue.git
+	update = none
+	shallow = true
+
+[submodule "community/dominikmartn/nothing-design-skill"]
+	path = community/dominikmartn/nothing-design-skill
+	url = https://github.com/dominikmartn/nothing-design-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/Donchitos/Claude-Code-Game-Studios"]
+	path = community/Donchitos/Claude-Code-Game-Studios
+	url = https://github.com/Donchitos/Claude-Code-Game-Studios.git
 	update = none
 	shallow = true
 
@@ -492,9 +908,51 @@
 	update = none
 	shallow = true
 
+[submodule "community/DrCatHicks/learning-opportunities"]
+	path = community/DrCatHicks/learning-opportunities
+	url = https://github.com/DrCatHicks/learning-opportunities.git
+	update = none
+	shallow = true
+
+[submodule "community/dream-num/skills"]
+	path = community/dream-num/skills
+	url = https://github.com/dream-num/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/dualface/ste-zh"]
+	path = community/dualface/ste-zh
+	url = https://github.com/dualface/ste-zh.git
+	update = none
+	shallow = true
+
+[submodule "community/dylanfeltus/skills"]
+	path = community/dylanfeltus/skills
+	url = https://github.com/dylanfeltus/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/dylantarre/animation-principles"]
+	path = community/dylantarre/animation-principles
+	url = https://github.com/dylantarre/animation-principles.git
+	update = none
+	shallow = true
+
+[submodule "community/educlopez/ui-craft"]
+	path = community/educlopez/ui-craft
+	url = https://github.com/educlopez/ui-craft.git
+	update = none
+	shallow = true
+
 [submodule "community/EL4CTEO/blender-skills"]
 	path = community/EL4CTEO/blender-skills
 	url = https://github.com/EL4CTEO/blender-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/elastic/agent-skills"]
+	path = community/elastic/agent-skills
+	url = https://github.com/elastic/agent-skills.git
 	update = none
 	shallow = true
 
@@ -516,6 +974,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/EpicGames/unreal-engine-skills-for-claude-code-plugin"]
+	path = community/EpicGames/unreal-engine-skills-for-claude-code-plugin
+	url = https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin.git
+	update = none
+	shallow = true
+
 [submodule "community/epoko77-ai/im-not-ai"]
 	path = community/epoko77-ai/im-not-ai
 	url = https://github.com/epoko77-ai/im-not-ai.git
@@ -525,6 +989,12 @@
 [submodule "community/EricJujianZou/rederive"]
 	path = community/EricJujianZou/rederive
 	url = https://github.com/EricJujianZou/rederive.git
+	update = none
+	shallow = true
+
+[submodule "community/eternity4719/HowToLiveBetter"]
+	path = community/eternity4719/HowToLiveBetter
+	url = https://github.com/eternity4719/HowToLiveBetter.git
 	update = none
 	shallow = true
 
@@ -543,6 +1013,42 @@
 [submodule "community/expo/skills"]
 	path = community/expo/skills
 	url = https://github.com/expo/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/f/family-migration-story"]
+	path = community/f/family-migration-story
+	url = https://github.com/f/family-migration-story.git
+	update = none
+	shallow = true
+
+[submodule "community/fatihaydost/brand-identity-skill"]
+	path = community/fatihaydost/brand-identity-skill
+	url = https://github.com/fatihaydost/brand-identity-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/FavioVazquez/showtime"]
+	path = community/FavioVazquez/showtime
+	url = https://github.com/FavioVazquez/showtime.git
+	update = none
+	shallow = true
+
+[submodule "community/fcakyon/labrat"]
+	path = community/fcakyon/labrat
+	url = https://github.com/fcakyon/labrat.git
+	update = none
+	shallow = true
+
+[submodule "community/feature-sliced/skills"]
+	path = community/feature-sliced/skills
+	url = https://github.com/feature-sliced/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/FeedHive/ai-slop-detector"]
+	path = community/FeedHive/ai-slop-detector
+	url = https://github.com/FeedHive/ai-slop-detector.git
 	update = none
 	shallow = true
 
@@ -570,6 +1076,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/flonat/flonat-research"]
+	path = community/flonat/flonat-research
+	url = https://github.com/flonat/flonat-research.git
+	update = none
+	shallow = true
+
 [submodule "community/forcedotcom/sf-skills"]
 	path = community/forcedotcom/sf-skills
 	url = https://github.com/forcedotcom/sf-skills.git
@@ -588,9 +1100,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/Gamezxz/pixel-art-studio"]
+	path = community/Gamezxz/pixel-art-studio
+	url = https://github.com/Gamezxz/pixel-art-studio.git
+	update = none
+	shallow = true
+
+[submodule "community/Gaoyuan-0423/biomedical-paper-reader"]
+	path = community/Gaoyuan-0423/biomedical-paper-reader
+	url = https://github.com/Gaoyuan-0423/biomedical-paper-reader.git
+	update = none
+	shallow = true
+
 [submodule "community/Garinmckayl/anima"]
 	path = community/Garinmckayl/anima
 	url = https://github.com/Garinmckayl/anima.git
+	update = none
+	shallow = true
+
+[submodule "community/garrettjsmith/localseoskills"]
+	path = community/garrettjsmith/localseoskills
+	url = https://github.com/garrettjsmith/localseoskills.git
 	update = none
 	shallow = true
 
@@ -603,6 +1133,12 @@
 [submodule "community/GaZmagik/iso-24495"]
 	path = community/GaZmagik/iso-24495
 	url = https://github.com/GaZmagik/iso-24495.git
+	update = none
+	shallow = true
+
+[submodule "community/geekjourneyx/agora"]
+	path = community/geekjourneyx/agora
+	url = https://github.com/geekjourneyx/agora.git
 	update = none
 	shallow = true
 
@@ -624,9 +1160,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/glacierphonk/naming"]
+	path = community/glacierphonk/naming
+	url = https://github.com/glacierphonk/naming.git
+	update = none
+	shallow = true
+
 [submodule "community/gnekt/My-Brain-Is-Full-Crew"]
 	path = community/gnekt/My-Brain-Is-Full-Crew
 	url = https://github.com/gnekt/My-Brain-Is-Full-Crew.git
+	update = none
+	shallow = true
+
+[submodule "community/Golden2002/legal-research-skill"]
+	path = community/Golden2002/legal-research-skill
+	url = https://github.com/Golden2002/legal-research-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/google-deepmind/science-skills"]
+	path = community/google-deepmind/science-skills
+	url = https://github.com/google-deepmind/science-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/google-gemini/gemini-skills"]
+	path = community/google-gemini/gemini-skills
+	url = https://github.com/google-gemini/gemini-skills.git
 	update = none
 	shallow = true
 
@@ -648,9 +1208,87 @@
 	update = none
 	shallow = true
 
+[submodule "community/goSprinto/compliance-skills"]
+	path = community/goSprinto/compliance-skills
+	url = https://github.com/goSprinto/compliance-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/goul4rt/lgpd-skills"]
+	path = community/goul4rt/lgpd-skills
+	url = https://github.com/goul4rt/lgpd-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/greensock/gsap-skills"]
+	path = community/greensock/gsap-skills
+	url = https://github.com/greensock/gsap-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/groovesheet/groovesheet-plugins"]
+	path = community/groovesheet/groovesheet-plugins
+	url = https://github.com/groovesheet/groovesheet-plugins.git
+	update = none
+	shallow = true
+
+[submodule "community/growthack88/growth-marketing-os"]
+	path = community/growthack88/growth-marketing-os
+	url = https://github.com/growthack88/growth-marketing-os.git
+	update = none
+	shallow = true
+
+[submodule "community/growthenginenowoslawski/coldoutboundskills"]
+	path = community/growthenginenowoslawski/coldoutboundskills
+	url = https://github.com/growthenginenowoslawski/coldoutboundskills.git
+	update = none
+	shallow = true
+
+[submodule "community/guilhermealvestech/carrossel-skill"]
+	path = community/guilhermealvestech/carrossel-skill
+	url = https://github.com/guilhermealvestech/carrossel-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/haiderfarooq3/khan-explainer"]
+	path = community/haiderfarooq3/khan-explainer
+	url = https://github.com/haiderfarooq3/khan-explainer.git
+	update = none
+	shallow = true
+
+[submodule "community/haiderfarooq3/paper-reel"]
+	path = community/haiderfarooq3/paper-reel
+	url = https://github.com/haiderfarooq3/paper-reel.git
+	update = none
+	shallow = true
+
+[submodule "community/hanlulong/econ-writing-skill"]
+	path = community/hanlulong/econ-writing-skill
+	url = https://github.com/hanlulong/econ-writing-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/Haojae/scipilot-figure-skill"]
+	path = community/Haojae/scipilot-figure-skill
+	url = https://github.com/Haojae/scipilot-figure-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/haowjy/creative-writing-skills"]
+	path = community/haowjy/creative-writing-skills
+	url = https://github.com/haowjy/creative-writing-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/Hazenix/interview-prep-skills"]
 	path = community/Hazenix/interview-prep-skills
 	url = https://github.com/Hazenix/interview-prep-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/heptameta/heptabase-cli-skills"]
+	path = community/heptameta/heptabase-cli-skills
+	url = https://github.com/heptameta/heptabase-cli-skills.git
 	update = none
 	shallow = true
 
@@ -666,9 +1304,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/heygen-com/skills"]
+	path = community/heygen-com/skills
+	url = https://github.com/heygen-com/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/hezkvectory/hermes-edu-skills"]
+	path = community/hezkvectory/hermes-edu-skills
+	url = https://github.com/hezkvectory/hermes-edu-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/himself65/finance-skills"]
 	path = community/himself65/finance-skills
 	url = https://github.com/himself65/finance-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/hiyeshu/codeck"]
+	path = community/hiyeshu/codeck
+	url = https://github.com/hiyeshu/codeck.git
 	update = none
 	shallow = true
 
@@ -678,9 +1334,39 @@
 	update = none
 	shallow = true
 
+[submodule "community/huggingface/skills"]
+	path = community/huggingface/skills
+	url = https://github.com/huggingface/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/HughYau/qiushi-skill"]
+	path = community/HughYau/qiushi-skill
+	url = https://github.com/HughYau/qiushi-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/hugohe3/ppt-master"]
+	path = community/hugohe3/ppt-master
+	url = https://github.com/hugohe3/ppt-master.git
+	update = none
+	shallow = true
+
 [submodule "community/hyhmrright/brooks-lint"]
 	path = community/hyhmrright/brooks-lint
 	url = https://github.com/hyhmrright/brooks-lint.git
+	update = none
+	shallow = true
+
+[submodule "community/hyperfx-ai/marketing-skills"]
+	path = community/hyperfx-ai/marketing-skills
+	url = https://github.com/hyperfx-ai/marketing-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/iannuttall/seo"]
+	path = community/iannuttall/seo
+	url = https://github.com/iannuttall/seo.git
 	update = none
 	shallow = true
 
@@ -693,6 +1379,12 @@
 [submodule "community/iart-ai/motion-skills"]
 	path = community/iart-ai/motion-skills
 	url = https://github.com/iart-ai/motion-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/IdentityCop/car-negotiation-skill"]
+	path = community/IdentityCop/car-negotiation-skill
+	url = https://github.com/IdentityCop/car-negotiation-skill.git
 	update = none
 	shallow = true
 
@@ -720,15 +1412,51 @@
 	update = none
 	shallow = true
 
+[submodule "community/Intelfy-Co/virality-skills"]
+	path = community/Intelfy-Co/virality-skills
+	url = https://github.com/Intelfy-Co/virality-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/intercom/2x-skills"]
 	path = community/intercom/2x-skills
 	url = https://github.com/intercom/2x-skills.git
 	update = none
 	shallow = true
 
+[submodule "community/intincrab/blueprint"]
+	path = community/intincrab/blueprint
+	url = https://github.com/intincrab/blueprint.git
+	update = none
+	shallow = true
+
+[submodule "community/iOfficeAI/OfficeCLI"]
+	path = community/iOfficeAI/OfficeCLI
+	url = https://github.com/iOfficeAI/OfficeCLI.git
+	update = none
+	shallow = true
+
+[submodule "community/irinabuht12-oss/email-campaigns-claude"]
+	path = community/irinabuht12-oss/email-campaigns-claude
+	url = https://github.com/irinabuht12-oss/email-campaigns-claude.git
+	update = none
+	shallow = true
+
+[submodule "community/IsaacEryn/humanizer-ko"]
+	path = community/IsaacEryn/humanizer-ko
+	url = https://github.com/IsaacEryn/humanizer-ko.git
+	update = none
+	shallow = true
+
 [submodule "community/ItsssssJack/power-design"]
 	path = community/ItsssssJack/power-design
 	url = https://github.com/ItsssssJack/power-design.git
+	update = none
+	shallow = true
+
+[submodule "community/j3lte/dutch-data"]
+	path = community/j3lte/dutch-data
+	url = https://github.com/j3lte/dutch-data.git
 	update = none
 	shallow = true
 
@@ -759,6 +1487,12 @@
 [submodule "community/Jakeschincariol/linkedin-agent-skill"]
 	path = community/Jakeschincariol/linkedin-agent-skill
 	url = https://github.com/Jakeschincariol/linkedin-agent-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/Jakeschincariol/promptmaster-skill"]
+	path = community/Jakeschincariol/promptmaster-skill
+	url = https://github.com/Jakeschincariol/promptmaster-skill.git
 	update = none
 	shallow = true
 
@@ -804,9 +1538,21 @@
 	update = none
 	shallow = true
 
+[submodule "community/JeffLi1993/seo-audit-skill"]
+	path = community/JeffLi1993/seo-audit-skill
+	url = https://github.com/JeffLi1993/seo-audit-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/jianshuo/claude-skills"]
 	path = community/jianshuo/claude-skills
 	url = https://github.com/jianshuo/claude-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/JimmyLv/bibigpt-skill"]
+	path = community/JimmyLv/bibigpt-skill
+	url = https://github.com/JimmyLv/bibigpt-skill.git
 	update = none
 	shallow = true
 
@@ -816,9 +1562,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/jtrackingai/analytics-tracking-automation"]
+	path = community/jtrackingai/analytics-tracking-automation
+	url = https://github.com/jtrackingai/analytics-tracking-automation.git
+	update = none
+	shallow = true
+
+[submodule "community/jtydhr88/lyric-writing-skills"]
+	path = community/jtydhr88/lyric-writing-skills
+	url = https://github.com/jtydhr88/lyric-writing-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/jtydhr88/screenwriting-skills"]
 	path = community/jtydhr88/screenwriting-skills
 	url = https://github.com/jtydhr88/screenwriting-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/julianoczkowski/designer-skills"]
+	path = community/julianoczkowski/designer-skills
+	url = https://github.com/julianoczkowski/designer-skills.git
 	update = none
 	shallow = true
 
@@ -831,6 +1595,12 @@
 [submodule "community/jwangkun/claude-for-financial-services-cn"]
 	path = community/jwangkun/claude-for-financial-services-cn
 	url = https://github.com/jwangkun/claude-for-financial-services-cn.git
+	update = none
+	shallow = true
+
+[submodule "community/jxtse/scientific-research-skills"]
+	path = community/jxtse/scientific-research-skills
+	url = https://github.com/jxtse/scientific-research-skills.git
 	update = none
 	shallow = true
 
@@ -852,9 +1622,63 @@
 	update = none
 	shallow = true
 
+[submodule "community/KalarisLabs/research-agent-skills"]
+	path = community/KalarisLabs/research-agent-skills
+	url = https://github.com/KalarisLabs/research-agent-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/kangise/ecommerce-ai-skills"]
+	path = community/kangise/ecommerce-ai-skills
+	url = https://github.com/kangise/ecommerce-ai-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/Kappaemme-git/codex-startup-pressure-test-skill"]
+	path = community/Kappaemme-git/codex-startup-pressure-test-skill
+	url = https://github.com/Kappaemme-git/codex-startup-pressure-test-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/kar2phi/video-lens"]
+	path = community/kar2phi/video-lens
+	url = https://github.com/kar2phi/video-lens.git
+	update = none
+	shallow = true
+
+[submodule "community/karanb192/algo-sensei"]
+	path = community/karanb192/algo-sensei
+	url = https://github.com/karanb192/algo-sensei.git
+	update = none
+	shallow = true
+
+[submodule "community/karanb192/itr-wala"]
+	path = community/karanb192/itr-wala
+	url = https://github.com/karanb192/itr-wala.git
+	update = none
+	shallow = true
+
+[submodule "community/kelano86/reverse-video"]
+	path = community/kelano86/reverse-video
+	url = https://github.com/kelano86/reverse-video.git
+	update = none
+	shallow = true
+
+[submodule "community/kfchou/wiki-skills"]
+	path = community/kfchou/wiki-skills
+	url = https://github.com/kfchou/wiki-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/kharmanskyi/open-steps"]
 	path = community/kharmanskyi/open-steps
 	url = https://github.com/kharmanskyi/open-steps.git
+	update = none
+	shallow = true
+
+[submodule "community/kimlawtech/korean-jangbu-for"]
+	path = community/kimlawtech/korean-jangbu-for
+	url = https://github.com/kimlawtech/korean-jangbu-for.git
 	update = none
 	shallow = true
 
@@ -867,6 +1691,12 @@
 [submodule "community/kklimuk/docx-cli"]
 	path = community/kklimuk/docx-cli
 	url = https://github.com/kklimuk/docx-cli.git
+	update = none
+	shallow = true
+
+[submodule "community/komal-SkyNET/claude-skill-homeassistant"]
+	path = community/komal-SkyNET/claude-skill-homeassistant
+	url = https://github.com/komal-SkyNET/claude-skill-homeassistant.git
 	update = none
 	shallow = true
 
@@ -900,9 +1730,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/Learning-Bayesian-Statistics/baygent-skills"]
+	path = community/Learning-Bayesian-Statistics/baygent-skills
+	url = https://github.com/Learning-Bayesian-Statistics/baygent-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/leonardomso/rust-skills"]
+	path = community/leonardomso/rust-skills
+	url = https://github.com/leonardomso/rust-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/Leonxlnx/taste-skill"]
 	path = community/Leonxlnx/taste-skill
 	url = https://github.com/Leonxlnx/taste-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/LeoStehlik/no-slop-ui"]
+	path = community/LeoStehlik/no-slop-ui
+	url = https://github.com/LeoStehlik/no-slop-ui.git
 	update = none
 	shallow = true
 
@@ -918,9 +1766,51 @@
 	update = none
 	shallow = true
 
+[submodule "community/liuliu667/cram-engine"]
+	path = community/liuliu667/cram-engine
+	url = https://github.com/liuliu667/cram-engine.git
+	update = none
+	shallow = true
+
+[submodule "community/liyupi/ai-promo-video-maker"]
+	path = community/liyupi/ai-promo-video-maker
+	url = https://github.com/liyupi/ai-promo-video-maker.git
+	update = none
+	shallow = true
+
 [submodule "community/LottieFiles/motion-design-skill"]
 	path = community/LottieFiles/motion-design-skill
 	url = https://github.com/LottieFiles/motion-design-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/louisedesadeleer/clipify"]
+	path = community/louisedesadeleer/clipify
+	url = https://github.com/louisedesadeleer/clipify.git
+	update = none
+	shallow = true
+
+[submodule "community/LukasNiessen/kubernetes-skill"]
+	path = community/LukasNiessen/kubernetes-skill
+	url = https://github.com/LukasNiessen/kubernetes-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/luwill/research-skills"]
+	path = community/luwill/research-skills
+	url = https://github.com/luwill/research-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/lynote-ai/ai-study-guide-maker"]
+	path = community/lynote-ai/ai-study-guide-maker
+	url = https://github.com/lynote-ai/ai-study-guide-maker.git
+	update = none
+	shallow = true
+
+[submodule "community/m4vic/socratic"]
+	path = community/m4vic/socratic
+	url = https://github.com/m4vic/socratic.git
 	update = none
 	shallow = true
 
@@ -930,15 +1820,57 @@
 	update = none
 	shallow = true
 
+[submodule "community/MakeMyClip/editor"]
+	path = community/MakeMyClip/editor
+	url = https://github.com/MakeMyClip/editor.git
+	update = none
+	shallow = true
+
+[submodule "community/makenotion/skills"]
+	path = community/makenotion/skills
+	url = https://github.com/makenotion/skills.git
+	update = none
+	shallow = true
+
 [submodule "community/mankidev/antialgorithm"]
 	path = community/mankidev/antialgorithm
 	url = https://github.com/mankidev/antialgorithm.git
 	update = none
 	shallow = true
 
+[submodule "community/maplibre/maplibre-agent-skills"]
+	path = community/maplibre/maplibre-agent-skills
+	url = https://github.com/maplibre/maplibre-agent-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/marcosmodly/marketing-skill"]
+	path = community/marcosmodly/marketing-skill
+	url = https://github.com/marcosmodly/marketing-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/marimo-team/skills"]
+	path = community/marimo-team/skills
+	url = https://github.com/marimo-team/skills.git
+	update = none
+	shallow = true
+
 [submodule "community/marmbiz/humanizer-de"]
 	path = community/marmbiz/humanizer-de
 	url = https://github.com/marmbiz/humanizer-de.git
+	update = none
+	shallow = true
+
+[submodule "community/MarsZ42/OrbitOS"]
+	path = community/MarsZ42/OrbitOS
+	url = https://github.com/MarsZ42/OrbitOS.git
+	update = none
+	shallow = true
+
+[submodule "community/Master-cai/Research-Paper-Writing-Skills"]
+	path = community/Master-cai/Research-Paper-Writing-Skills
+	url = https://github.com/Master-cai/Research-Paper-Writing-Skills.git
 	update = none
 	shallow = true
 
@@ -954,9 +1886,39 @@
 	update = none
 	shallow = true
 
+[submodule "community/Melvynx/video-agent-skills"]
+	path = community/Melvynx/video-agent-skills
+	url = https://github.com/Melvynx/video-agent-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/MengTo/Skills"]
 	path = community/MengTo/Skills
 	url = https://github.com/MengTo/Skills.git
+	update = none
+	shallow = true
+
+[submodule "community/meodai/skill.color-expert"]
+	path = community/meodai/skill.color-expert
+	url = https://github.com/meodai/skill.color-expert.git
+	update = none
+	shallow = true
+
+[submodule "community/mhfed/vn-law-check"]
+	path = community/mhfed/vn-law-check
+	url = https://github.com/mhfed/vn-law-check.git
+	update = none
+	shallow = true
+
+[submodule "community/Mhrnqaruni/ai-agent-skill-architectural-concept-design"]
+	path = community/Mhrnqaruni/ai-agent-skill-architectural-concept-design
+	url = https://github.com/Mhrnqaruni/ai-agent-skill-architectural-concept-design.git
+	update = none
+	shallow = true
+
+[submodule "community/michalparkola/tapestry-skills"]
+	path = community/michalparkola/tapestry-skills
+	url = https://github.com/michalparkola/tapestry-skills.git
 	update = none
 	shallow = true
 
@@ -966,9 +1928,63 @@
 	update = none
 	shallow = true
 
+[submodule "community/microsoft/win-dev-skills"]
+	path = community/microsoft/win-dev-skills
+	url = https://github.com/microsoft/win-dev-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/MicrosoftDocs/Agent-Skills"]
+	path = community/MicrosoftDocs/Agent-Skills
+	url = https://github.com/MicrosoftDocs/Agent-Skills.git
+	update = none
+	shallow = true
+
 [submodule "community/mikehasa/golive-skill"]
 	path = community/mikehasa/golive-skill
 	url = https://github.com/mikehasa/golive-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/Mingo07-dev/Clean_your_phone"]
+	path = community/Mingo07-dev/Clean_your_phone
+	url = https://github.com/Mingo07-dev/Clean_your_phone.git
+	update = none
+	shallow = true
+
+[submodule "community/minhnv0807/ai-business-skills"]
+	path = community/minhnv0807/ai-business-skills
+	url = https://github.com/minhnv0807/ai-business-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/mirli-ai/soundbox"]
+	path = community/mirli-ai/soundbox
+	url = https://github.com/mirli-ai/soundbox.git
+	update = none
+	shallow = true
+
+[submodule "community/miroapp/miro-ai"]
+	path = community/miroapp/miro-ai
+	url = https://github.com/miroapp/miro-ai.git
+	update = none
+	shallow = true
+
+[submodule "community/mkosir/typescript-style-guide"]
+	path = community/mkosir/typescript-style-guide
+	url = https://github.com/mkosir/typescript-style-guide.git
+	update = none
+	shallow = true
+
+[submodule "community/mlunato47/claude-grc-plugin"]
+	path = community/mlunato47/claude-grc-plugin
+	url = https://github.com/mlunato47/claude-grc-plugin.git
+	update = none
+	shallow = true
+
+[submodule "community/mocasus/unprompted"]
+	path = community/mocasus/unprompted
+	url = https://github.com/mocasus/unprompted.git
 	update = none
 	shallow = true
 
@@ -984,6 +2000,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/mubix/cyber-resume-reviewer-skill"]
+	path = community/mubix/cyber-resume-reviewer-skill
+	url = https://github.com/mubix/cyber-resume-reviewer-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/muratcankoylan/Agent-Skills-for-Context-Engineering"]
 	path = community/muratcankoylan/Agent-Skills-for-Context-Engineering
 	url = https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git
@@ -996,9 +2018,21 @@
 	update = none
 	shallow = true
 
+[submodule "community/mykpono/ultimate-seo-geo"]
+	path = community/mykpono/ultimate-seo-geo
+	url = https://github.com/mykpono/ultimate-seo-geo.git
+	update = none
+	shallow = true
+
 [submodule "community/N1arko/redaktura-skills"]
 	path = community/N1arko/redaktura-skills
 	url = https://github.com/N1arko/redaktura-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/naheel0/dev-skills"]
+	path = community/naheel0/dev-skills
+	url = https://github.com/naheel0/dev-skills.git
 	update = none
 	shallow = true
 
@@ -1014,6 +2048,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/Newuxtreme/watch-video-skill"]
+	path = community/Newuxtreme/watch-video-skill
+	url = https://github.com/Newuxtreme/watch-video-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/nexscope-ai/Amazon-Skills"]
 	path = community/nexscope-ai/Amazon-Skills
 	url = https://github.com/nexscope-ai/Amazon-Skills.git
@@ -1026,6 +2066,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/nextlevelbuilder/ui-ux-pro-max-skill"]
+	path = community/nextlevelbuilder/ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/nicobailon/visual-explainer"]
 	path = community/nicobailon/visual-explainer
 	url = https://github.com/nicobailon/visual-explainer.git
@@ -1035,6 +2081,18 @@
 [submodule "community/nidhinjs/prompt-master"]
 	path = community/nidhinjs/prompt-master
 	url = https://github.com/nidhinjs/prompt-master.git
+	update = none
+	shallow = true
+
+[submodule "community/nimrodfisher/data-analytics-skills"]
+	path = community/nimrodfisher/data-analytics-skills
+	url = https://github.com/nimrodfisher/data-analytics-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/nishant-Tiwari24/cracked"]
+	path = community/nishant-Tiwari24/cracked
+	url = https://github.com/nishant-Tiwari24/cracked.git
 	update = none
 	shallow = true
 
@@ -1056,6 +2114,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/Nutlope/hallmark"]
+	path = community/Nutlope/hallmark
+	url = https://github.com/Nutlope/hallmark.git
+	update = none
+	shallow = true
+
 [submodule "community/NVIDIA/skills"]
 	path = community/NVIDIA/skills
 	url = https://github.com/NVIDIA/skills.git
@@ -1065,6 +2129,12 @@
 [submodule "community/NVIDIA/SkillSpector"]
 	path = community/NVIDIA/SkillSpector
 	url = https://github.com/NVIDIA/SkillSpector.git
+	update = none
+	shallow = true
+
+[submodule "community/Nyxera0x/blueprint"]
+	path = community/Nyxera0x/blueprint
+	url = https://github.com/Nyxera0x/blueprint.git
 	update = none
 	shallow = true
 
@@ -1086,6 +2156,24 @@
 	update = none
 	shallow = true
 
+[submodule "community/oil-oil/oil-icon"]
+	path = community/oil-oil/oil-icon
+	url = https://github.com/oil-oil/oil-icon.git
+	update = none
+	shallow = true
+
+[submodule "community/oil-oil/oil-slide"]
+	path = community/oil-oil/oil-slide
+	url = https://github.com/oil-oil/oil-slide.git
+	update = none
+	shallow = true
+
+[submodule "community/OmidZamani/dspy-skills"]
+	path = community/OmidZamani/dspy-skills
+	url = https://github.com/OmidZamani/dspy-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/OneWave-AI/claude-skills"]
 	path = community/OneWave-AI/claude-skills
 	url = https://github.com/OneWave-AI/claude-skills.git
@@ -1104,9 +2192,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/op7418/Humanizer-zh"]
+	path = community/op7418/Humanizer-zh
+	url = https://github.com/op7418/Humanizer-zh.git
+	update = none
+	shallow = true
+
+[submodule "community/openaccountant/skills"]
+	path = community/openaccountant/skills
+	url = https://github.com/openaccountant/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/OpenClaudia/openclaudia-skills"]
+	path = community/OpenClaudia/openclaudia-skills
+	url = https://github.com/OpenClaudia/openclaudia-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/OptimNow/cloud-finops-skills"]
 	path = community/OptimNow/cloud-finops-skills
 	url = https://github.com/OptimNow/cloud-finops-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/oreo-design/doodle-icons"]
+	path = community/oreo-design/doodle-icons
+	url = https://github.com/oreo-design/doodle-icons.git
 	update = none
 	shallow = true
 
@@ -1119,6 +2231,18 @@
 [submodule "community/Owl-Listener/designer-skills"]
 	path = community/Owl-Listener/designer-skills
 	url = https://github.com/Owl-Listener/designer-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/owoevan-dev/music-skill"]
+	path = community/owoevan-dev/music-skill
+	url = https://github.com/owoevan-dev/music-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/owoevan-dev/sfx-skill"]
+	path = community/owoevan-dev/sfx-skill
+	url = https://github.com/owoevan-dev/sfx-skill.git
 	update = none
 	shallow = true
 
@@ -1140,9 +2264,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/PenglongHuang/chinese-novelist-skill"]
+	path = community/PenglongHuang/chinese-novelist-skill
+	url = https://github.com/PenglongHuang/chinese-novelist-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/phaserjs/phaser"]
+	path = community/phaserjs/phaser
+	url = https://github.com/phaserjs/phaser.git
+	update = none
+	shallow = true
+
 [submodule "community/phuryn/pm-skills"]
 	path = community/phuryn/pm-skills
 	url = https://github.com/phuryn/pm-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/phuryn/work-humanizer"]
+	path = community/phuryn/work-humanizer
+	url = https://github.com/phuryn/work-humanizer.git
+	update = none
+	shallow = true
+
+[submodule "community/planetscale/database-skills"]
+	path = community/planetscale/database-skills
+	url = https://github.com/planetscale/database-skills.git
 	update = none
 	shallow = true
 
@@ -1152,9 +2300,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/pqthangv/AutoInternshipClaude"]
+	path = community/pqthangv/AutoInternshipClaude
+	url = https://github.com/pqthangv/AutoInternshipClaude.git
+	update = none
+	shallow = true
+
+[submodule "community/prathameshagrawal/design-anti-slop"]
+	path = community/prathameshagrawal/design-anti-slop
+	url = https://github.com/prathameshagrawal/design-anti-slop.git
+	update = none
+	shallow = true
+
+[submodule "community/product-on-purpose/pm-skills"]
+	path = community/product-on-purpose/pm-skills
+	url = https://github.com/product-on-purpose/pm-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/proficientlyjobs/proficiently-claude-skills"]
 	path = community/proficientlyjobs/proficiently-claude-skills
 	url = https://github.com/proficientlyjobs/proficiently-claude-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/proyecto26/system-design-skills"]
+	path = community/proyecto26/system-design-skills
+	url = https://github.com/proyecto26/system-design-skills.git
 	update = none
 	shallow = true
 
@@ -1164,9 +2336,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/qbeka/jev-job-search"]
+	path = community/qbeka/jev-job-search
+	url = https://github.com/qbeka/jev-job-search.git
+	update = none
+	shallow = true
+
+[submodule "community/QinghongLin/data2story-skill"]
+	path = community/QinghongLin/data2story-skill
+	url = https://github.com/QinghongLin/data2story-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/QingYunA/answer-me-with-html"]
 	path = community/QingYunA/answer-me-with-html
 	url = https://github.com/QingYunA/answer-me-with-html.git
+	update = none
+	shallow = true
+
+[submodule "community/qualixar/brief2mp4"]
+	path = community/qualixar/brief2mp4
+	url = https://github.com/qualixar/brief2mp4.git
+	update = none
+	shallow = true
+
+[submodule "community/quodsoler/unreal-engine-skills"]
+	path = community/quodsoler/unreal-engine-skills
+	url = https://github.com/quodsoler/unreal-engine-skills.git
 	update = none
 	shallow = true
 
@@ -1176,9 +2372,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/ravila4/claude-adhd-skills"]
+	path = community/ravila4/claude-adhd-skills
+	url = https://github.com/ravila4/claude-adhd-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/rcosteira79/android-skills"]
+	path = community/rcosteira79/android-skills
+	url = https://github.com/rcosteira79/android-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/reactive-resume/reactive-resume"]
 	path = community/reactive-resume/reactive-resume
 	url = https://github.com/reactive-resume/reactive-resume.git
+	update = none
+	shallow = true
+
+[submodule "community/redis/agent-skills"]
+	path = community/redis/agent-skills
+	url = https://github.com/redis/agent-skills.git
 	update = none
 	shallow = true
 
@@ -1194,9 +2408,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/robertguss/claude-code-toolkit"]
+	path = community/robertguss/claude-code-toolkit
+	url = https://github.com/robertguss/claude-code-toolkit.git
+	update = none
+	shallow = true
+
 [submodule "community/romainsimon/paperasse"]
 	path = community/romainsimon/paperasse
 	url = https://github.com/romainsimon/paperasse.git
+	update = none
+	shallow = true
+
+[submodule "community/romanticamaj/cinematic-deck"]
+	path = community/romanticamaj/cinematic-deck
+	url = https://github.com/romanticamaj/cinematic-deck.git
+	update = none
+	shallow = true
+
+[submodule "community/rshankras/claude-code-apple-skills"]
+	path = community/rshankras/claude-code-apple-skills
+	url = https://github.com/rshankras/claude-code-apple-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/ryansimmpson/reels-edit"]
+	path = community/ryansimmpson/reels-edit
+	url = https://github.com/ryansimmpson/reels-edit.git
 	update = none
 	shallow = true
 
@@ -1248,9 +2486,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/sanshengai/sansheng-distill"]
+	path = community/sanshengai/sansheng-distill
+	url = https://github.com/sanshengai/sansheng-distill.git
+	update = none
+	shallow = true
+
+[submodule "community/sarsonj/rodokmen-skill"]
+	path = community/sarsonj/rodokmen-skill
+	url = https://github.com/sarsonj/rodokmen-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/ScrapeCreators/social-media-research-skills"]
 	path = community/ScrapeCreators/social-media-research-skills
 	url = https://github.com/ScrapeCreators/social-media-research-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/SeanJ1ang/design-judge-skills"]
+	path = community/SeanJ1ang/design-judge-skills
+	url = https://github.com/SeanJ1ang/design-judge-skills.git
 	update = none
 	shallow = true
 
@@ -1266,6 +2522,12 @@
 	update = none
 	shallow = true
 
+[submodule "community/sergebulaev/facebook-skills"]
+	path = community/sergebulaev/facebook-skills
+	url = https://github.com/sergebulaev/facebook-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/sergebulaev/instagram-skills"]
 	path = community/sergebulaev/instagram-skills
 	url = https://github.com/sergebulaev/instagram-skills.git
@@ -1275,6 +2537,54 @@
 [submodule "community/sergebulaev/linkedin-skills"]
 	path = community/sergebulaev/linkedin-skills
 	url = https://github.com/sergebulaev/linkedin-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/sergebulaev/tiktok-skills"]
+	path = community/sergebulaev/tiktok-skills
+	url = https://github.com/sergebulaev/tiktok-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/sergebulaev/youtube-skills"]
+	path = community/sergebulaev/youtube-skills
+	url = https://github.com/sergebulaev/youtube-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/SerhiiKorniienko/bullshit-detector"]
+	path = community/SerhiiKorniienko/bullshit-detector
+	url = https://github.com/SerhiiKorniienko/bullshit-detector.git
+	update = none
+	shallow = true
+
+[submodule "community/Shubhamkumartrichy/claude-trading-skills-india"]
+	path = community/Shubhamkumartrichy/claude-trading-skills-india
+	url = https://github.com/Shubhamkumartrichy/claude-trading-skills-india.git
+	update = none
+	shallow = true
+
+[submodule "community/skilld-dev/vue-ecosystem-skills"]
+	path = community/skilld-dev/vue-ecosystem-skills
+	url = https://github.com/skilld-dev/vue-ecosystem-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/skydoves/compose-performance-skills"]
+	path = community/skydoves/compose-performance-skills
+	url = https://github.com/skydoves/compose-performance-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/slackapi/slack-skills-plugin"]
+	path = community/slackapi/slack-skills-plugin
+	url = https://github.com/slackapi/slack-skills-plugin.git
+	update = none
+	shallow = true
+
+[submodule "community/sloemo01/diorama"]
+	path = community/sloemo01/diorama
+	url = https://github.com/sloemo01/diorama.git
 	update = none
 	shallow = true
 
@@ -1290,9 +2600,87 @@
 	update = none
 	shallow = true
 
+[submodule "community/social-media-skills/skills"]
+	path = community/social-media-skills/skills
+	url = https://github.com/social-media-skills/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/softcane/human-state-skills"]
+	path = community/softcane/human-state-skills
+	url = https://github.com/softcane/human-state-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/sohaibt/product-mode"]
+	path = community/sohaibt/product-mode
+	url = https://github.com/sohaibt/product-mode.git
+	update = none
+	shallow = true
+
+[submodule "community/sparklabx/drawio-ai-kit"]
+	path = community/sparklabx/drawio-ai-kit
+	url = https://github.com/sparklabx/drawio-ai-kit.git
+	update = none
+	shallow = true
+
+[submodule "community/spencerpauly/awesome-cursor-skills"]
+	path = community/spencerpauly/awesome-cursor-skills
+	url = https://github.com/spencerpauly/awesome-cursor-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/sruthir28/enterprise-ai-skills"]
+	path = community/sruthir28/enterprise-ai-skills
+	url = https://github.com/sruthir28/enterprise-ai-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/ssinder/bioinformatics-agent-skills"]
+	path = community/ssinder/bioinformatics-agent-skills
+	url = https://github.com/ssinder/bioinformatics-agent-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/staskh/trading_skills"]
+	path = community/staskh/trading_skills
+	url = https://github.com/staskh/trading_skills.git
+	update = none
+	shallow = true
+
+[submodule "community/StoneLL1/resume-builder"]
+	path = community/StoneLL1/resume-builder
+	url = https://github.com/StoneLL1/resume-builder.git
+	update = none
+	shallow = true
+
+[submodule "community/suleimanodetoro/skills"]
+	path = community/suleimanodetoro/skills
+	url = https://github.com/suleimanodetoro/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/Sunghwan0112/spritecast"]
+	path = community/Sunghwan0112/spritecast
+	url = https://github.com/Sunghwan0112/spritecast.git
+	update = none
+	shallow = true
+
 [submodule "community/supabase/agent-skills"]
 	path = community/supabase/agent-skills
 	url = https://github.com/supabase/agent-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/SupercmoHQ/superCMO-skills"]
+	path = community/SupercmoHQ/superCMO-skills
+	url = https://github.com/SupercmoHQ/superCMO-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/superhero-tech/super-brain"]
+	path = community/superhero-tech/super-brain
+	url = https://github.com/superhero-tech/super-brain.git
 	update = none
 	shallow = true
 
@@ -1302,9 +2690,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/TAJD/economist-style-guide-plugin"]
+	path = community/TAJD/economist-style-guide-plugin
+	url = https://github.com/TAJD/economist-style-guide-plugin.git
+	update = none
+	shallow = true
+
+[submodule "community/talsiach/take-one"]
+	path = community/talsiach/take-one
+	url = https://github.com/talsiach/take-one.git
+	update = none
+	shallow = true
+
 [submodule "community/tance-mang/chinese-webnovel-skills"]
 	path = community/tance-mang/chinese-webnovel-skills
 	url = https://github.com/tance-mang/chinese-webnovel-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/taskade/mcp"]
+	path = community/taskade/mcp
+	url = https://github.com/taskade/mcp.git
+	update = none
+	shallow = true
+
+[submodule "community/techwolf-ai/ai-first-toolkit"]
+	path = community/techwolf-ai/ai-first-toolkit
+	url = https://github.com/techwolf-ai/ai-first-toolkit.git
 	update = none
 	shallow = true
 
@@ -1320,15 +2732,57 @@
 	update = none
 	shallow = true
 
+[submodule "community/TheCraigHewitt/skills"]
+	path = community/TheCraigHewitt/skills
+	url = https://github.com/TheCraigHewitt/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/ThibautBaissac/rails_ai_agents"]
+	path = community/ThibautBaissac/rails_ai_agents
+	url = https://github.com/ThibautBaissac/rails_ai_agents.git
+	update = none
+	shallow = true
+
+[submodule "community/threerocks/article2media"]
+	path = community/threerocks/article2media
+	url = https://github.com/threerocks/article2media.git
+	update = none
+	shallow = true
+
+[submodule "community/threerocks/hand-drawn-styles"]
+	path = community/threerocks/hand-drawn-styles
+	url = https://github.com/threerocks/hand-drawn-styles.git
+	update = none
+	shallow = true
+
+[submodule "community/thrixel/build-world"]
+	path = community/thrixel/build-world
+	url = https://github.com/thrixel/build-world.git
+	update = none
+	shallow = true
+
 [submodule "community/timescale/pg-aiguide"]
 	path = community/timescale/pg-aiguide
 	url = https://github.com/timescale/pg-aiguide.git
 	update = none
 	shallow = true
 
+[submodule "community/TingxiYu/academic-figure-skill"]
+	path = community/TingxiYu/academic-figure-skill
+	url = https://github.com/TingxiYu/academic-figure-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/tizzy916/humanities-writing-companion"]
 	path = community/tizzy916/humanities-writing-companion
 	url = https://github.com/tizzy916/humanities-writing-companion.git
+	update = none
+	shallow = true
+
+[submodule "community/tjboudreaux/cc-skills-vc-fundraising"]
+	path = community/tjboudreaux/cc-skills-vc-fundraising
+	url = https://github.com/tjboudreaux/cc-skills-vc-fundraising.git
 	update = none
 	shallow = true
 
@@ -1374,15 +2828,63 @@
 	update = none
 	shallow = true
 
+[submodule "community/twostraws/Swift-Concurrency-Agent-Skill"]
+	path = community/twostraws/Swift-Concurrency-Agent-Skill
+	url = https://github.com/twostraws/Swift-Concurrency-Agent-Skill.git
+	update = none
+	shallow = true
+
 [submodule "community/twostraws/SwiftUI-Agent-Skill"]
 	path = community/twostraws/SwiftUI-Agent-Skill
 	url = https://github.com/twostraws/SwiftUI-Agent-Skill.git
 	update = none
 	shallow = true
 
+[submodule "community/una/unslop-ui"]
+	path = community/una/unslop-ui
+	url = https://github.com/una/unslop-ui.git
+	update = none
+	shallow = true
+
+[submodule "community/upstash/context7"]
+	path = community/upstash/context7
+	url = https://github.com/upstash/context7.git
+	update = none
+	shallow = true
+
+[submodule "community/Varnan-Tech/opendirectory"]
+	path = community/Varnan-Tech/opendirectory
+	url = https://github.com/Varnan-Tech/opendirectory.git
+	update = none
+	shallow = true
+
+[submodule "community/varunr89/resume-tailoring-skill"]
+	path = community/varunr89/resume-tailoring-skill
+	url = https://github.com/varunr89/resume-tailoring-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/vasanthsreeram/Alvarmethod"]
+	path = community/vasanthsreeram/Alvarmethod
+	url = https://github.com/vasanthsreeram/Alvarmethod.git
+	update = none
+	shallow = true
+
 [submodule "community/vercel-labs/agent-skills"]
 	path = community/vercel-labs/agent-skills
 	url = https://github.com/vercel-labs/agent-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/vidanov/aws-architecture-diagram-skill"]
+	path = community/vidanov/aws-architecture-diagram-skill
+	url = https://github.com/vidanov/aws-architecture-diagram-skill.git
+	update = none
+	shallow = true
+
+[submodule "community/video-db/skills"]
+	path = community/video-db/skills
+	url = https://github.com/video-db/skills.git
 	update = none
 	shallow = true
 
@@ -1398,9 +2900,27 @@
 	update = none
 	shallow = true
 
+[submodule "community/Viy1204/recruiting-copilot"]
+	path = community/Viy1204/recruiting-copilot
+	url = https://github.com/Viy1204/recruiting-copilot.git
+	update = none
+	shallow = true
+
 [submodule "community/vuejs-ai/skills"]
 	path = community/vuejs-ai/skills
 	url = https://github.com/vuejs-ai/skills.git
+	update = none
+	shallow = true
+
+[submodule "community/vyralcontent/content-skills"]
+	path = community/vyralcontent/content-skills
+	url = https://github.com/vyralcontent/content-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/vzoha/dejiny-domu-skill"]
+	path = community/vzoha/dejiny-domu-skill
+	url = https://github.com/vzoha/dejiny-domu-skill.git
 	update = none
 	shallow = true
 
@@ -1410,15 +2930,33 @@
 	update = none
 	shallow = true
 
+[submodule "community/weijt606/anti-vibe-writing"]
+	path = community/weijt606/anti-vibe-writing
+	url = https://github.com/weijt606/anti-vibe-writing.git
+	update = none
+	shallow = true
+
 [submodule "community/Weizhena/Deep-Research-skills"]
 	path = community/Weizhena/Deep-Research-skills
 	url = https://github.com/Weizhena/Deep-Research-skills.git
 	update = none
 	shallow = true
 
+[submodule "community/WenyuChiou/academic-writing-skills"]
+	path = community/WenyuChiou/academic-writing-skills
+	url = https://github.com/WenyuChiou/academic-writing-skills.git
+	update = none
+	shallow = true
+
 [submodule "community/wheresryan22/anatomy"]
 	path = community/wheresryan22/anatomy
 	url = https://github.com/wheresryan22/anatomy.git
+	update = none
+	shallow = true
+
+[submodule "community/with-pebbly/aseprite-ai-artist"]
+	path = community/with-pebbly/aseprite-ai-artist
+	url = https://github.com/with-pebbly/aseprite-ai-artist.git
 	update = none
 	shallow = true
 
@@ -1434,6 +2972,18 @@
 	update = none
 	shallow = true
 
+[submodule "community/wrencanfly/research-loop-skills"]
+	path = community/wrencanfly/research-loop-skills
+	url = https://github.com/wrencanfly/research-loop-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/wrong-nebula/sculta"]
+	path = community/wrong-nebula/sculta
+	url = https://github.com/wrong-nebula/sculta.git
+	update = none
+	shallow = true
+
 [submodule "community/wshobson/agents"]
 	path = community/wshobson/agents
 	url = https://github.com/wshobson/agents.git
@@ -1443,6 +2993,12 @@
 [submodule "community/wuyoscar/GPT-Image2-Skill"]
 	path = community/wuyoscar/GPT-Image2-Skill
 	url = https://github.com/wuyoscar/GPT-Image2-Skill.git
+	update = none
+	shallow = true
+
+[submodule "community/xamjiang/handout-remake"]
+	path = community/xamjiang/handout-remake
+	url = https://github.com/xamjiang/handout-remake.git
 	update = none
 	shallow = true
 
@@ -1470,6 +3026,18 @@
 	update = none
 	shallow = true
 
+[submodule "community/Yila-AI/awesome-research-skills"]
+	path = community/Yila-AI/awesome-research-skills
+	url = https://github.com/Yila-AI/awesome-research-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/yizhiyanhua-ai/fireworks-open-eli5"]
+	path = community/yizhiyanhua-ai/fireworks-open-eli5
+	url = https://github.com/yizhiyanhua-ai/fireworks-open-eli5.git
+	update = none
+	shallow = true
+
 [submodule "community/yokel1121/muyang-illustration-skills"]
 	path = community/yokel1121/muyang-illustration-skills
 	url = https://github.com/yokel1121/muyang-illustration-skills.git
@@ -1488,9 +3056,21 @@
 	update = none
 	shallow = true
 
+[submodule "community/zeke/swiss-design-skill"]
+	path = community/zeke/swiss-design-skill
+	url = https://github.com/zeke/swiss-design-skill.git
+	update = none
+	shallow = true
+
 [submodule "community/zenstory-ai/oh-story"]
 	path = community/zenstory-ai/oh-story
 	url = https://github.com/zenstory-ai/oh-story.git
+	update = none
+	shallow = true
+
+[submodule "community/zenstory-ai/video-recap-skills"]
+	path = community/zenstory-ai/video-recap-skills
+	url = https://github.com/zenstory-ai/video-recap-skills.git
 	update = none
 	shallow = true
 
@@ -1500,8 +3080,38 @@
 	update = none
 	shallow = true
 
+[submodule "community/zh-xx/legal-assistant-skills"]
+	path = community/zh-xx/legal-assistant-skills
+	url = https://github.com/zh-xx/legal-assistant-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/zhinkgit/embeddedskills"]
+	path = community/zhinkgit/embeddedskills
+	url = https://github.com/zhinkgit/embeddedskills.git
+	update = none
+	shallow = true
+
 [submodule "community/ZongziForu/cn-law-hub"]
 	path = community/ZongziForu/cn-law-hub
 	url = https://github.com/ZongziForu/cn-law-hub.git
+	update = none
+	shallow = true
+
+[submodule "community/zubair-trabzada/geo-seo-claude"]
+	path = community/zubair-trabzada/geo-seo-claude
+	url = https://github.com/zubair-trabzada/geo-seo-claude.git
+	update = none
+	shallow = true
+
+[submodule "community/zx029w/zhuangxiu-skills"]
+	path = community/zx029w/zhuangxiu-skills
+	url = https://github.com/zx029w/zhuangxiu-skills.git
+	update = none
+	shallow = true
+
+[submodule "community/zxkane/aws-skills"]
+	path = community/zxkane/aws-skills
+	url = https://github.com/zxkane/aws-skills.git
 	update = none
 	shallow = true
