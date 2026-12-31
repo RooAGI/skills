@@ -9,7 +9,7 @@ metadata:
     tags: [Search, Knowledge-Base, RAG, Notes, MCP, Local-AI]
     related_skills: [obsidian, hermes-agent, arxiv]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/research/qmd
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/research/qmd
 ---
 
 # QMD — Query Markup Documents

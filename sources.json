@@ -3,7 +3,7 @@
   "sources": {
     "hermes": {
       "repo": "NousResearch/hermes-agent",
-      "commit": "0f602c5f6f18615632535251d62a2db74ce93b69",
+      "commit": "355036fdea317c716661a395dab01ac814693005",
       "license": "MIT",
       "licenseFile": "LICENSE",
       "skills": [
@@ -147,7 +147,7 @@
     },
     "superpowers": {
       "repo": "obra/superpowers",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "license": "MIT",
       "licenseFile": "LICENSE",
       "skills": [
@@ -160,7 +160,7 @@
     },
     "addyosmani": {
       "repo": "addyosmani/agent-skills",
-      "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
+      "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "license": "MIT",
       "licenseFile": "LICENSE",
       "skills": [

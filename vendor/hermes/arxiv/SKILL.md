@@ -9,7 +9,7 @@ metadata:
     tags: [Research, Arxiv, Papers, Academic, Science, API]
     related_skills: [pdf]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/research/arxiv
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/skills/research/arxiv
 ---
 
 # arXiv Research
@@ -156,7 +156,7 @@ web_extract(urls=["https://arxiv.org/abs/2402.03300"])
 web_extract(urls=["https://arxiv.org/pdf/2402.03300"])
 ```
 
-For local PDF processing, see the `ocr-and-documents` skill.
+For local PDF processing, see the `pdf` skill.
 
 ## Common Categories
 
@@ -172,6 +172,14 @@ For local PDF processing, see the `ocr-and-documents` skill.
 | `physics.comp-ph` | Computational Physics |
 
 Full list: https://arxiv.org/category_taxonomy
+
+## Metadata lookup
+
+For exact titles, first authors, submission dates and versioned IDs, use
+`python scripts/search_arxiv.py --id 1706.03762,1512.03385 --metadata`
+rather than guessing from memory. This returns one JSON object per paper in API order.
+Match by ID, not position. A missing requested ID yields a nonzero exit even if other rows printed.
+Omit `--metadata` for abstracts, categories, links and full author lists.
 
 ## Helper Script
 
@@ -266,7 +274,7 @@ curl -s "https://api.semanticscholar.org/graph/v1/author/search?query=Yann+LeCun
 - arXiv IDs: old format (`hep-th/0601001`) vs new (`2402.03300`)
 - PDF: `https://arxiv.org/pdf/{id}` — Abstract: `https://arxiv.org/abs/{id}`
 - HTML (when available): `https://arxiv.org/html/{id}`
-- For local PDF processing, see the `ocr-and-documents` skill
+- For local PDF processing, see the `pdf` skill
 
 ## ID Versioning
 

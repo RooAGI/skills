@@ -12,7 +12,7 @@ metadata:
     related_skills: [google-workspace]
     homepage: https://developer.box.com/
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/productivity/box
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/productivity/box
 ---
 
 # Box

@@ -1,7 +1,7 @@
 # superpowers
 
 These skills are copied from https://github.com/obra/superpowers at commit
-`22f0b463e7a5e579904dd6211a520321035526f7`, under the MIT license.
+`522986dabe61efd8bee711a6ffe30df679cf6195`, under the MIT license.
 The upstream license is in `LICENSE` beside this file.
 
 RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill

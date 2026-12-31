@@ -9,7 +9,7 @@ metadata:
     tags: [questionnaire, decision, async, stakeholder, discovery, communication]
     related_skills: [meeting-action-items, document-to-action-items]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/productivity/decision-questionnaire
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/productivity/decision-questionnaire
 ---
 
 # Decision Questionnaire

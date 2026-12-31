@@ -2,7 +2,7 @@
 name: frontend-ui-engineering
 description: Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-generated.
 license: MIT
-source: https://github.com/addyosmani/agent-skills/tree/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/skills/frontend-ui-engineering
+source: https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/frontend-ui-engineering
 ---
 
 # Frontend UI Engineering
@@ -298,8 +298,9 @@ function useToggleTask() {
       await queryClient.cancelQueries({ queryKey: ['tasks'] });
       const previous = queryClient.getQueryData(['tasks']);
 
-      queryClient.setQueryData(['tasks'], (old: Task[]) =>
-        old.map(t => t.id === taskId ? { ...t, done: !t.done } : t)
+      // `old` is undefined until the list has loaded; an error here would stop the request
+      queryClient.setQueryData(['tasks'], (old?: Task[]) =>
+        old?.map(t => t.id === taskId ? { ...t, done: !t.done } : t)
       );
 
       return { previous };
@@ -307,13 +308,16 @@ function useToggleTask() {
     onError: (_err, _taskId, context) => {
       queryClient.setQueryData(['tasks'], context?.previous);
     },
+    // Refetch once it settles: onMutate cancelled any fetch in flight, and
+    // the server's copy, not the guess, is what the list should end up showing
+    onSettled: () => queryClient.invalidateQueries({ queryKey: ['tasks'] }),
   });
 }
 ```
 
 ## See Also
 
-For detailed accessibility requirements and testing tools, see `../../references/accessibility-checklist.md`.
+For detailed accessibility requirements and testing tools, see `references/shared/accessibility-checklist.md`.
 
 ## Common Rationalizations
 

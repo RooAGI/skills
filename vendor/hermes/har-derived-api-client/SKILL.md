@@ -9,7 +9,7 @@ metadata:
     tags: [Browser, HAR, API, Reverse-Engineering, Playwright]
     category: web-development
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/web-development/har-derived-api-client
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/web-development/har-derived-api-client
 ---
 
 # HAR-Derived API Client

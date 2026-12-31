@@ -15,12 +15,14 @@ metadata:
     homepage: https://github.com/NousResearch/hermes-agent
     related_skills: [himalaya]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/productivity/google-workspace
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/productivity/google-workspace
 ---
 
 # Google Workspace
 
 Gmail, Calendar, Drive, Contacts, Sheets, and Docs — through Hermes-managed OAuth and a thin CLI wrapper. When `gws` is installed, the skill uses it as the execution backend for broader Google Workspace coverage; otherwise it falls back to the bundled Python client implementation.
+
+Signed in to Nous Portal? The hosted Gmail, Google Calendar, Drive, Docs, Sheets, Slides and Tasks connectors cover the same ground with no Google Cloud project or OAuth client to set up (`manage_connections`). Use this skill when you want your own OAuth client, Contacts, or the `gws` CLI.
 
 ## References
 
@@ -159,13 +161,14 @@ browser redirect only.
 ### Step 5: Verify
 
 ```bash
-$GSETUP --check
+$GSETUP --check --services email,calendar   # the set chosen in Step 1
 ```
 
-Should print `AUTHENTICATED`. Setup is complete — token refreshes automatically from now on.
+Should print `AUTHENTICATED`. `NOT_GRANTED` lists what the user left unticked: repeat Steps 3-5. Setup is complete — token refreshes automatically from now on.
 
 ### Notes
 
+- To add a service later, repeat Steps 3-5 with it in `--services`; the link also asks for what is already granted, so nothing is lost. To drop one, run `$GSETUP --revoke` first.
 - Token is stored at `~/.hermes/google_token.json` and auto-refreshes.
 - Pending OAuth session state/verifier are stored temporarily at `~/.hermes/google_oauth_pending.json` until exchange completes.
 - If `gws` is installed, `google_api.py` points it at the same `~/.hermes/google_token.json` credentials file. Users do not need to run a separate `gws auth login` flow.
@@ -282,7 +285,8 @@ $GAPI sheets append SHEET_ID "Sheet1!A:C" --values '[["new","row","data"]]'
 ### Docs
 
 ```bash
-# Read (a tabbed Doc returns a "tabs" array; single-tab and legacy Docs also return "body")
+# Read (a tabbed Doc returns a "tabs" array; single-tab and legacy Docs also return "body";
+# tables come back in place, one "| cell | cell |" line per row)
 $GAPI docs get DOC_ID
 $GAPI docs get DOC_ID --tab TAB_ID     # read one tab of a tabbed Doc
 

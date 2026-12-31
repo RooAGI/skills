@@ -20,7 +20,7 @@ required_environment_variables:
     prompt: SiYuan instance URL (default http://127.0.0.1:6806)
     required_for: remote instances
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/productivity/siyuan
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/productivity/siyuan
 ---
 
 # SiYuan Note API

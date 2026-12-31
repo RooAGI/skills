@@ -9,7 +9,7 @@ metadata:
     tags: [finance, valuation, dcf, excel, openpyxl, modeling, investment-banking]
     related_skills: [excel-author, pptx-author, comps-analysis, lbo-model, 3-statement-model]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/finance/dcf-model
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/finance/dcf-model
 ---
 
 ## Environment
@@ -1258,7 +1258,7 @@ Before delivering DCF model:
 
 Many passages below say "use the S&P Kensho MCP / Daloopa MCP / FactSet MCP". Those are commercial financial-data MCPs from the original Cowork plugin context. In Hermes:
 
-- **If you have any structured financial-data MCP configured** (Hermes supports MCP — see `native-mcp` skill), prefer it for point-in-time comps, precedent transactions, and filings.
+- **If you have any structured financial-data MCP configured** (Hermes supports MCP — see `skill_view("hermes-agent", file_path="references/native-mcp.md")`), prefer it for point-in-time comps, precedent transactions, and filings.
 - **Otherwise**, fall back to:
   - `web_search` / `web_extract` against SEC EDGAR (`https://www.sec.gov/cgi-bin/browse-edgar`) for US filings
   - Company IR pages for press releases, earnings decks
