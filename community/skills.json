@@ -16,7 +16,7 @@
     ]
   },
   "917Dhj/DeepPaperNote": {
-    "commit": "24aea5936c4d62bb73a4f2f95626ea1920267e43",
+    "commit": "b2ae5051205e7fdc6c409da3ac46f3fb8407f338",
     "skills": [
       {"name":"deeppapernote","description":"Generate a high-quality deep-reading note for a single paper and write it into an Obsidian-style vault. Use when the user gives a paper title, DOI, URL, arXiv ID, Zotero item, or local PDF and wants a polished Markdown note with strong structure, evidence-based analysis, and figure placeholders.","path":"skills/deeppapernote"},
       {"name":"organize-wiki","description":"Use when the user wants to organize their paper library (整理知识库): review or change its domain folders, write the domain convention DeepPaperNote follows, refile misplaced papers, fix papers/ tags, or undo the last reorganization.","path":"skills/organize-wiki"},
@@ -337,7 +337,7 @@
     ]
   },
   "Aperivue/medsci-skills": {
-    "commit": "09a281ef6ef0734b5ad685b2962a2155a72f672c",
+    "commit": "912ef1f02f6f9e14f83f79f5502785d02df78b1c",
     "skills": [
       {"name":"academic-aio","description":"Use when a medical AI paper should be found and cited by AI search engines and RAG tools. Optimizes the title, abstract, summary box (Key Points, Research in Context), keywords, preprint, GitHub README/CITATION.cff and Hugging Face card, returning a visible pass/fail checklist.","path":"skills/academic-aio"},
       {"name":"add-journal","description":"Use when a target journal has no profile yet. Reads the journal's author guidelines and writes a detailed /write-paper profile plus a compact /find-journal profile, public or user-local private, in the canonical format with quality gates.","path":"skills/add-journal"},
@@ -397,7 +397,7 @@
     ]
   },
   "Ar9av/obsidian-wiki": {
-    "commit": "6eeab2bc13bfa7aee876d7544f362b6eddb849c9",
+    "commit": "4cb5ea169a21e5e0819663798a3ec31d1cc462fb",
     "skills": [
       {"name":"claude-history-ingest","description":"Ingest Claude Code conversation/session history into Obsidian as distilled knowledge. Use for importing or mining past Claude sessions, .claude data, project/session history, or audit logs.","path":"skills/claude-history-ingest"},
       {"name":"code-understand","description":"Map the load-bearing files, symbols, callers, and dependencies of an unfamiliar codebase before making changes. Use for architecture orientation, impact analysis, what-would-break questions, or finding callers. Uses CodeGraph when available and a dependency-free builtin fallback.","path":"skills/code-understand"},
@@ -1546,7 +1546,7 @@
     ]
   },
   "DenisSergeevitch/ex-ussr-kinship-research": {
-    "commit": "f146bc76363cf47bcfc1661cddf82090864eb250",
+    "commit": "2c8e2b3b85e58c526ab053ec7e646dc0cc93d9ca",
     "skills": [
       {"name":"ex-ussr-kinship-research","description":"Research family history and test kinship claims in the former USSR, USSR and Russian Empire. Use personal records, parish registers, civil, military, migration, deportation and repression records, and unindexed scans to distinguish namesakes, build evidence chains and report findings. Read existing…","path":""}
     ]
@@ -2292,7 +2292,7 @@
     ]
   },
   "KalarisLabs/research-agent-skills": {
-    "commit": "a04d8538d9c3afe0a139a635e6c472132da2b725",
+    "commit": "d46f5132935559eb96c3658af796ab504755be1b",
     "skills": [
       {"name":"skill-template","description":"Check each section of a Markdown manuscript draft against the word limits of the target venue or funder and report which sections are over, under or unverified. Use when a user asks \"is my abstract within the limit\", \"check my draft against the NIH or journal limits\", or pastes a draft.md with a…","path":"docs/maintainers/skill-template"},
       {"name":"13c-metabolic-flux","description":"Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics. Use for 13C-MFA, carbon tracing, mass isotopomer distributions (MDVs/MIDs), positional…","path":"skills/13c-metabolic-flux"},
@@ -3235,7 +3235,7 @@
     ]
   },
   "NVIDIA/SkillSpector": {
-    "commit": "ce87116417b034365eca9e9b06a1ba6d185d35b0",
+    "commit": "7a8c3264ea5d240b564176ea1024aad6e1f00950",
     "skills": [
       {"name":"skill-inspector","description":"Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.","path":"skills/skill-inspector"}
     ]
@@ -4433,7 +4433,7 @@
     ]
   },
   "OthmanAdi/planning-with-files": {
-    "commit": "04f1cc362ef46a5d59fa32bb2177af4ebb7daf0a",
+    "commit": "24bdb8ce5b89ea6ad82432533891eced26f30be4",
     "skills": [
       {"name":"secure-planning-with-files","description":"Explicit Linux file-based planning for multi-step tasks. Maintains bounded untrusted Markdown notes under a selected plan ID without hooks, session-history replay, or automatic approval. Use only when explicitly enabled by the operator.","path":"secure-planning/skill"},
       {"name":"planning-with-files-ar","description":"تخطيط مستمر قائم على الملفات لعمل وكلاء الذكاء الاصطناعي متعدد الخطوات. يحتفظ بملفات task_plan.md و findings.md و progress.md على القرص، وتحقن خطافات دورة الحياة سياق التخطيط المحدد للمشروع. تقرأ الاستعادة التلقائية ملفات تخطيط المشروع فقط. يمكن للأمر الصريح session-catchup.py --metadata فحص بيانات…","path":"skills/i18n/planning-with-files-ar"},
@@ -4588,7 +4588,7 @@
     ]
   },
   "PenglongHuang/chinese-novelist-skill": {
-    "commit": "aa53f1fbc74bcb857f0e9995ca69469ed28626d4",
+    "commit": "b6a58f9ba13f61e6516dda7be1f1f06d9b8d46de",
     "skills": [
       {"name":"chinese-novelist","description":"当用户要求写小说、创作故事、分章节写作、连续剧情、长篇小说，或需要续写/校验未完成的小说项目时使用。支持悬疑/言情/奇幻/科幻/历史等全题材中文创作。","path":""}
     ]
@@ -4656,7 +4656,7 @@
     ]
   },
   "Ryze-AI-Adgent/marketing-engineering-skills": {
-    "commit": "401a57013da497525d83d044824510c62a2d079e",
+    "commit": "43a58723149b858e93f0cf3d51f5e7731ddcf32f",
     "skills": [
       {"name":"ab-test-analyzer","description":"Designs A/B tests before launch and judges them after, from baselines and per-arm results (Google Ads experiments, Meta A/B tests, GA4 or a testing tool). Use when asked how long a test must run, what sample it needs, whether a result is significant or a winner can be called. Not for spotting…","path":"skills/ab-test-analyzer"},
       {"name":"account-structure-review","description":"Reviews how a Google Ads or Meta account is split into campaigns, ad groups and ad sets, and says where to consolidate or separate, from campaign and ad group exports. Use when asked to review account structure, whether there are too many campaigns, how to consolidate, or how to set up an inherited…","path":"skills/account-structure-review"},
@@ -5233,7 +5233,7 @@
     ]
   },
   "Yuan1z0825/nature-skills": {
-    "commit": "1486a1fe39fb175152ec4ee71b093bb4c26b2e41",
+    "commit": "ae4466cda3e73eeecfe4b52009a5bb227e69fe2b",
     "skills": [
       {"name":"nature-academic-search","description":"Search literature across sources, verify or manage citations, and build MeSH strategies or citation-impact audits. Use for 文献检索、引文核对、参考文献管理、严格他引 and evidence-backed citer profiles; not for translating a paper or drafting manuscript prose.","path":"skills/nature-academic-search"},
       {"name":"nature-citation","description":"Find and verify Nature/CNS-family literature supporting manuscript claims, with claim-to-source mapping and reference-manager export. Use for Nature系列引用、CNS支撑文献、分段补引用 when this journal scope is requested; use broader literature search for unrestricted sources.","path":"skills/nature-citation"},
@@ -5270,7 +5270,7 @@
     ]
   },
   "aaron-he-zhu/aaron-marketing-skills": {
-    "commit": "917c568e5ddf685c0399cf3cad53cbc8aca3e052",
+    "commit": "92f22cc289874dc7321509df0e3953916b65fb7e",
     "skills": [
       {"name":"ad-account-auditor","description":"Use when auditing a paid ad account for incremental contribution, wasted spend, or measurement integrity before scaling; runs a typed 20-item ROAS profile with verified vetoes and a SHIP/FIX/BLOCK/UNDECIDED gate on own exported data. Not for campaign structure design — use campaign-architect; not…","path":"ad/activate/ad-account-auditor"},
       {"name":"conversion-signal-qa","description":"Use when the user asks to \"QA my conversion tracking before launch\", \"check my UTMs / pixel / event firing\", \"set up a tracking pre-flight\", or \"set the dedup rule so Meta and Google stop double-counting\"; builds and fixes the measurement plumbing — conversion-event firing, UTM hygiene,…","path":"ad/activate/conversion-signal-qa"},
@@ -5512,7 +5512,7 @@
     ]
   },
   "ai-job-search-dev/ai-job-search": {
-    "commit": "6af107c30b3b57598b7fd68990655924734b337f",
+    "commit": "51fd2300f0624f74175253841d83831b75ab53aa",
     "skills": [
       {"name":"job-application-assistant","description":"Assists with job applications: evaluating job postings, tailoring CVs, writing cover letters, and preparing for interviews. Triggers on keywords like: job posting, job application, CV, cover letter, resume, interview prep, job fit, career, application, apply, ansøgning, stilling","path":".claude/skills/job-application-assistant"},
       {"name":"scrape","description":"Finds new job postings matching your profile via the portal-search CLIs installed in .agents/skills/ (copied from community-portals or built with /add-portal), with WebSearch as the fallback. Deduplicates across runs. Triggers on: job scrape, find jobs, search jobs, new jobs, job search, scrape…","path":".claude/skills/job-scraper"},
@@ -7097,7 +7097,7 @@
     ]
   },
   "atharva557/teach-me-everything": {
-    "commit": "69159f8d893604ba217d0066741df4ecf3d71941",
+    "commit": "97d00359b9371259008738dba6a7589c57a522e4",
     "skills": [
       {"name":"teach-me-everything","description":"Turn any topic or study material (notes, PDFs, slides, a syllabus, past papers) into an interactive, textbook-style study book, one HTML file that works on phone and PC. It asks why the person is learning (an exam, a course, curiosity, or a skill for work) and writes to suit, with three explanation…","path":"teach-me-everything"}
     ]
@@ -9156,7 +9156,7 @@
     ]
   },
   "career-ops-hq/career-ops": {
-    "commit": "8a1fdaf09fbb95dfb498ca99dd279cb727614d23",
+    "commit": "833407408a423cb2f0b8f0a8608d42038087d753",
     "skills": [
       {"name":"career-ops","description":"Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.","path":"claude-directory/skills/career-ops"}
     ]
@@ -9168,13 +9168,14 @@
     ]
   },
   "cathrynlavery/diagram-design": {
-    "commit": "c7ceca660bc0d988e53710729924528c5b57cdc8",
+    "commit": "faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f",
     "skills": [
+      {"name":"security-report-validation","description":"Validate a suspected Diagram Design security finding before reporting or patching it.","path":".agents/skills/security-report-validation"},
       {"name":"diagram-design","description":"Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric…","path":"skills/diagram-design"}
     ]
   },
   "cbrock84/headcount": {
-    "commit": "9111bbded5f48551257eb3230888e11ca4ec0111",
+    "commit": "c2eca3d9161c76da7769a821add87e3637345d46",
     "skills": [
       {"name":"chief-strategy-officer","description":"Owns where the business plays and how it wins over a multi-year horizon — portfolio choices, corporate development, strategic partnerships, and planning under uncertainty. Use this for a decision about which markets or businesses to be in, whether to build, buy, or partner, how to allocate capital…","path":"plugins/corporate-strategy/skills/chief-strategy-officer"},
       {"name":"market-entry","description":"Decides whether and how to enter a new market — sizing demand from the bottom up rather than from a market report, testing whether your advantage transfers, choosing between organic entry, partnership and acquisition, sequencing the operational and regulatory work that entry actually requires, and…","path":"plugins/corporate-strategy/skills/market-entry"},
@@ -9630,7 +9631,7 @@
     ]
   },
   "conorbronsdon/avoid-ai-writing": {
-    "commit": "96380cb5ef7fa0440499fd3641347949b52defa7",
+    "commit": "04bb695e6f7b3888a29fdb25fb6e5cfe88269483",
     "skills": [
       {"name":"avoid-ai-writing","description":"Audit and rewrite content to remove AI writing patterns (\"AI-isms\"). Use this skill when asked to \"remove AI-isms,\" \"clean up AI writing,\" \"edit writing for AI patterns,\" \"audit writing for AI tells,\" or \"make this sound less like AI.\" Supports a detect-only mode, an edit-in-place mode for files, a…","path":""},
       {"name":"ai-writing-detector","description":"Use when the user asks to detect, scan, audit, score, or flag AI-writing patterns without rewriting the text, including requests for a deterministic local detector result when the host can execute Node.","path":"skills/ai-writing-detector"},
@@ -10388,7 +10389,7 @@
     ]
   },
   "deusyu/translate-book": {
-    "commit": "b1873731cb2de47a9cac8a1ffa8ebf71c00e78c1",
+    "commit": "2c30fedc190b2ebd8f900c2e622ac31867fce5cb",
     "skills": [
       {"name":"translate-book","description":"Translate DRM-free books (EPUB, MOBI, AZW, AZW3, PRC, KEPUB, FB2, FBZ, LIT, LRF, PDF, DOCX, ODT, RTF, TXT or Markdown) into any language using parallel sub-agents. Export HTML, DOCX, EPUB, PDF and optional bilingual HTML. Translate comics and manga from images, folders or CBZ into an interactive…","path":""},
       {"name":"translate-book-design","description":"Design and visually verify translate-book frontend changes, including offline HTML readers, bilingual layout, contents navigation, typography, shared styles and ebook templates. Use for creating, changing or reviewing pages in this repository. Ordinary book translation does not need this workflow.","path":".agents/skills/translate-book-design"}
@@ -10403,7 +10404,7 @@
     ]
   },
   "digitalsamba/agent-video-toolkit": {
-    "commit": "3bd77cbfd3af603c35f0c2e70c60d454412c1b5d",
+    "commit": "46db6532d16c587ac46ebb771b7c3734d664e012",
     "skills": [
       {"name":"acestep","description":"AI music generation with ACE-Step 1.5 — background music, vocal tracks, covers, stem extraction, audio repainting, and continuation for video production. Use when generating music, soundtracks, jingles, or working with audio stems. Triggers include background music, soundtrack, jingle, music…","path":".claude/skills/acestep"},
       {"name":"blender","description":"3D scenes, character acting and product shots from a shot spec, rendered in Blender, as a finished film, as clips for any other build (moviepy, a video job, an editor), or as elements of a Remotion video (transparent characters over a scene, a Remotion render on a 3D laptop, phone or floating card…","path":".claude/skills/blender"},
@@ -10421,6 +10422,7 @@
       {"name":"synthetic-ui-demo","description":"Product demo and release-notes videos with no screen recording. Rebuild the app's screens as static React from its source code, then drive them in Remotion with a scripted cursor and camera (lib/components Stage + Cursor). Use when making a product walkthrough, feature demo, release-notes or…","path":".claude/skills/synthetic-ui-demo"},
       {"name":"video-design","description":"Visual design for videos - colour by act, type scale, chart and layout rules for 16:9 and 9:16 scenes, a design.md handoff that any design skill can fill, and a contact-sheet critique of the render. Use when designing or refining how a video looks (title cards, data scenes, slides, a whole video's…","path":".claude/skills/video-design"},
       {"name":"video-story","description":"Beta. Turn an idea into a script and storyboard that hold together before anything is animated, then have people watch a rough cut. Use when the person asks for video-story by name, or asks for help with a video's story, script, storyboard, shot list or animatic (a script that feels flat or like a…","path":".claude/skills/video-story"},
+      {"name":"voice-casting","description":"Beta. Cast the voices of a story with characters, and keep each one the same from the first line to the last episode. Covers building a character voice from two people (a real speaker underneath for the accent and acting, a designed voice on top for the sound), blind auditions, checking that two…","path":".claude/skills/voice-casting"},
       {"name":"youtube-stats","description":"How published videos are doing on YouTube, and what to learn from it. Views, likes, comments and subscribers per video, plus watch time, retention, engaged views, traffic sources (Shorts feed, search, external) and the search terms that found each video with the Analytics scope, saved as snapshots…","path":".claude/skills/youtube-stats"},
       {"name":"video_toolkit","description":"Make short explainer videos from a brief with agent-video-toolkit: submit a scene spec, poll a job, get a QC-checked MP4. Also covers the individual tools (AI voiceover, images, clips, music, talking heads) for custom work.","path":"skills/video-toolkit"}
     ]
@@ -10460,7 +10462,7 @@
     ]
   },
   "doorlessai/explainer-video": {
-    "commit": "be559f988bb6f46134d199ba865d2df65f42a708",
+    "commit": "204b6bec0b8b6e8050a1fccdfd36e2de9a115537",
     "skills": [
       {"name":"explainer-video","description":"Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog and MetaBallStudios in pure Three.js and Canvas code at $0 AI generation cost. Choose from 133…","path":"skills/explainer-video"}
     ]
@@ -10604,13 +10606,20 @@
     ]
   },
   "dylantarre/animation-principles": {
-    "commit": "3c6e020a52a8603f7a653974c24ea70d77fad5df",
+    "commit": "4f0f15ba329c2874387aa8c381552edb09337f84",
     "skills": [
+      {"name":"3d-spatial","description":"Use when working in Blender, Unity 3D, Unreal Engine, Cinema 4D, VR/AR applications, or any three-dimensional animation work.","path":"skills/01-by-domain/3d-spatial"},
+      {"name":"accessible-motion","description":"Use when implementing reduced motion alternatives, vestibular-safe animations, WCAG compliance, or designing for users with motion sensitivity.","path":"skills/01-by-domain/accessible-motion"},
       {"name":"brand-marketing","description":"Use when creating commercial animations, advertising motion, brand identity animation, logo reveals, or marketing video content.","path":"skills/01-by-domain/brand-marketing"},
       {"name":"data-visualization","description":"Use when animating charts, graphs, dashboards, data transitions, or any information visualization work.","path":"skills/01-by-domain/data-visualization"},
+      {"name":"game-development","description":"Use when implementing game animations, player feedback, character movement, or interactive entertainment in Unity, Unreal, or other game engines.","path":"skills/01-by-domain/game-development"},
+      {"name":"micro-interactions","description":"Use when designing small UI feedback moments like button states, toggles, form validation, loading indicators, or notification badges.","path":"skills/01-by-domain/micro-interactions"},
+      {"name":"mobile-touch","description":"Use when designing iOS/Android gestures, haptic feedback, touch interactions, or native mobile animations.","path":"skills/01-by-domain/mobile-touch"},
       {"name":"page-transitions","description":"Use when implementing route changes, view transitions, modal opens/closes, or navigation animation in web and mobile applications.","path":"skills/01-by-domain/page-transitions"},
       {"name":"presentations","description":"Use when creating Keynote, PowerPoint, Google Slides animations, or any presentation motion design work.","path":"skills/01-by-domain/presentations"},
       {"name":"universal-fallback","description":"Use when the animation domain is unclear or spans multiple contexts—provides general-purpose Disney animation principle guidance.","path":"skills/01-by-domain/universal-fallback"},
+      {"name":"video-motion-graphics","description":"Use when creating After Effects compositions, Premiere Pro motion, video titles, explainer videos, or broadcast motion graphics.","path":"skills/01-by-domain/video-motion-graphics"},
+      {"name":"web-motion-design","description":"Use when building CSS animations, JavaScript transitions, React/Vue motion, or any browser-based animation work.","path":"skills/01-by-domain/web-motion-design"},
       {"name":"anticipation-payoff","description":"Use when designing action sequences, gags, reveals, or any motion that needs setup before delivery—preparing audiences for what's coming and maximizing impact.","path":"skills/02-by-thinking-style/anticipation-payoff"},
       {"name":"attention-direction","description":"Use when controlling where the audience looks—composing shots, choreographing action, revealing information, or any situation requiring clear visual hierarchy and focus management.","path":"skills/02-by-thinking-style/attention-direction"},
       {"name":"character-appeal","description":"Use when creating or animating characters that need to connect with audiences—hero protagonists, memorable villains, lovable sidekicks, or any figure that must have personality and presence.","path":"skills/02-by-thinking-style/character-appeal"},
@@ -10655,6 +10664,7 @@
       {"name":"gesture-responses","description":"Use when responding to touch or click interactions - button presses, drag feedback, swipe responses, tap ripples, or any direct manipulation animation.","path":"skills/05-by-animation-type/gesture-responses"},
       {"name":"hover-interactions","description":"Use when creating mouse hover effects - button highlights, card lifts, link underlines, image zooms, or any pointer-triggered animation.","path":"skills/05-by-animation-type/hover-interactions"},
       {"name":"loading-states","description":"Use when indicating progress or waiting - spinners, progress bars, skeleton screens, shimmer effects, or any animation showing the system is working.","path":"skills/05-by-animation-type/loading-states"},
+      {"name":"scroll-animations","description":"Use when triggering animations on scroll - reveal effects, parallax, sticky headers, progress indicators, or any scroll-linked motion.","path":"skills/05-by-animation-type/scroll-animations"},
       {"name":"state-changes","description":"Use when elements transform in place - toggle switches, expanding accordions, checkbox animations, button states, or any transformation without entering/exiting.","path":"skills/05-by-animation-type/state-changes"},
       {"name":"transition-sequences","description":"Use when orchestrating multi-step animations - page transitions, onboarding flows, wizard steps, complex reveals, or any choreographed animation sequence.","path":"skills/05-by-animation-type/transition-sequences"},
       {"name":"universal-patterns","description":"Use when creating any animation type - provides foundational timing, easing, and principle application that applies to all motion in interfaces.","path":"skills/05-by-animation-type/universal-patterns"},
@@ -10699,6 +10709,7 @@
       {"name":"css-native","description":"Use when implementing Disney's 12 animation principles with pure CSS animations and transitions","path":"skills/09-by-tool-framework/css-native"},
       {"name":"figma-prototyping","description":"Use when implementing Disney's 12 animation principles in Figma prototypes and Smart Animate","path":"skills/09-by-tool-framework/figma-prototyping"},
       {"name":"framer-motion","description":"Use when implementing Disney's 12 animation principles with Framer Motion in React applications","path":"skills/09-by-tool-framework/framer-motion"},
+      {"name":"gsap-greensock","description":"Use when implementing Disney's 12 animation principles with GSAP (GreenSock Animation Platform)","path":"skills/09-by-tool-framework/gsap-greensock"},
       {"name":"lottie-bodymovin","description":"Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects","path":"skills/09-by-tool-framework/lottie-bodymovin"},
       {"name":"motion-one","description":"Use when implementing Disney's 12 animation principles with Motion One (modern, lightweight animation library)","path":"skills/09-by-tool-framework/motion-one"},
       {"name":"popmotion","description":"Use when implementing Disney's 12 animation principles with Popmotion's functional animation library","path":"skills/09-by-tool-framework/popmotion"},
@@ -10741,22 +10752,16 @@
       {"name":"universal-solutions","description":"Use when facing any animation problem as a comprehensive diagnostic framework","path":"skills/12-by-problem-type/universal-solutions"},
       {"name":"user-feedback-clarity","description":"Use when users don't notice feedback, miss state changes, or can't tell if their action worked","path":"skills/12-by-problem-type/user-feedback-clarity"},
       {"name":"ux-friction","description":"Use when animation causes user confusion, delays task completion, or creates frustration","path":"skills/12-by-problem-type/ux-friction"},
-      {"name":"3d-spatial","description":"Use when working in Blender, Unity 3D, Unreal Engine, Cinema 4D, Three.js, React Three Fiber, WebGPU, VR/AR, VisionOS, or any three-dimensional animation. Applies Disney's 12 principles with 3D volume conservation and 90-120fps comfort limits.","path":"v2/skills/3d-spatial"},
-      {"name":"accessible-motion","description":"Use when implementing reduced motion alternatives, prefers-reduced-motion, vestibular-safe animations, WCAG 2.2 compliance, or designing for users with motion sensitivity. Gives a Keep, Substitute, Dampen, or Remove decision tree with live matchMedia listeners.","path":"v2/skills/accessible-motion"},
-      {"name":"animation-principles","description":"Apply Disney's 12 Principles of Animation with calibrated physics, volume-preserving squash/stretch, arcs, anticipation, and restraint rules. Use when designing bodied/character motion, mascots, or overall motion direction. Do NOT use solely for auditing bugs (use audit-motion) or reduced-motion…","path":"v2/skills/animation-principles"},
-      {"name":"audit-motion","description":"Audit, lint, and visually verify animations via static code checks (layout thrashing, transition-all, linear easing, reduced motion) and headless keyframe filmstrips. Use when reviewing motion PRs or fixing jank. Do NOT use solely to design new animations (use animation-principles).","path":"v2/skills/audit-motion"},
-      {"name":"game-development","description":"Use when implementing game animations, player feedback, character movement, combat juice, or interactive entertainment in Unity, Unreal, Godot, Canvas, or other game engines. Applies Disney's 12 principles with 60fps frame data, anticipation tells, and hit-stop.","path":"v2/skills/game-development"},
-      {"name":"gsap-greensock","description":"Use when implementing Disney's 12 animation principles with GSAP (GreenSock Animation Platform) - timelines, Flip, SplitText, MorphSVG, MotionPathPlugin, ScrollTrigger, useGSAP(), and gsap.matchMedia().","path":"v2/skills/gsap-greensock"},
-      {"name":"micro-interactions","description":"Use when designing small UI feedback moments like button states, toggles, checkboxes, tooltips, form validation, loading indicators, or notification badges. Applies Disney's 12 principles under 300ms with tactile press and settle.","path":"v2/skills/micro-interactions"},
-      {"name":"mobile-touch","description":"Use when designing iOS/Android gestures, haptic feedback, touch interactions, bottom sheets, swipe cards, or native mobile animations. Applies Disney's 12 principles in SwiftUI, UIKit, Jetpack Compose, and React Native Reanimated with interruptible springs.","path":"v2/skills/mobile-touch"},
-      {"name":"motion-react","description":"Implement Disney's 12 principles in React and JS using Motion (motion/react, successor to Framer Motion & Motion One). Use when building React springs, layoutId shared elements, or AnimatePresence exits. Do NOT use for pure CSS (use web-motion-design) or GSAP (use gsap-greensock).","path":"v2/skills/motion-react"},
-      {"name":"scroll-animations","description":"Use when triggering animations on scroll - reveal effects, parallax, sticky headers, progress indicators, or any scroll-linked motion. Applies Disney's 12 principles with CSS Scroll-Driven Animations (scroll(), view()), Motion useScroll, and ScrollTrigger.","path":"v2/skills/scroll-animations"},
-      {"name":"video-motion-graphics","description":"Use when creating After Effects compositions, Premiere Pro motion, video titles, explainer or launch videos, kinetic type, broadcast motion graphics, Remotion or Canvas/FFmpeg renders, or AI video prompts (Veo, Sora, Kling, Seedance). Applies Disney's 12 principles.","path":"v2/skills/video-motion-graphics"},
-      {"name":"web-motion-design","description":"Use when building CSS animations, JavaScript transitions, React/Vue motion, page transitions, or any browser-based animation work. Applies Disney's 12 principles with linear() springs, @starting-style, View Transitions, WAAPI, charts, and Rive/Lottie.","path":"v2/skills/web-motion-design"}
+      {"name":"animation-principles","description":"Use when anything should move and the question is how it should feel. Characters, mascots, logos, illustrations, celebrations, and requests like \"bring this to life\", \"add some polish\", \"this feels stiff\" or \"make it feel premium\". Covers whether to animate, how much, timing, weight, character…","path":"v2/skills/animation-principles"},
+      {"name":"game-motion","description":"Use when animating a game or real-time 3D scene. Character movement, jumps, attacks, hit feedback, screen shake, game feel or \"juice\", sprite animation, cameras, and object motion in Godot, Unity, Three.js, React Three Fiber, canvas, or Blender.","path":"v2/skills/game-motion"},
+      {"name":"mobile-motion","description":"Use when animating a native or React Native app. Gestures, bottom sheets, swipe to dismiss, drag, pull to refresh, press feedback, haptics, and screen transitions in SwiftUI, UIKit, Jetpack Compose, or Reanimated. For a mobile website, use web-motion.","path":"v2/skills/mobile-motion"},
+      {"name":"motion-audit","description":"Use after building or changing a web animation, to see and measure it, and when asked to review, debug, or fix motion that looks janky, laggy, off, stiff, or broken. Captures exact frames in a headless browser, reports speed, distance, stalls, and reduced-motion behavior, and scans code for common…","path":"v2/skills/motion-audit"},
+      {"name":"video-motion","description":"Use when making motion for video. Titles, kinetic type, logo reveals, lower thirds, product and explainer videos, social clips, and data videos in Remotion, HTML or canvas rendered with FFmpeg, or After Effects, and when writing prompts for AI video models such as Veo, Kling, Seedance, or Runway.","path":"v2/skills/video-motion"},
+      {"name":"web-motion","description":"Use when animating anything in a browser. Menus, dialogs, drawers, toasts, accordions, tabs, buttons, lists, loading states, page transitions, scroll effects, parallax, SVG, and charts, in CSS, Tailwind, React, Vue, or Svelte, with Motion (Framer Motion), GSAP, Radix, or shadcn. Also for UI that…","path":"v2/skills/web-motion"}
     ]
   },
   "educlopez/ui-craft": {
-    "commit": "1d291d89e1876b04f4549822c0a3654856bc875f",
+    "commit": "f322839494339066a22029bea87737fe7784e18d",
     "skills": [
       {"name":"friction-log","description":"File contributor or agent papercuts as GitHub issues labeled friction, or investigate those issues as the daily friction-log Cloud Agent. Use when you hit repo friction, when asked to log friction, or when spawned to resolve open friction issues.","path":".claude/skills/friction-log"},
       {"name":"adapt","description":"Responsive layout pass covering breakpoints, touch targets, safe areas, and fluid type. Use when the UI has layout or touch issues on mobile/tablet, when adding a new screen that hasn't been tested across viewports, or when the user says \"make it responsive\" / \"fix mobile layout\". Invoke when the…","path":"cli/assets/codex/skills/adapt"},
@@ -10891,13 +10896,13 @@
     ]
   },
   "eugeniughelbur/obsidian-second-brain": {
-    "commit": "f340e25232494a8c5b7fc905232cf3c6ddca214c",
+    "commit": "0bb8f96ee8b0cefda1b7eacd647c2836a6255086",
     "skills": [
       {"name":"obsidian-second-brain","description":"Operate any Obsidian vault as a living, self-rewriting second brain (an evolution of Karpathy's LLM Wiki pattern: sources rewrite existing pages, contradictions reconcile automatically, scheduled agents maintain the vault while you sleep). Use this skill whenever the user asks Claude to read,…","path":""}
     ]
   },
   "everyinfra/seo-skills": {
-    "commit": "ea68b18ab1642bd98775cb99e0afc9b3ad1daa31",
+    "commit": "805b794f5e4fdce2b88a5f00e97d35b86a025511",
     "skills": [
       {"name":"seo-suite","description":"统一的 SEO / GEO 工作台(在网站仓库里改页面 title、meta 描述、robots.txt、canonical、重定向、sitemap 这类搜索引擎看得到的东西时也要先读它:改动要上分支、开草稿 PR):关键词研究、搜索意图与 SERP 分析、内容缺口、竞品与替代方案页规划、内容与标题描述优化、AI 搜索可见度(GEO)、技术审计(检查抓取、收录、跳转、死链、站内链接)、Schema、内链与架构、实体信号、Programmatic SEO、Core Web Vitals、归因埋点、排名监控、外链分析、报告。先统一 intake,再按…","path":"skills/seo-suite"}
     ]
@@ -10939,7 +10944,7 @@
     ]
   },
   "fatihaydost/brand-identity-skill": {
-    "commit": "c739c97957aee03556157b6f157655c39ca00dd2",
+    "commit": "8a8a2f818549cb9e09fe66b4cd2b93d5639da261",
     "skills": [
       {"name":"brand-identity","description":"Brand identity sets from one brief - logo, typography and colour palette built together, measured (contrast, colour blindness, glyph coverage, font licences, small-size logo renders) and compared side by side as identity cards, shown on the user's own site, then a brand guidelines kit (PDF, logo…","path":"skills/brand-identity"}
     ]
@@ -11666,7 +11671,7 @@
     ]
   },
   "gamedev-skills/awesome-gamedev-agent-skills": {
-    "commit": "87a50afff22be42be0deb8f60c85fac1189794e4",
+    "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
     "skills": [
       {"name":"router","description":"Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox) and the task, then reads the chosen skill. Use for making a game, or when unsure which gamedev skill fits a gameplay, art, UI,…","path":"router"},
       {"name":"ai-behavior-trees-utility-ai","description":"Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring. Use when an enemy keeps chasing after losing sight, restarts its action every frame or flip-flops between choices. Not for FSMs, steering or pathfinding…","path":"skills/disciplines/ai-behavior-trees-utility-ai"},
@@ -11799,7 +11804,7 @@
     ]
   },
   "garrytan/gstack": {
-    "commit": "63a5acfd39b77327eb29a43a392be78b6c000758",
+    "commit": "9d992431514cb481dcc87e9b262c752214694cf9",
     "skills": [
       {"name":"gstack","description":"Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)","path":""},
       {"name":"autoplan","description":"One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)","path":"autoplan"},
@@ -11843,7 +11848,7 @@
       {"name":"make-pdf","description":"Read first before any PDF (skip ReportLab, WeasyPrint or fpdf): one command turns markdown into a PDF. Use for: create pdf, write pdf, export pdf. (gstack)","path":"make-pdf"},
       {"name":"merge-queue","description":"Rank pull requests by what can land and who can unblock the rest. (gstack)","path":"merge-queue"},
       {"name":"modernize","description":"Is an old pull request still worth landing? Use for: modernize this pr, rebase this old pr. (gstack)","path":"modernize"},
-      {"name":"office-hours","description":"YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack)","path":"office-hours"},
+      {"name":"office-hours","description":"YC Office Hours: finds what an idea stands or falls on, and says go or what to change. Use for: is this worth building, help me think through. (gstack)","path":"office-hours"},
       {"name":"open-gstack-browser","description":"Launch GStack Browser: AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium. (gstack)","path":"open-gstack-browser"},
       {"name":"gstack-openclaw-ceo-review","description":"Use when asked to review a plan, challenge a proposal, run a CEO review, poke holes in an approach, think bigger about scope, or decide whether to expand or reduce the plan.","path":"openclaw/skills/gstack-openclaw-ceo-review"},
       {"name":"gstack-openclaw-office-hours","description":"Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new product idea or design direction before any code is written.","path":"openclaw/skills/gstack-openclaw-office-hours"},
@@ -11866,7 +11871,7 @@
       {"name":"setup-gbrain","description":"Set up gbrain: install the CLI, initialize a PGLite or Supabase brain, register MCP and trust. Use for: setup gbrain, install gbrain, connect gbrain. (gstack)","path":"setup-gbrain"},
       {"name":"gstack-ship","description":"Ship it: open or update the pull request and, when you asked for that, merge it, get it live and look at the live site again ten minutes later. (gstack)","path":"ship"},
       {"name":"skillify","description":"Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)","path":"skillify"},
-      {"name":"spec","description":"Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)","path":"spec"},
+      {"name":"spec","description":"Write an issue that's true, clear and right to build exactly as written. Use for: spec this out, file an issue, write up a ticket. (gstack)","path":"spec"},
       {"name":"sync-gbrain","description":"Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)","path":"sync-gbrain"},
       {"name":"test-audit","description":"Find tests that prove nothing or only repeat another one, and code that only tests still use. Use for: audit the test suite, find low-value tests. (gstack)","path":"test-audit"},
       {"name":"ubicloud","description":"Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack)","path":"ubicloud"},
@@ -11932,7 +11937,7 @@
     ]
   },
   "github/awesome-copilot": {
-    "commit": "ea868734db309b254d2aad21a2e6bc04b71f2304",
+    "commit": "a76e5d427864407dd014a49602153da65083da3e",
     "skills": [
       {"name":"agentic-workflows","description":"Route gh-aw workflow design/create/debug/upgrade requests to the right prompts.","path":".github/skills/agentic-workflows"},
       {"name":"awesome-copilot-plugin-review","description":"Review external plugin submissions, plugin-related pull requests, and listed-plugin re-reviews for github/awesome-copilot. Assess shipped value, knowledge uplift, supply-chain and data boundaries, publisher history, and evidence before recommending inclusion.","path":".github/skills/awesome-copilot-plugin-review"},
@@ -12531,7 +12536,7 @@
     ]
   },
   "google/skills": {
-    "commit": "a1997c6750fd9130f05c22ec68b7e0afff743cf4",
+    "commit": "6b178b3d204f26def0ba36df99090e288b3ed469",
     "skills": [
       {"name":"data-manager-api-audience-ingestion","description":"Guides developers through managing (adding, removing, and clearing) audience members for Google products using the Data Manager API and its associated client libraries. Use this skill when the user wants to upload audience members, remove specific users, or clear/replace an entire audience for…","path":"skills/ads/data-manager-api-audience-ingestion"},
       {"name":"data-manager-api-event-ingestion","description":"Guides developers through implementing event and conversion ingestion to Google products using the Data Manager API /v1/events:ingest endpoint and its associated client libraries. Use this skill when the user wants to upload offline conversions, enhanced conversions for leads, click conversions,…","path":"skills/ads/data-manager-api-event-ingestion"},
@@ -12565,6 +12570,7 @@
       {"name":"agent-platform-model-registry","description":"Agent Platform Model Registry Management. Use when you need to upload, list, describe, update, or delete machine learning models (and their versions) in the Agent Platform Model Registry. Don't use for model training, model deployment to endpoints, or managing non-Agent Platform models.","path":"skills/cloud/agent-platform-model-registry"},
       {"name":"agent-platform-prompt-management","description":"Manages and orchestrates prompts in Agent Platform. Use when you need to create, list, retrieve, version, or delete managed prompts in Agent Platform. Don't use for model training, model deployment to endpoints, or managing non-Agent Platform prompts.","path":"skills/cloud/agent-platform-prompt-management"},
       {"name":"agent-platform-rag-engine-management","description":"Manage and query Agent Platform RAG Engine Corpora and retrieve grounded contexts using the Google GenAI SDK. Use when listing RAG corpora or files, inspecting a corpus, retrieving contexts, or generating content grounded in a RAG corpus. Do not use for standard database queries (use SQL/Spanner…","path":"skills/cloud/agent-platform-rag-engine-management"},
+      {"name":"agent-platform-semantic-governance","description":"Provisions, inspects, and manages Semantic Governance (SGP) on Agent Gateway in Gemini Enterprise Agent Platform through the agents-cli sgp extension: the policy engine and its networking, natural-language governance policies, MCP server registration, dry-run enforcement, policy verdicts, and usage…","path":"skills/cloud/agent-platform-semantic-governance"},
       {"name":"agent-platform-skill-registry","description":"Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills. Use this skill to enable agents to register functionality or discover new capabilities.","path":"skills/cloud/agent-platform-skill-registry"},
       {"name":"agent-platform-troubleshooting","description":"Troubleshoots Google Cloud Gemini Enterprise Agent Platform issues across Agent Gateway, Agent Connectivity Templates (ACT), Agent Registry, Agent Identity, Identity-Aware Proxy (IAP), Unified Access Policies (UAP), Model Armor, Semantic Governance Policies (SGP), Cloud DNS peering, Private CA…","path":"skills/cloud/agent-platform-troubleshooting"},
       {"name":"agent-platform-tuning","description":"Agent Platform Model Tuning. Use when you need to fine-tune open models or Gemini models using Agent Platform infrastructure. Don't use for model training outside Agent Platform, model deployment to endpoints (use `agent-platform-deploy`), or managing serving endpoints (use…","path":"skills/cloud/agent-platform-tuning"},
@@ -13313,7 +13319,7 @@
     ]
   },
   "heygen-com/hyperframes": {
-    "commit": "6a79f314121c6fd0ed1fd74dc6409a81c664929a",
+    "commit": "55c9292a833dfe36bfc8c906b252c5450185b479",
     "skills": [
       {"name":"captions-overlay","description":"Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video,…","path":".agents/skills/captions-overlay"},
       {"name":"changelog-video","description":"Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained —…","path":".agents/skills/changelog-video"},
@@ -13321,6 +13327,7 @@
       {"name":"motion-doctrine","description":"GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z…","path":".agents/skills/motion-doctrine"},
       {"name":"oversized-cursor","description":"House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap…","path":".agents/skills/oversized-cursor"},
       {"name":"seam-craft","description":"Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark…","path":".agents/skills/seam-craft"},
+      {"name":"hyperframes-docs","description":"Find answers in the HyperFrames documentation (HTML rendered to video). Use to look up how a HyperFrames feature, CLI command or composition attribute works. To make or edit videos, install the full HyperFrames skills instead; this one-file skill only points to the docs.","path":"docs/.mintlify/skills/hyperframes-docs"},
       {"name":"canopy-part-title","description":"Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.","path":"registry/blocks/canopy-part-title"},
       {"name":"code-slice-hero","description":"A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18 variables.","path":"registry/blocks/code-slice-hero"},
       {"name":"cuboid-carousel","description":"A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables.","path":"registry/blocks/cuboid-carousel"},
@@ -13599,7 +13606,7 @@
     ]
   },
   "hugohe3/ppt-master": {
-    "commit": "d30c0e26ee7ed401d98bbecef55eb79b927a72f3",
+    "commit": "90d2a19ecd80d9872c20d21dcd8004a07772f6ac",
     "skills": [
       {"name":"ppt-master","description":"AI-driven presentation workflow for generating editable PPTX decks and slides, reconstructing page visuals, creating reusable Brand/Style/Layout/Deck workspaces, filling native PPTX templates, and enhancing finished PPTX files. Use when the user asks to create, generate, reconstruct, regenerate,…","path":"skills/ppt-master"}
     ]
@@ -13672,7 +13679,7 @@
     ]
   },
   "iannuttall/seo": {
-    "commit": "ed2fb2a597083d3b1af113ff1b3b363034737192",
+    "commit": "01644bec44bc62bc959a8206cfaa431a0e0d7cb9",
     "skills": [
       {"name":"seo","description":"Fix your SEO and win customers from Google, ChatGPT and AI search (SEO, AEO and AI SEO), run by your AI agent for SaaS and B2B teams. A free SEO and Google Search Console MCP server and CLI that reads your real Search Console, Google Analytics, Bing Webmaster Tools, Clicky and Simple Analytics…","path":"skills/seo"}
     ]
@@ -14062,7 +14069,7 @@
     ]
   },
   "jaredrhod/ai-marketing-skills": {
-    "commit": "47b68a5c4d4ee1bf69240e3e7f75a1fe085b8252",
+    "commit": "bb9c2616742d5fd6c39dd7c39668a9aaf9dee77a",
     "skills": [
       {"name":"jaredrhod-marketing","description":"Run any marketing task the way jaredrhod actually runs it. Use whenever the user wants marketing work: writing or improving copy, sales pages, opt-in pages, ads, emails, lead magnets, funnels, or marketing strategy. Loads jaredrhod's core principles plus the matching playbook before producing…","path":"jaredrhod-marketing"}
     ]
@@ -14093,7 +14100,7 @@
     ]
   },
   "jianshuo/claude-skills": {
-    "commit": "a42af7d5a8229b4e255c71e2282aae63c2d1f377",
+    "commit": "0a9bcbf93162023467fc9ac87316a50b7d23144b",
     "skills": [
       {"name":"wangjianshuo-perspective","description":"王建硕的思维框架与表达方式。基于 7 份深度调研（约 100 万词英文博客 + 约 109 万字中文博客， 2002–2022，全部一手）提炼出 7 个核心心智模型、10 条决策启发式和完整的双语表达 DNA。 用途：以王建硕的身份和声音写作、回应、思考——他平实、诚恳、好奇，爱用家常比喻和自造词， 在具体和抽象之间反复架梯子，从不写自己没亲身验证过的东西。 当用户提到「用王建硕的视角」「王建硕会怎么看」「王建硕模式」「像王建硕一样写」 「Jian Shuo Wang perspective」「切换到王建硕」时使用。…","path":"wangjianshuo-perspective"},
       {"name":"wjs-auditing-paper-trades","description":"Use when a trading-strategy backtest looks profitable and is about to be reported or deployed, when setting up or reviewing paper trading (纸面实盘/模拟盘) against a live order book, or when one paper trade loses far more than its price move explains. Also when backtest profit concentrates in small or…","path":"wjs-auditing-paper-trades"},
@@ -14313,7 +14320,7 @@
     ]
   },
   "kajisho5/ffmpeg-skill": {
-    "commit": "5f90051dbb0bd019baff77a77309b58afacfe66b",
+    "commit": "d41d3cb0da9629a96decf229e132b73858e2a42e",
     "skills": [
       {"name":"ffmpeg-skill","description":"Edits video and sound with one command that checks its own result - cut, join, crossfade, resize, vertical 9:16 that follows a face, captions and subtitle files (from a file or from the speech), text, music, noise and hum removal, loudness, speed, chapters, GIF, thumbnail, smaller files - and turns…","path":"skills/ffmpeg-skill"}
     ]
@@ -14566,7 +14573,7 @@
     ]
   },
   "marcosmodly/marketing-skill": {
-    "commit": "dba1be0c266ab48fb6ac6ef6c39a134c54f9a21d",
+    "commit": "5039b289bea47a9798bca8815a8e1264a9d459e2",
     "skills": [
       {"name":"ad-copy-generator","description":"Writes paid ad copy for Meta (Facebook and Instagram), Google Search, and LinkedIn: several variants, each testing a different hook, sized to each platform's limits. Use whenever someone wants ads, ad headlines, PPC or paid social copy, or variants to A/B test, even for one quick ad.","path":"skills/ad-copy-generator"},
       {"name":"clip-montage","description":"Edits the user's own video clips into a finished vertical reel for TikTok, Reels, and Shorts: the best moment of each clip, cuts on the beat, captions, labels, and an end card. Use whenever someone has videos, clips, or footage and wants a montage, reel, recap, tour, or highlights, even before…","path":"skills/clip-montage"},
@@ -14577,11 +14584,11 @@
       {"name":"email-outreach","description":"Writes personalized cold emails to new prospects: researches each one against the ideal customer profile, never contacts anyone twice, and queues drafts for approval. Use whenever someone wants cold emails, prospecting, or outreach to people who don't know them yet, even a handful. Not for existing…","path":"skills/email-outreach"},
       {"name":"email-sequence","description":"Writes a drip, nurture, welcome, or onboarding email sequence: send timing, subject lines with an A/B alternate, preview text, and one CTA per email. Use whenever someone wants the emails people get after signing up, buying, or starting a trial, even just two or three. Cold emails to new contacts:…","path":"skills/email-sequence"},
       {"name":"full-pipeline","description":"Runs a whole campaign from one request: research, posts for each channel, a visual brief, and publishing, pausing for approval before anything goes live. Use whenever someone asks to research something and turn it into published content, or to do a whole campaign end to end.","path":"skills/full-pipeline"},
-      {"name":"launch-film","description":"Makes a launch film nobody speaks in, cut the way an editor cuts one: a few huge words at a time, close-ups of the real product, cuts on the beat, music that stops before the moment that matters. Use when someone wants a launch film, teaser, hype or sizzle reel, or a kinetic-type promo for a…","path":"skills/launch-film"},
+      {"name":"launch-film","description":"Makes a launch film nobody speaks in, led by pictures: the real product up close, 3D scenes in the brand's colors, few words, cuts on the beat, music that stops before the moment that matters. Use when someone wants a launch film, teaser, hype or sizzle reel, or a kinetic-type promo for a product,…","path":"skills/launch-film"},
       {"name":"montage-video","description":"Turns photos of a home, a room, or a product into a finished vertical video: each photo moving like a camera, cut on the beat, with labels, price and specs, and a branded end card. Use whenever someone has listing or product photos and wants a listing video, property tour, slideshow, or product…","path":"skills/montage-video"},
       {"name":"publish-pipeline","description":"Publishes approved content: sends it to n8n, Make, or any webhook, or straight to a platform API, only after showing the exact payload and getting a yes. Use whenever someone wants to publish, post, or send content live, fire a webhook, or send a queued calendar post.","path":"skills/publish-pipeline"},
       {"name":"seo-brief","description":"Writes an SEO content brief for a page: target keyword, search intent, related keywords, a heading outline, and meta title and description, with no made-up search volumes. Use whenever someone wants a page or post to rank, keyword ideas, a content brief, or an outline built for search, even without…","path":"skills/seo-brief"},
-      {"name":"short-form-video","description":"Writes and makes short videos for TikTok, Reels, and Shorts (or 16:9 for YouTube, Reddit, LinkedIn): a hook-first script, captions, hashtags, a posting time, and, if wanted, the rendered video. Use whenever someone wants a TikTok, Reel, Short, narrated launch or demo video, video script, or…","path":"skills/short-form-video"},
+      {"name":"short-form-video","description":"Writes and makes videos for TikTok, Reels, Shorts, and YouTube (16:9, with chapters and a thumbnail), and video ads. Use whenever someone wants a TikTok, Reel, Short, YouTube video, video ad, narrated launch or demo video, video script, or graphics on their video (lower thirds, callouts), even a…","path":"skills/short-form-video"},
       {"name":"visual-brief-generator","description":"Writes an image or video generation brief: a shot list, per-scene prompts for AI image and video tools, aspect ratios, and a style guide. Use whenever someone wants a visual or creative brief, a storyboard, a shot list, or prompts for Midjourney, DALL-E, Runway, or similar, even for a few product…","path":"skills/visual-brief-generator"}
     ]
   },
@@ -17306,7 +17313,7 @@
     ]
   },
   "nexscope-ai/Amazon-Skills": {
-    "commit": "2bcb8cb019cfac6a1e420b11f86209df5ea47686",
+    "commit": "2da2ad6a14cf6b6dcfbbffce454c89563cb40268",
     "skills": [
       {"name":"amazon-a-plus-content","description":"Amazon A+ Content strategy and creation. Module layouts, persuasive copy, comparison charts, image briefs, and conversion optimization. Use when the user asks about A+ Content, Enhanced Brand Content, product storytelling, or Amazon listing enhancement.","path":"amazon-a-plus-content"},
       {"name":"amazon-advertising-strategy","description":"Comprehensive Amazon advertising strategy and campaign optimization. Sponsored Products, Sponsored Brands, Sponsored Display campaign management, budget allocation, ACoS optimization, and performance tracking. Use when the user asks about Amazon PPC, advertising strategy, campaign optimization, or…","path":"amazon-advertising-strategy"},
@@ -17363,7 +17370,7 @@
     ]
   },
   "nexscope-ai/nexscope-ecommerce-skills": {
-    "commit": "ee0e7d8e0ba42d387fb99eaf8393ef0ddfa9eb16",
+    "commit": "b79d62b3bca89c6250b993c01ac57d7fea68e3d5",
     "skills": [
       {"name":"ecommerce.1688-procurement","description":"Assist with authorized 1688 procurement through Nexscope, including OAuth authorization, addresses, SKUs, order previews, confirmed order creation, payment links, order status, logistics, cancellation, receipt confirmation and invoices. Use when users ask to buy on 1688, manage a 1688 order,…","path":"ecommerce-1688-procurement"},
       {"name":"ecommerce-1688-product-billboard","description":"Query 1688 product bestseller billboard data for sourcing discovery and wholesale product research. Trigger when the user mentions 1688 product rankings, 1688 bestseller lists, wholesale hot products, domestic sourcing rankings, dropshipping product selection, 1688 trending products, bulk purchase…","path":"ecommerce-1688-product-billboard"},
@@ -17841,15 +17848,15 @@
     ]
   },
   "owoevan-dev/music-skill": {
-    "commit": "da0719593b330ec6505b740a1dc48d199a75dd93",
+    "commit": "375c68952dd633b9bf938a38ee56802edec134ee",
     "skills": [
       {"name":"music-production","description":"Use whenever the user wants original instrumental music, even if they only ask for 'a song' or 'some music': game, film, video or visual novel music, an RPG scene, a horror or anime-opening-style cue, orchestral, baroque, piano, jazz, blues, bossa nova or organ music, pop ballads, rock, metal, EDM,…","path":"skills/music-production"}
     ]
   },
   "owoevan-dev/sfx-skill": {
-    "commit": "cad4ea38253b9a2b24792e70d38effdb6df56dca",
+    "commit": "88f409451d2712498e9f5f8bb695cadfadf8475f",
     "skills": [
-      {"name":"sound-effects","description":"Designs and makes original sound effects for games and apps. The agent designs each sound for the brief: what the world makes starts from CC0 field recordings it finds, cuts and layers; the rest is layers it writes (oscillators, FM, chip voices, noise, struck modes, instruments) or recipes it…","path":"skills/sound-effects"}
+      {"name":"sound-effects","description":"Makes sound effects for games and apps, and puts sounds that exist already (generated by any tool, bought, recorded) into a game: cut, levelled, looped, in the format of what is there. Small sounds take one command; what the world makes (doors, steps, animals, weather) starts from CC0 field…","path":"skills/sound-effects"}
     ]
   },
   "pbakaus/impeccable": {
@@ -17926,7 +17933,7 @@
     ]
   },
   "phaserjs/phaser": {
-    "commit": "f23171b8caf432b53c2600fe4bfdb40a608ea08e",
+    "commit": "b53cd9cd86a1d30d99249bd3f7d4b7025af08d91",
     "skills": [
       {"name":"actions-and-utilities","description":"Phaser 4 batch Actions on arrays of Game Objects (Phaser.Actions: GridAlign, AlignTo, PlaceOnCircle, PlaceOnLine, RandomRectangle, Spread, SetXY with step, ShiftPosition, WrapInRectangle) and the v4 Actions FitToRegion, AddEffectBloom, AddEffectShine and AddMaskShape. Also Phaser.Utils.Array…","path":"skills/actions-and-utilities"},
       {"name":"animations","description":"Frame animation in Phaser 4: the global Animation Manager (this.anims.create, generateFrameNumbers, generateFrameNames, createFromAseprite, addMix, staggerPlay) and each Sprite's Animation State (sprite.play, playReverse, chain, stop, timeScale), animation events, Aseprite and animation JSON. Use…","path":"skills/animations"},
@@ -18058,7 +18065,7 @@
     ]
   },
   "pqthangv/AutoInternshipClaude": {
-    "commit": "9db6a5fd2219b45c797bb5bec3bae85fbfb97fcd",
+    "commit": "a90af441e97d85fed7fa2ed5a45ec92363f575e5",
     "skills": [
       {"name":"internship-application","description":"Find internships (SimplifyJobs, speedyapply and vanshb03 lists), tailor my Overleaf or Word resume, fill the application (and submit it if I ask) and record what I entered. Use when I share an internship posting or ask to find or apply to one.","path":"internship-application"},
       {"name":"internship-tracker","description":"Track my internship applications: the tracker spreadsheet, what I submitted to each, status updates and interview prep. Use when I ask about my applications, update a status or get an interview.","path":"internship-tracker"}
@@ -18963,7 +18970,7 @@
     ]
   },
   "slackapi/slack-skills-plugin": {
-    "commit": "389000d5bc29e368b4770b0b31ffbf66b917565f",
+    "commit": "b7d16069429823bc07b36c53077bde6d8a277d07",
     "skills": [
       {"name":"block-kit","description":"Use when a developer wants to build or validate Block Kit layouts for Slack messages, modals, or Home tabs: message layouts, modals/forms/dialogs, Home tab interfaces, interactive buttons or menus, or modifying existing Block Kit JSON. Also trigger on any Slack UI component (sections, actions,…","path":"skills/block-kit"},
       {"name":"create-slack-app","description":"Use when a developer wants to create, scaffold, or bootstrap a new Slack app or agent from scratch with the Slack CLI, or scaffold the project for a new app just created in App Settings (`--app`, `--template`, `--team`). Covers prerequisites, authentication, choosing a workspace to install into,…","path":"skills/create-slack-app"},
@@ -19426,7 +19433,7 @@
     ]
   },
   "teng-lin/notebooklm-py": {
-    "commit": "7ea1676d4baea254de4d1c7d985ce2dd1e99b631",
+    "commit": "60efd08da19fd2facb6bef41d28248f836ff9d0c",
     "skills": [
       {"name":"notebooklm","description":"Install, authenticate, troubleshoot, and operate Gemini Notebook through the notebooklm-py CLI or typed async Python API. Use for notebook and source management, grounded chat and research, and artifact generation or download when the user mentions Gemini Notebook, notebooklm-py, the notebooklm…","path":""}
     ]
@@ -19631,7 +19638,7 @@
     ]
   },
   "tronghieu/agent-skills": {
-    "commit": "1c8bd145c672aa06f9b3e20846bad124a89b8727",
+    "commit": "0d1aa6fa5ad912ff7a48e1c38f1640ef19273969",
     "skills": [
       {"name":"bmad-run-inspector","description":"Inspect and explain bmad-loop run artifacts under `.bmad-loop/runs/`. Use for live health checks (\"is it stuck?\", \"is the loop alive?\", \"what is the agent doing?\") and post-run forensics (\"what happened?\", \"why did story X fail?\", \"where did the tokens go?\"). Also triggers on…","path":"skills/bmad-run-inspector"},
       {"name":"brainstorm-coach","description":"Coach structured brainstorming sessions on any topic: diverge on ideas together, then converge on priorities and next steps in a session document. Use whenever the user wants ideas or wants to think out loud, in any language (\"brainstorm with me\", \"give me ideas for…\", \"help me come up with…\",…","path":"skills/brainstorm-coach"},
@@ -19655,7 +19662,7 @@
     ]
   },
   "tt-a1i/archify": {
-    "commit": "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
+    "commit": "cbda75c83a56e32508554ddb94c5a7cc2c7c6a77",
     "skills": [
       {"name":"archify-review","description":"Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.","path":".agents/skills/archify-review"},
       {"name":"archify-tuning","description":"Improve Archify diagram accuracy, visual quality and complete authoring speed with fewer repairs. Use for generation experiments or evaluating changes to layout, routing, diagnostics, authoring instructions and acceptance rules against actual diagrams and agent traces.","path":".agents/skills/archify-tuning"},
@@ -19690,7 +19697,7 @@
     ]
   },
   "upstash/context7": {
-    "commit": "98a38b71cfd5867f424f9f485d66212d86d90155",
+    "commit": "b289978345e11765b8e84b1875c701c222ccfee3",
     "skills": [
       {"name":"context7-docs","description":"Fetch up-to-date documentation and code examples for any library, framework, SDK, CLI tool, or cloud service. Use whenever the user asks about a specific library — even well-known ones like React, Next.js, Prisma, Express, Tailwind, Django, or Spring Boot — because training data may not reflect…","path":"packages/pi/skills/context7-docs"},
       {"name":"context7-cli","description":"Use the ctx7 CLI to fetch library documentation and configure Context7 MCP. Activate when the user mentions \"ctx7\" or \"context7\", needs current docs for any library, or needs to set up Context7 for their AI coding agent.","path":"skills/context7-cli"},
@@ -20171,7 +20178,7 @@
     ]
   },
   "zenstory-ai/oh-story": {
-    "commit": "31cd89101807a036b8be303f51dc300ccdab4cbc",
+    "commit": "8db1929088b7aa46714470a4cf460ae01bd433c4",
     "skills": [
       {"name":"browser-cdp","description":"Use this skill when you need to control a Chrome browser via CDP (Chrome DevTools Protocol) to reuse existing login sessions. Covers: launching Chrome in debug mode, opening URLs, waiting for page load, evaluating JavaScript, taking snapshots, and extracting auth tokens. Trigger phrases: browser…","path":"skills/browser-cdp"},
       {"name":"story","description":"网络小说工具箱主入口。根据用户需求自动路由到对应 skill，并可启动本地 Dashboard。触发方式：/story、$story、/story dashboard、/网文、「我想写小说」「记住我的写作习惯」「打开工作台」「检查更新」。","path":"skills/story"},
@@ -20190,7 +20197,7 @@
     ]
   },
   "zenstory-ai/video-recap-skills": {
-    "commit": "d52e6f6d6498503f13ae60861ce51587e015f872",
+    "commit": "9f0a3c6591493e9bb409e5e0053f37002b7bec32",
     "skills": [
       {"name":"video-recap","description":"AI video editing and recap with timeline.json v3, local tools and dual-layer QA. 通用剪辑与解说总入口，编排混剪、对白快剪、短解说与跨集长解说，输出成片或剪映草稿，实看闪帧与残镜并返修。","path":"skills/video-recap"},
       {"name":"video-reference","description":"Analyze one or more finished reference videos locally to extract hook 3s strips, layout/aspect, craft signals, and soft recap_hints style baselines, distilling reusable REFERENCE_NOTES.md + reference_metrics.json for downstream editing and QA comparison.…","path":"skills/video-reference"}
