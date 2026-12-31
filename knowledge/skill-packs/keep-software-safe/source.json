@@ -1,0 +1,196 @@
+{
+ "name": "Keep software safe",
+ "about": "Threats, settings and code checks",
+ "topic": "For developers",
+ "lists": [
+  "security-code"
+ ],
+ "ask": "Is this login code safe?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "check-your-app-before-you-share-it",
+   "name": "Check your app before you share it",
+   "when": "You made an app with AI and want to know if it is safe to send people the link.",
+   "asks": [
+    "Is my generated app safe to share?",
+    "Audit this prompt-built app before I post the link",
+    "What should I test before launching a vibe-coded app?",
+    "Check my app for the usual mistakes"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/vibe-app-launch-audit",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "find-how-your-app-could-be-attacked",
+   "name": "Find how your app could be attacked",
+   "when": "You are designing something and want to list the risks before you build it (threat model).",
+   "asks": [
+    "Do a security design review?",
+    "Document security risks.",
+    "Apply STRIDE to a design."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/threat-model",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "review-code-for-security-holes",
+   "name": "Review code for security holes",
+   "when": "You changed code and want to find places where an attacker could get in.",
+   "project": "kklimuk/docx-cli",
+   "author": "kklimuk",
+   "license": "MIT",
+   "url": "https://github.com/kklimuk/docx-cli/tree/4f61487509445fbe86881331190f8de0ed352269/.claude/skills/security-review",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "protect-logins-forms-and-uploads",
+   "name": "Protect logins, forms and uploads",
+   "when": "You build sign in, forms, file uploads or payments and want them safe.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/security-and-hardening",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "check-the-packages-you-use",
+   "name": "Check the packages you use",
+   "when": "Your project uses many packages and you want to find holes, bad licenses and old versions.",
+   "asks": [
+    "Audit dependencies.",
+    "Review package security.",
+    "Check license compliance.",
+    "Assess dependency health.",
+    "Produce a vulnerability report."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/dependency-audit",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "decide-which-security-alerts-to-fix-first",
+   "name": "Decide which security alerts to fix first",
+   "when": "A scanner shows a list of vulnerabilities (CVE) and you cannot fix them all today.",
+   "asks": [
+    "Triage a CVE.",
+    "Prioritize scanner/pentest findings.",
+    "Assess a vuln's risk.",
+    "Decide what to patch first."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/vuln-triage",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "make-github-actions-safe",
+   "name": "Make GitHub Actions safe",
+   "when": "You use GitHub Actions and want to protect your tokens, secrets and builds.",
+   "project": "github/awesome-copilot",
+   "author": "github",
+   "license": "MIT",
+   "url": "https://github.com/github/awesome-copilot/tree/ea868734db309b254d2aad21a2e6bc04b71f2304/skills/github-actions-hardening",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "spot-text-that-tries-to-trick-your-ai",
+   "name": "Spot text that tries to trick your AI",
+   "when": "An email, page or file may contain hidden instructions for your AI agent (prompt injection).",
+   "asks": [
+    "Is this content trying to hijack my agent?",
+    "Check this page.",
+    "File for prompt injection.",
+    "Spot the injection.",
+    "Why did my agent go off-task?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/injection-spotter",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "respond-when-you-have-been-hacked",
+   "name": "Respond when you have been hacked",
+   "when": "Someone got in, keys leaked or data is gone, and you need to know what to do first.",
+   "asks": [
+    "Respond to a breach/compromise/security incident.",
+    "Write an IR plan.",
+    "Produce a post-incident report."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/security-incident-response",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-a-security-test-report",
+   "name": "Write a security test report",
+   "when": "You tested a system with permission and must explain what you found.",
+   "asks": [
+    "Document a pentest.",
+    "Write up the security assessment findings.",
+    "Write the report for this authorised engagement.",
+    "Turn these findings into a report the client will act on."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/pentest-report",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "AI built my app, is it safe to share the link?",
+   "check-your-app-before-you-share-it"
+  ],
+  [
+   "How could someone attack my new payment feature?",
+   "find-how-your-app-could-be-attacked"
+  ],
+  [
+   "Check my code for security problems",
+   "review-code-for-security-holes"
+  ],
+  [
+   "How do I store passwords safely?",
+   "protect-logins-forms-and-uploads"
+  ],
+  [
+   "Are my npm packages safe?",
+   "check-the-packages-you-use"
+  ],
+  [
+   "The scanner found 200 vulnerabilities, which first?",
+   "decide-which-security-alerts-to-fix-first"
+  ],
+  [
+   "Is my GitHub Actions workflow secure?",
+   "make-github-actions-safe"
+  ],
+  [
+   "Does this email try to trick my AI agent?",
+   "spot-text-that-tries-to-trick-your-ai"
+  ],
+  [
+   "We were hacked, what do we do first?",
+   "respond-when-you-have-been-hacked"
+  ],
+  [
+   "Write up my penetration test",
+   "write-a-security-test-report"
+  ]
+ ]
+}

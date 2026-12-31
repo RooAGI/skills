@@ -16,7 +16,6 @@ Plan, write and reuse content. Then ask: *Turn this article into a newsletter*
 - **Pitch an article to an editor:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/story-pitch Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Practice for a press interview:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/the-journalist-call Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Adapt a slogan for another country:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/transcreation Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
-- **Write an FAQ page:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/faq-builder Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 
 The license texts are in `LICENSES.txt`. The authors are not connected with
 Membrick Knowledge and do not endorse it.

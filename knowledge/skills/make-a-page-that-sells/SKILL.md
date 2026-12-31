@@ -1,6 +1,6 @@
 ---
 name: make-a-page-that-sells
-description: "Landing pages, forms and tests. Use when the user asks for help with: better website popups; better upgrade screens; write a landing page; write a long sales page; write a product description; say what you do in one sentence; ask a customer for a testimonial; pick the best quote from a review; get visitors to leave their email; make a form people finish; find out why a page does not sell; plan how to improve a page; learn from another website's page; plan an a/b test; read the result of an a/b test."
+description: "Landing pages, forms and tests. Use when the user asks for help with: better website popups; better upgrade screens; write a landing page; write a long sales page; say what you do in one sentence; ask a customer for a testimonial; pick the best quote from a review; get visitors to leave their email; make a form people finish; find out why a page does not sell; plan how to improve a page; learn from another website's page; plan an a/b test; read the result of an a/b test."
 license: "MIT"
 metadata:
   source: "https://knowledge.rooagi.com/packs/make-a-page-that-sells/"
@@ -23,7 +23,6 @@ Landing pages, forms and tests.
 - [Better upgrade screens](references/paywall-upgrade-cro.md): Your app has free users and you want a better screen that asks them to upgrade and pay.
 - [Write a landing page](references/write-a-landing-page.md): You need the words for a page about one product, offer or sign-up.
 - [Write a long sales page](references/write-a-long-sales-page.md): You sell a course or an expensive offer and one page must do all the selling.
-- [Write a product description](references/write-a-product-description.md): You need words for a product in an online shop.
 - [Say what you do in one sentence](references/say-what-you-do-in-one-sentence.md): People do not understand what you sell or why it is better.
 - [Ask a customer for a testimonial](references/ask-a-customer-for-a-testimonial.md): You want happy customers to write a few good words or a review.
 - [Pick the best quote from a review](references/pick-the-best-quote-from-a-review.md): You have a long review or interview and want one short quote to show.

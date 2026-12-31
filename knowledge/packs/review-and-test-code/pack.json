@@ -1,0 +1,29 @@
+{
+  "format": "membrick-pack/1",
+  "name": "review-and-test-code",
+  "description": "Find bugs, write tests and review changes. 12 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/review-and-test-code/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "review-and-test-code:find-and-fix-a-bug",
+    "review-and-test-code:write-a-bug-report",
+    "review-and-test-code:explain-what-code-does",
+    "review-and-test-code:review-a-pull-request",
+    "review-and-test-code:check-code-that-ai-wrote",
+    "review-and-test-code:answer-review-comments-on-your-code",
+    "review-and-test-code:write-test-cases-for-a-feature",
+    "review-and-test-code:add-tests-where-there-are-none",
+    "review-and-test-code:test-your-website-in-a-real-browser",
+    "review-and-test-code:change-old-code-safely",
+    "review-and-test-code:clean-up-messy-code",
+    "review-and-test-code:get-time-to-fix-technical-debt"
+  ],
+  "tags": [
+    "skills",
+    "review-and-test-code"
+  ]
+}

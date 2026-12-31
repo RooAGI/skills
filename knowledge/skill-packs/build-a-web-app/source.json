@@ -1,0 +1,189 @@
+{
+ "name": "Build a web app",
+ "about": "Pages, APIs and data",
+ "topic": "For developers",
+ "lists": [
+  "web-apps",
+  "mobile-apps",
+  "apis-backend",
+  "databases"
+ ],
+ "ask": "Design the database for a shop",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "draw-how-the-system-fits-together",
+   "name": "Draw how the system fits together",
+   "when": "You want one diagram of the services, databases and how they connect.",
+   "asks": [
+    "Draw an architecture.",
+    "Show how components fit together.",
+    "Map a system/data flow.",
+    "Visualize services and dependencies."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/architecture-diagram",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "keep-business-rules-apart-from-the-framework",
+   "name": "Keep business rules apart from the framework",
+   "when": "You want an app you can change later, with clean layers (clean architecture).",
+   "project": "ciembor/agent-rules-books",
+   "author": "ciembor",
+   "license": "MIT",
+   "url": "https://github.com/ciembor/agent-rules-books/tree/893a88a6fce3a80c565bf39ac65021b43a8b2990/clean-architecture",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "decide-if-you-need-a-database",
+   "name": "Decide if you need a database",
+   "when": "Your spreadsheet is breaking and you wonder if it should become a database or app.",
+   "asks": [
+    "Should this be a database?",
+    "Our spreadsheet is breaking.",
+    "Is it time to move off sheets?",
+    "What should replace this monster workbook?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/spreadsheet-or-database",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "design-the-database-tables",
+   "name": "Design the database tables",
+   "when": "You know what your app must remember and need tables, keys and indexes.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/database-schema-designer",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "speed-up-a-slow-sql-query",
+   "name": "Speed up a slow SQL query",
+   "when": "One query takes seconds and you want to know why and how to fix it.",
+   "asks": [
+    "Speed up a slow query.",
+    "Reduce a query's cost/scan.",
+    "Fix a timeout.",
+    "Review a query plan."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sql-optimizer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "design-an-api",
+   "name": "Design an API",
+   "when": "Other apps or your own pages will call your server and you want clear, safe endpoints.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/api-and-interface-design",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "build-a-page-with-loading-empty-and-error-states",
+   "name": "Build a page with loading, empty and error states",
+   "when": "You build a page in code and it must work on phones, with a keyboard and when things go wrong.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/frontend-ui-engineering",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-react-code",
+   "name": "Write React code",
+   "when": "You build with React or Next.js and use hooks, forms and server components.",
+   "project": "Jeffallan/claude-skills",
+   "author": "Jeffallan",
+   "license": "MIT",
+   "url": "https://github.com/Jeffallan/claude-skills/tree/2a775921812cc1621a104c29adc2a72d0d243b9d/plugin/skills/react-expert",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-reusable-components",
+   "name": "Make reusable components",
+   "when": "You build buttons, menus and cards that many pages share in React, Vue or Svelte.",
+   "project": "wshobson/agents",
+   "author": "wshobson",
+   "license": "MIT",
+   "url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/ui-design/skills/web-component-design",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "set-up-tailwind-with-your-own-colours",
+   "name": "Set up Tailwind with your own colours",
+   "when": "You use Tailwind CSS and want one set of colours, sizes and components, and dark mode.",
+   "project": "wshobson/agents",
+   "author": "wshobson",
+   "license": "MIT",
+   "url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/frontend-mobile-development/skills/tailwind-design-system",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-slow-page-fast",
+   "name": "Make a slow page fast",
+   "when": "Your page loads slowly, jumps around or reacts late (Core Web Vitals).",
+   "project": "addyosmani/web-quality-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/web-quality-skills/tree/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/core-web-vitals",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "Diagram of my app with its services and database",
+   "draw-how-the-system-fits-together"
+  ],
+  [
+   "How do I structure my code so I can swap the database later?",
+   "keep-business-rules-apart-from-the-framework"
+  ],
+  [
+   "Our spreadsheet is a mess, should it be a database?",
+   "decide-if-you-need-a-database"
+  ],
+  [
+   "Which tables do I need for a booking app?",
+   "design-the-database-tables"
+  ],
+  [
+   "This SQL query is slow",
+   "speed-up-a-slow-sql-query"
+  ],
+  [
+   "Design a REST API for orders",
+   "design-an-api"
+  ],
+  [
+   "What should my page show while loading or when there is an error?",
+   "build-a-page-with-loading-empty-and-error-states"
+  ],
+  [
+   "useEffect runs twice in React",
+   "write-react-code"
+  ],
+  [
+   "Reusable button component in Vue",
+   "make-reusable-components"
+  ],
+  [
+   "Tailwind dark mode and brand colours",
+   "set-up-tailwind-with-your-own-colours"
+  ],
+  [
+   "My website loads slowly",
+   "make-a-slow-page-fast"
+  ]
+ ]
+}

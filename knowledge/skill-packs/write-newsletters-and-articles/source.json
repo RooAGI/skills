@@ -162,22 +162,6 @@
    "license": "MIT",
    "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/transcreation",
    "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
-  },
-  {
-   "id": "write-an-faq-page",
-   "name": "Write an FAQ page",
-   "when": "People keep asking the same questions and you want one page with the answers.",
-   "asks": [
-    "Create an FAQ for this product/process/team.",
-    "I answer the same questions weekly.",
-    "Turn our support threads into docs.",
-    "Why does nobody find our answers?"
-   ],
-   "project": "mohitagw15856/pm-claude-skills",
-   "author": "mohitagw15856",
-   "license": "MIT",
-   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/faq-builder",
-   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
   }
  ],
  "questions": [
@@ -228,10 +212,6 @@
   [
    "Make our slogan work in Spanish",
    "adapt-a-slogan-for-another-country"
-  ],
-  [
-   "Make an FAQ page from customer questions",
-   "write-an-faq-page"
   ]
  ]
 }

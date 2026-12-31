@@ -138,8 +138,6 @@ The discipline that keeps writers from diverging:
 
 Verify the loop once end-to-end when setting it up: remote commit via API → local pull → file appears in the vault.
 
-
-
 ## Notes on quality
 
 - **Quality over quantity.** Fewer well-connected wiki pages beat many thin ones. Hold raw files for clarification if compilation would produce a thin page.

@@ -1,0 +1,228 @@
+{
+ "name": "Add AI to your product",
+ "about": "Search, prompts and testing",
+ "topic": "For developers",
+ "lists": [
+  "machine-learning",
+  "connect-apps"
+ ],
+ "ask": "How do I test my chatbot?",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "plan-an-ai-feature",
+   "name": "Plan an AI feature",
+   "when": "You want to add AI to your app or product, do not know where to start, and must decide what it does when it is wrong.",
+   "asks": [
+    "Spec an AI/LLM feature.",
+    "Write a PRD for a feature that uses a model.",
+    "Plan an AI capability."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/ai-feature-prd",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "work-out-what-the-ai-will-cost",
+   "name": "Work out what the AI will cost",
+   "when": "You need to know the price per request, the monthly bill and how fast it answers.",
+   "asks": [
+    "Estimate LLM API costs.",
+    "Set a latency/token budget.",
+    "Decide which model tier to use.",
+    "Bring down the cost of an AI feature."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/llm-cost-latency-budget",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "fix-a-prompt-that-does-not-work",
+   "name": "Fix a prompt that does not work",
+   "when": "The AI ignores your instructions or gives different answers every time.",
+   "asks": [
+    "Why isn't my prompt working?",
+    "The AI keeps ignoring one of my instructions — why?",
+    "My prompt gives me different results every time.",
+    "Help me fix this prompt, it's not doing what I want.",
+    "How do I get consistent output from this prompt?"
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/prompt-debugging",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "let-the-ai-answer-from-your-documents",
+   "name": "Let the AI answer from your documents",
+   "when": "You want a chatbot that answers from your own files, with sources (RAG).",
+   "project": "wshobson/agents",
+   "author": "wshobson",
+   "license": "MIT",
+   "url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-application-dev/skills/rag-implementation",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "choose-embeddings-and-cut-up-documents",
+   "name": "Choose embeddings and cut up documents",
+   "when": "Search over your documents finds the wrong pieces and you must pick a model and chunk size.",
+   "project": "wshobson/agents",
+   "author": "wshobson",
+   "license": "MIT",
+   "url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-application-dev/skills/embedding-strategies",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "test-if-your-ai-feature-really-works",
+   "name": "Test if your AI feature really works",
+   "when": "You want a small set of test cases to run every time you change the prompt or model (evals).",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/agent-eval-harness",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "connect-your-product-to-ai-agents-mcp",
+   "name": "Connect your product to AI agents (MCP)",
+   "when": "You want assistants like Claude to use your product through an MCP server.",
+   "asks": [
+    "Spec an MCP server.",
+    "Expose a product to agents.",
+    "Design tools for Claude.",
+    "Review why an existing MCP server performs badly."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/mcp-server-spec",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "decide-what-the-agent-may-do-alone",
+   "name": "Decide what the agent may do alone",
+   "when": "An agent will send, pay or delete things and some steps need a person to approve.",
+   "asks": [
+    "Design approval workflows for AI actions.",
+    "Decide what an agent may do autonomously.",
+    "Fix approval fatigue in an existing loop."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/human-in-the-loop-design",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "design-a-phone-or-voice-assistant",
+   "name": "Design a phone or voice assistant",
+   "when": "An AI will answer calls and must not drive callers mad.",
+   "asks": [
+    "Design a voice agent.",
+    "Automate a phone line.",
+    "Spec an IVR replacement.",
+    "Review why callers hate an existing voice bot."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/voice-agent-design",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "see-what-your-ai-does-after-launch",
+   "name": "See what your AI does after launch",
+   "when": "Your AI feature is live and you want logs, numbers and alerts when it misbehaves.",
+   "asks": [
+    "What to log for an LLM app?",
+    "Design agent tracing.",
+    "Define quality and cost monitors."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/agent-observability-spec",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "decide-if-you-should-fine-tune-a-model",
+   "name": "Decide if you should fine-tune a model",
+   "when": "You think about training your own model and want to know if it is worth it.",
+   "project": "wshobson/agents",
+   "author": "wshobson",
+   "license": "MIT",
+   "url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-finetuning/skills/finetuning-method-selection",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "describe-a-dataset-so-others-can-trust-it",
+   "name": "Describe a dataset so others can trust it",
+   "when": "You must document training data: where it came from, what is in it and its limits.",
+   "asks": [
+    "Write a datasheet for a dataset.",
+    "Document training/eval data.",
+    "Assess whether a dataset is fit for a use."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/dataset-datasheet",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  }
+ ],
+ "questions": [
+  [
+   "We want to add AI to our app, where do we start?",
+   "plan-an-ai-feature"
+  ],
+  [
+   "How much will the API cost per month?",
+   "work-out-what-the-ai-will-cost"
+  ],
+  [
+   "The AI ignores my instructions",
+   "fix-a-prompt-that-does-not-work"
+  ],
+  [
+   "Chatbot that answers from our PDF manuals",
+   "let-the-ai-answer-from-your-documents"
+  ],
+  [
+   "Which embedding model and chunk size?",
+   "choose-embeddings-and-cut-up-documents"
+  ],
+  [
+   "How do I test that a new prompt is better?",
+   "test-if-your-ai-feature-really-works"
+  ],
+  [
+   "Build an MCP server for our product",
+   "connect-your-product-to-ai-agents-mcp"
+  ],
+  [
+   "Should the agent ask before it sends an email?",
+   "decide-what-the-agent-may-do-alone"
+  ],
+  [
+   "AI that answers our phone",
+   "design-a-phone-or-voice-assistant"
+  ],
+  [
+   "Alerts when our AI gives bad answers in production",
+   "see-what-your-ai-does-after-launch"
+  ],
+  [
+   "Fine-tune or RAG?",
+   "decide-if-you-should-fine-tune-a-model"
+  ],
+  [
+   "Document our training data",
+   "describe-a-dataset-so-others-can-trust-it"
+  ]
+ ]
+}

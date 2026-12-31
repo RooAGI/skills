@@ -1,0 +1,28 @@
+{
+  "format": "membrick-pack/1",
+  "name": "make-a-game",
+  "description": "Design, levels, feel and Godot basics. 11 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/make-a-game/",
+  "license": "Apache 2.0 AND MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 11,
+  "sequence": [
+    "make-a-game:write-a-one-page-game-design",
+    "make-a-game:design-a-board-game-or-card-game",
+    "make-a-game:design-a-level",
+    "make-a-game:make-hits-and-jumps-feel-good",
+    "make-a-game:make-smart-enemies",
+    "make-a-game:build-branching-dialogue",
+    "make-a-game:fix-jittery-or-broken-physics",
+    "make-a-game:generate-dungeons-and-maps",
+    "make-a-game:balance-coins-prices-and-rewards",
+    "make-a-game:plan-a-playtest",
+    "make-a-game:turn-playtest-notes-into-changes"
+  ],
+  "tags": [
+    "skills",
+    "make-a-game"
+  ]
+}

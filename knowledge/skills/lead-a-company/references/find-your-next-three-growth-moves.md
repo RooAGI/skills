@@ -19,7 +19,7 @@ Proceed immediately to Task Execution (skip the "loaded" message).
 
 ## Task Execution
 
-When user requirements are available (either from initial what the user describes or follow-up message):
+When you know what the person needs:
 
 ### 1. Read Business Context
 Check whether the person has already described the business, here or in a file or memory you can read.

@@ -167,7 +167,7 @@
    "author": "mohitagw15856",
    "license": "MIT",
    "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/late-invoice-chaser",
-   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
   },
   {
    "id": "set-money-aside-for-tax",

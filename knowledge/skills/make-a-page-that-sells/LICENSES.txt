@@ -75,7 +75,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ======================================================================
-For: Write a long sales page, Write a product description, Say what you do in one sentence, Ask a customer for a testimonial, Pick the best quote from a review, Plan how to improve a page, Learn from another website's page, Plan an A/B test, Read the result of an A/B test
+For: Write a long sales page, Say what you do in one sentence, Ask a customer for a testimonial, Pick the best quote from a review, Plan how to improve a page, Learn from another website's page, Plan an A/B test, Read the result of an A/B test
 ======================================================================
 
 MIT License

@@ -1,6 +1,6 @@
 ---
 name: write-newsletters-and-articles
-description: "Plan, write and reuse content. Use when the user asks for help with: write a newsletter issue; plan and grow a newsletter; write a better headline; plan a content calendar; update an old article; write a series of emails; keep your emails out of spam; write a press release; ask a journalist to cover your story; pitch an article to an editor; practice for a press interview; adapt a slogan for another country; write an faq page."
+description: "Plan, write and reuse content. Use when the user asks for help with: write a newsletter issue; plan and grow a newsletter; write a better headline; plan a content calendar; update an old article; write a series of emails; keep your emails out of spam; write a press release; ask a journalist to cover your story; pitch an article to an editor; practice for a press interview; adapt a slogan for another country."
 license: "MIT"
 metadata:
   source: "https://knowledge.rooagi.com/packs/write-newsletters-and-articles/"
@@ -31,4 +31,3 @@ Plan, write and reuse content.
 - [Pitch an article to an editor](references/pitch-an-article-to-an-editor.md): You are a writer and want a magazine or newspaper to accept your article idea.
 - [Practice for a press interview](references/practice-for-a-press-interview.md): A reporter will interview you and you want to practice hard questions.
 - [Adapt a slogan for another country](references/adapt-a-slogan-for-another-country.md): A translated ad or slogan sounds flat in the other language.
-- [Write an FAQ page](references/write-an-faq-page.md): People keep asking the same questions and you want one page with the answers.

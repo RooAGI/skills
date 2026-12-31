@@ -1,5 +1,5 @@
 ======================================================================
-For: Write down how a task is done, Make the staff schedule, Forecast your cash, Get a late invoice paid, Sort your bookkeeping, Compare budget with actual spending, Write an expense policy, Check payroll before payday, Ask suppliers for offers, Score a supplier you already use, Know which papers to keep
+For: Write down how a task is done, Make the staff schedule, Forecast your cash, Sort your bookkeeping, Compare budget with actual spending, Write an expense policy, Check payroll before payday, Ask suppliers for offers, Score a supplier you already use, Know which papers to keep
 ======================================================================
 
 MIT License

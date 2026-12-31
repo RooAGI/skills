@@ -1,0 +1,218 @@
+{
+ "name": "Review and test code",
+ "about": "Find bugs, write tests and review changes",
+ "topic": "For developers",
+ "lists": [
+  "code-review",
+  "languages-code"
+ ],
+ "ask": "Find out why this test fails",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "find-and-fix-a-bug",
+   "name": "Find and fix a bug",
+   "when": "An error appears, your test fails or something stopped working and you do not know why.",
+   "project": "addyosmani/agent-skills",
+   "author": "addyosmani",
+   "license": "MIT",
+   "url": "https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/debugging-and-error-recovery",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "write-a-bug-report",
+   "name": "Write a bug report",
+   "when": "You found a problem and someone else must be able to repeat and fix it.",
+   "asks": [
+    "Write a bug report.",
+    "File a defect.",
+    "Report an issue.",
+    "Turn it's broken into an actionable ticket."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/bug-report",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "explain-what-code-does",
+   "name": "Explain what code does",
+   "when": "You see code you do not understand and want it in plain English.",
+   "asks": [
+    "Explain code.",
+    "Walk through a function.",
+    "Understand an unfamiliar snippet.",
+    "Onboard to a file."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/code-explainer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "review-a-pull-request",
+   "name": "Review a pull request",
+   "when": "You read someone's code change and want to give useful, kind comments.",
+   "asks": [
+    "Review code.",
+    "Give PR feedback.",
+    "Review this change."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/code-review-guide",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "check-code-that-ai-wrote",
+   "name": "Check code that AI wrote",
+   "when": "The code looks right but an AI wrote it, and you want to catch its usual mistakes.",
+   "asks": [
+    "Review this AI-generated pull request.",
+    "Claude wrote this code: what did it get wrong?",
+    "Check this PR for hallucinated APIs.",
+    "Set review standards for a team using coding agents."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/ai-code-review",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "answer-review-comments-on-your-code",
+   "name": "Answer review comments on your code",
+   "when": "You got a review comment on your code and you agree, disagree or do not understand it.",
+   "project": "obra/superpowers",
+   "author": "obra",
+   "license": "MIT",
+   "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "write-test-cases-for-a-feature",
+   "name": "Write test cases for a feature",
+   "when": "You have a feature, such as a login page, and want a list of cases to test.",
+   "asks": [
+    "Write test cases for this story.",
+    "Write test scenarios for checkout.",
+    "Build a test suite for this feature.",
+    "Derive tests from these acceptance criteria."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/test-case-writer",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "add-tests-where-there-are-none",
+   "name": "Add tests where there are none",
+   "when": "Parts of your code have no tests and you want to raise coverage.",
+   "project": "OneWave-AI/claude-skills",
+   "author": "OneWave-AI",
+   "license": "MIT",
+   "url": "https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/test-coverage-improver",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "test-your-website-in-a-real-browser",
+   "name": "Test your website in a real browser",
+   "when": "You want automatic tests that click through your site with Playwright or Cypress.",
+   "project": "wshobson/agents",
+   "author": "wshobson",
+   "license": "MIT",
+   "url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/developer-essentials/skills/e2e-testing-patterns",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "change-old-code-safely",
+   "name": "Change old code safely",
+   "when": "You must change old (legacy) code that nobody understands and that has no tests.",
+   "project": "ciembor/agent-rules-books",
+   "author": "ciembor",
+   "license": "MIT",
+   "url": "https://github.com/ciembor/agent-rules-books/tree/893a88a6fce3a80c565bf39ac65021b43a8b2990/working-effectively-with-legacy-code",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "clean-up-messy-code",
+   "name": "Clean up messy code",
+   "when": "The code works but is a mess, and you want to tidy it (refactor) without breaking it.",
+   "asks": [
+    "Plan a refactor of this module.",
+    "This code is tangled: how do we clean it up safely?",
+    "Restructure this before we add the feature.",
+    "Plan small behaviour-preserving steps."
+   ],
+   "project": "mohitagw15856/pm-claude-skills",
+   "author": "mohitagw15856",
+   "license": "MIT",
+   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/refactoring-plan",
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
+  },
+  {
+   "id": "get-time-to-fix-technical-debt",
+   "name": "Get time to fix technical debt",
+   "when": "Old shortcuts slow the team down and you must explain to a manager why to fix them.",
+   "project": "cbrock84/headcount",
+   "author": "cbrock84",
+   "license": "MIT",
+   "url": "https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/technology/skills/technical-debt-management",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "My test fails and I do not know why",
+   "find-and-fix-a-bug"
+  ],
+  [
+   "App crashes, how do I report it to the developers?",
+   "write-a-bug-report"
+  ],
+  [
+   "What does this function do?",
+   "explain-what-code-does"
+  ],
+  [
+   "Review my colleague's pull request",
+   "review-a-pull-request"
+  ],
+  [
+   "ChatGPT wrote this code, can I trust it?",
+   "check-code-that-ai-wrote"
+  ],
+  [
+   "I disagree with a review comment on my code",
+   "answer-review-comments-on-your-code"
+  ],
+  [
+   "Test cases for a login page",
+   "write-test-cases-for-a-feature"
+  ],
+  [
+   "Our test coverage is only 30 percent",
+   "add-tests-where-there-are-none"
+  ],
+  [
+   "Playwright test for checkout",
+   "test-your-website-in-a-real-browser"
+  ],
+  [
+   "I must change old code without tests",
+   "change-old-code-safely"
+  ],
+  [
+   "This file is a mess, refactor it",
+   "clean-up-messy-code"
+  ],
+  [
+   "Convince my manager to fix technical debt",
+   "get-time-to-fix-technical-debt"
+  ]
+ ]
+}

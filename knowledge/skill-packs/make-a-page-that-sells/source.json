@@ -45,22 +45,6 @@
    "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
   },
   {
-   "id": "write-a-product-description",
-   "name": "Write a product description",
-   "when": "You need words for a product in an online shop.",
-   "asks": [
-    "Write a product description.",
-    "Write e-commerce listing copy.",
-    "Write a product page.",
-    "Rewrite this flat product blurb."
-   ],
-   "project": "mohitagw15856/pm-claude-skills",
-   "author": "mohitagw15856",
-   "license": "MIT",
-   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/product-description",
-   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
-  },
-  {
    "id": "say-what-you-do-in-one-sentence",
    "name": "Say what you do in one sentence",
    "when": "People do not understand what you sell or why it is better.",
@@ -212,10 +196,6 @@
   [
    "Long sales page for my online course",
    "write-a-long-sales-page"
-  ],
-  [
-   "Describe this handmade mug for my online shop",
-   "write-a-product-description"
   ],
   [
    "Say what our company sells in one sentence",

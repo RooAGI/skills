@@ -1,0 +1,26 @@
+{
+  "format": "membrick-pack/1",
+  "name": "release-and-run-software",
+  "description": "Deploy, watch and fix live systems. 9 how-tos for your assistant.",
+  "author": "RooAGI and the authors named in each how-to",
+  "source": "https://knowledge.rooagi.com/packs/release-and-run-software/",
+  "license": "MIT",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 9,
+  "sequence": [
+    "release-and-run-software:use-git-branches-and-version-numbers",
+    "release-and-run-software:test-and-deploy-automatically-ci-cd",
+    "release-and-run-software:check-everything-before-you-deploy",
+    "release-and-run-software:change-the-database-without-downtime",
+    "release-and-run-software:write-release-notes-from-your-commits",
+    "release-and-run-software:watch-your-app-with-logs-and-alerts",
+    "release-and-run-software:write-a-runbook",
+    "release-and-run-software:act-when-your-website-is-down",
+    "release-and-run-software:hand-over-the-on-call-shift"
+  ],
+  "tags": [
+    "skills",
+    "release-and-run-software"
+  ]
+}

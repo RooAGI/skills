@@ -52,22 +52,6 @@
    "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
   },
   {
-   "id": "get-a-late-invoice-paid",
-   "name": "Get a late invoice paid",
-   "when": "A customer has not paid an invoice and you want polite but firm reminders.",
-   "asks": [
-    "Write a collections email.",
-    "Chase an overdue invoice.",
-    "Write a payment reminder.",
-    "Set up a dunning sequence."
-   ],
-   "project": "mohitagw15856/pm-claude-skills",
-   "author": "mohitagw15856",
-   "license": "MIT",
-   "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/collections-email",
-   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
-  },
-  {
    "id": "sort-your-bookkeeping",
    "name": "Sort your bookkeeping",
    "when": "Your bank transactions are a mess and you want them in clear categories for your accountant.",
@@ -210,10 +194,6 @@
   [
    "Will we run out of cash next month?",
    "forecast-your-cash"
-  ],
-  [
-   "A customer still has not paid my invoice",
-   "get-a-late-invoice-paid"
   ],
   [
    "Put my bank transactions into categories",
