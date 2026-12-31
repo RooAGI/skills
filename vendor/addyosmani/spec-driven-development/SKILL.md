@@ -2,7 +2,7 @@
 name: spec-driven-development
 description: Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single requirement spans several independently testable capabilities and needs decomposing into a capability map of modules before specifying. Use when evolving a shipped spec — scoping a V1, deferring ideas to a V2 backlog, or writing a follow-up spec for a change to an existing feature.
 license: MIT
-source: https://github.com/addyosmani/agent-skills/tree/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/skills/spec-driven-development
+source: https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/spec-driven-development
 ---
 
 # Spec-Driven Development
@@ -26,11 +26,11 @@ Write a structured specification before writing any code. The spec is the shared
 Spec-driven development has four phases, preceded by a scope check (Phase 0) that activates only when one request bundles several independently testable capabilities. Do not advance to the next phase until the current one is validated.
 
 ```
-SPECIFY ──→ PLAN ──→ TASKS ──→ IMPLEMENT
-   │          │        │          │
-   ▼          ▼        ▼          ▼
- Human      Human    Human      Human
- reviews    reviews  reviews    reviews
+SPECIFY ──→ PLAN + TASKS ──→ IMPLEMENT
+   │             │               │
+   ▼             ▼               ▼
+ Human         Human           Human
+ reviews       reviews         reviews
 ```
 
 ### Phase 0: Scope Check
@@ -193,6 +193,8 @@ With the validated spec, generate a technical implementation plan:
 > **Output convention:** Save the plan to `tasks/plan.md` and record the task list in the task list target defined by `planning-and-task-breakdown` (default `tasks/todo.md`; projects may designate an external tracker instead). Create `tasks/` if it does not exist. Downstream commands (`/build`, etc.) expect these defaults.
 
 The plan should be reviewable: the human should be able to read it and say "yes, that's the right approach" or "no, change X."
+
+Phases 2 and 3 share one review: present the plan and the task list together, and wait for approval before Phase 4.
 
 ### Phase 3: Tasks
 

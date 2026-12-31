@@ -7,9 +7,9 @@ platforms: [linux, macos, windows]
 metadata:
   hermes:
     tags: [Meetings, Action-Items, Follow-Up, Productivity]
-    related_skills: [teams-meeting-pipeline, google-workspace]
+    related_skills: [teams-meeting-pipeline]
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/productivity/meeting-action-items
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/skills/productivity/meeting-action-items
 ---
 
 # Meeting Action Items
@@ -61,7 +61,7 @@ Done when every action has supported fields or visible unresolved values.
 
 ### 4. Reconcile existing records
 
-Load the user's tracker connector (Notion, `github-issues`, or whichever system owns the work). Search for matching open items before creating anything — recurring meetings breed duplicate tickets. Preserve conflicts in owner/date/status for confirmation rather than silently overwriting. Done when proposed creates vs updates are distinguished.
+Load the user's tracker connector (Notion, `github`, or whichever system owns the work). Search for matching open items before creating anything — recurring meetings breed duplicate tickets. Preserve conflicts in owner/date/status for confirmation rather than silently overwriting. Done when proposed creates vs updates are distinguished.
 
 ### 5. Prepare the follow-up package
 

@@ -14,7 +14,7 @@ metadata:
     requires_toolsets: [terminal, files]
 
 license: MIT
-source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/research/research-paper-writing
+source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/research/research-paper-writing
 ---
 
 # Research Paper Writing Pipeline
@@ -1376,10 +1376,10 @@ Compose this skill with other Hermes skills for specific phases:
 |-------|-------------|-------------|
 | **arxiv** | Phase 1 (Literature Review): searching arXiv, generating BibTeX, finding related papers via Semantic Scholar | `skill_view("arxiv")` |
 | **subagent-driven-development** | Phase 5 (Drafting): parallel section writing with 2-stage review (spec compliance then quality) | `skill_view("subagent-driven-development")` |
-| **plan** | Phase 0 (Setup): creating structured plans before execution. Writes to `.hermes/plans/` | `skill_view("plan")` |
+| **`/plan`** | Phase 0 (Setup): creating structured plans before execution. Writes to `.hermes/plans/` | `/plan <task>` slash command |
 | **qmd** | Phase 1 (Literature): searching local knowledge bases (notes, transcripts, docs) via hybrid BM25+vector search | Install: `skill_manage("install", "qmd")` |
-| **diagramming** | Phase 4-5: creating Excalidraw-based figures and architecture diagrams | `skill_view("diagramming")` |
-| **data-science** | Phase 4 (Analysis): Jupyter live kernel for interactive analysis and visualization | `skill_view("data-science")` |
+| **excalidraw** | Phase 4-5: creating Excalidraw-based figures and architecture diagrams | `skill_view("excalidraw")` (optional skill: `hermes skills install official/creative/excalidraw`) |
+| **jupyter-notebook** | Phase 4 (Analysis): Jupyter live kernel for interactive analysis and visualization | `skill_view("jupyter-notebook")` (optional skill: `hermes skills install official/data-science/jupyter-notebook`) |
 
 **This skill supersedes `ml-paper-writing`** — it contains all of ml-paper-writing's content plus the full experiment/analysis pipeline and autoreason methodology.
 

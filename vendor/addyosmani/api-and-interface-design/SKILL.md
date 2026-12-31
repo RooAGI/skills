@@ -2,7 +2,7 @@
 name: api-and-interface-design
 description: Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.
 license: MIT
-source: https://github.com/addyosmani/agent-skills/tree/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/skills/api-and-interface-design
+source: https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c/skills/api-and-interface-design
 ---
 
 # API and Interface Design
@@ -188,7 +188,15 @@ try {
   if (isUniqueViolation(e)) return replayOrReject(key);
   throw e;
 }
-const result = await chargeCard(amount);
+let result;
+try {
+  result = await chargeCard(amount);
+} catch (e) {
+  // Declined: a final answer, so record it and let retries replay it.
+  // Anything else (timeout, dropped connection) is unknown: leave it in_progress to be resolved.
+  if (isDeclined(e)) await db.update({ key, state: 'failed', response: declinedResponse(e) });
+  throw e;
+}
 await db.update({ key, state: 'succeeded', response: result });
 ```
 
