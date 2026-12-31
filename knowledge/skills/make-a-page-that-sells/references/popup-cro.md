@@ -468,4 +468,4 @@ Deliver popup recommendations with specificity: name the trigger type, target au
 
 ---
 
-By Corey Haines, adapted by Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/marketing-skill/skills/popup-cro Changes: We removed mentions of other skills that aren’t in the download.
+By Corey Haines, adapted by Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/marketing-skill/skills/popup-cro Changes: We removed mentions of other skills that aren’t in the download.

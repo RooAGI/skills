@@ -6,7 +6,7 @@ This involves children. Keep their names and private details out of the chat whe
 
 ## What's inside, and who wrote it
 
-- **Read something deeply:** By xiehuan123 and Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/research/deepread Changes: We removed mentions of other skills that aren’t in the download.
+- **Read something deeply:** By xiehuan123 and Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/research/deepread Changes: We removed mentions of other skills that aren’t in the download.
 - **Make an exam study plan:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/exam-prep-planner Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Study from your notes the night before:** By github, MIT license. Original: https://github.com/github/awesome-copilot/tree/ea868734db309b254d2aad21a2e6bc04b71f2304/skills/exam-ready Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
 - **Turn messy notes into good study notes:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/study-notes-synthesizer Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.

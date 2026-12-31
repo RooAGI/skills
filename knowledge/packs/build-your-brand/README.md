@@ -4,7 +4,7 @@ Voice, position and a consistent look. Then ask: *How should our brand sound?*
 
 ## What's inside, and who wrote it
 
-- **Write brand guidelines:** By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/marketing-skill/skills/brand-guidelines Changes: We removed a section about Anthropic’s own brand, and mentions of other skills.
+- **Write brand guidelines:** By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/marketing-skill/skills/brand-guidelines Changes: We removed a section about Anthropic’s own brand, and mentions of other skills.
 - **Find out what your brand stands for:** By rampstackco, MIT license. Original: https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/brand-discovery Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
 - **Choose your place in the market:** By cbrock84, MIT license. Original: https://github.com/cbrock84/headcount/tree/9111bbded5f48551257eb3230888e11ca4ec0111/plugins/marketing/skills/positioning-and-messaging Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
 - **Make a customer profile:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-research/skills/user-persona Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.

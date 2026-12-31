@@ -5,8 +5,9 @@ These skills are copied from https://github.com/obra/superpowers at commit
 The upstream license is in `LICENSE` beside this file.
 
 RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill
-to `superpowers-<name>` when another skill already has its name, and may append a
-"RooAGI notes" section from `notes/superpowers/`; the rest is unchanged.
+to `superpowers-<name>` when another skill already has its name (and the paths
+that lead to it), and may append a "RooAGI notes" section from
+`notes/superpowers/`; the rest is unchanged.
 
 - `brainstorming`: `skills/brainstorming`
 - `dispatching-parallel-agents`: `skills/dispatching-parallel-agents`

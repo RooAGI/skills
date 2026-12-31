@@ -4,7 +4,7 @@ Songs, albums, sets and release. Then ask: *Help me finish these lyrics*
 
 ## What's inside, and who wrote it
 
-- **Write a song:** By NousResearch, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/creative/songwriting-and-ai-music Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write a song:** By NousResearch, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/skills/creative/songwriting-and-ai-music Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
 - **Polish your song lyrics:** By bitwize-music-studio, CC0 license. Original: https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/9776c4cd31b9c43470ed660b27febb57f4b65b3f/skills/lyric-refiner Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
 - **Plan an album:** By bitwize-music-studio, CC0 license. Original: https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/9776c4cd31b9c43470ed660b27febb57f4b65b3f/skills/album-conceptualizer Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
 - **Release a song or EP:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/release-day-countdown Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.

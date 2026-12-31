@@ -104,4 +104,4 @@ Do not act on the plan until the user confirms shared understanding.
 
 ---
 
-By Rafael Zendron and Matt Pocock, for Nous Research’s Hermes Agent, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/software-development/grill-me Changes: We removed mentions of tools and skills that only exist in Hermes Agent, and rewrote the short description that tells an assistant when to use it.
+By Rafael Zendron and Matt Pocock, for Nous Research’s Hermes Agent, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/software-development/grill-me Changes: We removed mentions of tools and skills that only exist in Hermes Agent, and rewrote the short description that tells an assistant when to use it.

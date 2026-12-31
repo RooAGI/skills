@@ -86,13 +86,13 @@
   "hermes": {
    "name": "Hermes Agent",
    "url": "https://github.com/NousResearch/hermes-agent",
-   "commit": "0f602c5f6f18615632535251d62a2db74ce93b69",
+   "commit": "355036fdea317c716661a395dab01ac814693005",
    "license": "MIT License"
   },
   "rezvani": {
    "name": "claude-skills",
    "url": "https://github.com/alirezarezvani/claude-skills",
-   "commit": "ea7b5ab8da93bbba8880152d9ccb8c9979f12252",
+   "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
    "license": "MIT License"
   },
   "haines": {

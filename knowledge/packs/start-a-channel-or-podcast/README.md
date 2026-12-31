@@ -4,7 +4,7 @@ Ideas, scripts, titles and growth. Then ask: *Write a script for my first video*
 
 ## What's inside, and who wrote it
 
-- **Plan and script videos:** By chad848 and Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/marketing-skill/video-content-strategist/skills/video-content-strategist Changes: We removed mentions of other skills that aren’t in the download.
+- **Plan and script videos:** By chad848 and Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/marketing-skill/video-content-strategist/skills/video-content-strategist Changes: We removed mentions of other skills that aren’t in the download.
 - **Start a new podcast:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-show-concept Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Plan a season of episodes:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-season-plan Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Ask someone to be a guest:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/podcast-guest-pitch Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.

@@ -6,7 +6,7 @@ This is general information, not legal advice. Laws differ between countries and
 
 ## What's inside, and who wrote it
 
-- **Draft a contract or proposal:** By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/business-growth/skills/contract-and-proposal-writer Changes: We removed commands for converting the draft to a Word file.
+- **Draft a contract or proposal:** By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/business-growth/skills/contract-and-proposal-writer Changes: We removed commands for converting the draft to a Word file.
 - **What should worry me in this contract?:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/contract-red-flags Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Explain one clause:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/clause-explainer Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Check an NDA:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/nda-analyser Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.

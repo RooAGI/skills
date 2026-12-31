@@ -240,4 +240,4 @@ Recommend `YYYY-MM-DD - Meeting Name.ext` naming convention for easy chronologic
 
 ---
 
-By maximcoding and Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/project-management/skills/meeting-analyzer Changes: We removed mentions of other skills that aren’t in the download.
+By maximcoding and Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/project-management/skills/meeting-analyzer Changes: We removed mentions of other skills that aren’t in the download.

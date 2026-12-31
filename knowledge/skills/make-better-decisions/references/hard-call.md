@@ -149,4 +149,4 @@ Make the call. Make it clearly. Make it with dignity.
 
 ---
 
-By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/c-level-advisor/executive-mentor/skills/hard-call Changes: We removed a command that only works in the original package and links to a file that isn’t in the download.
+By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/c-level-advisor/executive-mentor/skills/hard-call Changes: We removed a command that only works in the original package and links to a file that isn’t in the download.

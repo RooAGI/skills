@@ -91,4 +91,4 @@ This is the YC `office hours` pattern: the interrogation is the value.
 
 ---
 
-By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/c-level-agents/skills/office-hours Changes: We removed commands and steps that only work in the original package.
+By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/c-level-agents/skills/office-hours Changes: We removed commands and steps that only work in the original package.
