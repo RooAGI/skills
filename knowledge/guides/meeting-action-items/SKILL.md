@@ -4,7 +4,7 @@ description: "Turn meeting notes or a transcript into decisions, action items wi
 license: MIT
 metadata:
   author: "Ben Barclay, Nous Research"
-  source: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/productivity/meeting-action-items
+  source: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/skills/productivity/meeting-action-items
 ---
 
 # Meeting Action Items

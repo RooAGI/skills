@@ -103,4 +103,4 @@ Every question gets an answer stub (`>`) directly beneath it.
 
 ---
 
-By Matt Pocock, adapted for Nous Research’s Hermes Agent, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/optional-skills/productivity/decision-questionnaire Changes: We rewrote the short description that tells an assistant when to use it.
+By Matt Pocock, adapted for Nous Research’s Hermes Agent, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/optional-skills/productivity/decision-questionnaire Changes: We rewrote the short description that tells an assistant when to use it.

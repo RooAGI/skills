@@ -275,4 +275,4 @@ Style can drift in extensions — restate genre/mood when extending.
 
 ---
 
-By NousResearch, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/creative/songwriting-and-ai-music Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+By NousResearch, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/skills/creative/songwriting-and-ai-music Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.

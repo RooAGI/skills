@@ -233,4 +233,4 @@ Brand voice is consistent; tone adapts to context.
 
 ---
 
-By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/marketing-skill/skills/brand-guidelines Changes: We removed a section about Anthropic’s own brand, and mentions of other skills.
+By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/marketing-skill/skills/brand-guidelines Changes: We removed a section about Anthropic’s own brand, and mentions of other skills.

@@ -5,8 +5,9 @@ These skills are copied from https://github.com/openai/skills at commit
 Each skill's license is in its own `LICENSE.txt`.
 
 RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill
-to `openai-<name>` when another skill already has its name, and may append a
-"RooAGI notes" section from `notes/openai/`; the rest is unchanged.
+to `openai-<name>` when another skill already has its name (and the paths
+that lead to it), and may append a "RooAGI notes" section from
+`notes/openai/`; the rest is unchanged.
 
 - `aspnet-core`: `skills/.curated/aspnet-core`
 - `chatgpt-apps`: `skills/.curated/chatgpt-apps`

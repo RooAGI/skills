@@ -6,7 +6,7 @@ This is general information, not legal advice. Laws differ between countries and
 
 ## What's inside, and who wrote it
 
-- **Shape your company culture:** By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/c-level-advisor/skills/culture-architect Changes: none.
+- **Shape your company culture:** By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/c-level-advisor/skills/culture-architect Changes: none.
 - **Write updates for your team:** By Anthropic, Apache 2.0 license. Original: https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/internal-comms Changes: none.
 - **Write a job ad:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/job-description-writer Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
 - **Find people for a hard job to fill:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/sourcing-strategy Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.

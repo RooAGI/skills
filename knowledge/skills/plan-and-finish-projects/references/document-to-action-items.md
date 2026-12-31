@@ -69,4 +69,4 @@ Use the user's approved destination — Notion, a calendar, a spreadsheet, or an
 
 ---
 
-By Ben Barclay, for Nous Research’s Hermes Agent, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/0f602c5f6f18615632535251d62a2db74ce93b69/skills/productivity/document-to-action-items Changes: We removed mentions of other skills that aren’t in the download, and rewrote the short description that tells an assistant when to use it.
+By Ben Barclay, for Nous Research’s Hermes Agent, MIT license. Original: https://github.com/NousResearch/hermes-agent/tree/355036fdea317c716661a395dab01ac814693005/skills/productivity/document-to-action-items Changes: We removed mentions of other skills that aren’t in the download, and rewrote the short description that tells an assistant when to use it.

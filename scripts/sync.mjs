@@ -99,6 +99,25 @@ function stampFrontmatter(path, license, origin, rename) {
 }
 
 /**
+ * Skills of one source find each other's files as `../<folder>/`. Points those
+ * paths at the new folder of every skill that was renamed.
+ */
+function repointFolders(target, copied) {
+  const renamed = new Map(copied.map(({ skill, skillPath }) => [basename(skillPath), skill]).filter(([from, to]) => from !== to))
+  if (!renamed.size) return
+  const paths = new RegExp(`(?<=\\.\\./)(${[...renamed.keys()].join('|')})(?![\\w-])`, 'g')
+  for (const entry of readdirSync(target, { recursive: true, withFileTypes: true })) {
+    if (!entry.isFile()) continue
+    const file = join(entry.parentPath, entry.name)
+    const bytes = readFileSync(file)
+    if (bytes.includes(0)) continue // not a text file
+    const text = bytes.toString('utf8')
+    const fixed = text.replace(paths, (folder) => renamed.get(folder))
+    if (fixed !== text) writeFileSync(file, fixed)
+  }
+}
+
+/**
  * The skill folders a source lists. `folder/*` means every skill folder under
  * `folder` (at any depth); `exclude` removes skills by folder name.
  */
@@ -206,6 +225,7 @@ function vendorFrom(name, source, upstream, vendorRoot, taken) {
     }
     copied.push({ skill, skillPath })
   }
+  repointFolders(target, copied)
   if (skipped.length) console.log(`${name}: skipped ${skipped.length}:\n  ${skipped.join('\n  ')}`)
   console.log(`${name}: ${copied.length} skills`)
   writeFileSync(join(target, 'ATTRIBUTION.md'), attribution(name, source, copied, perSkill))
@@ -267,8 +287,9 @@ function attribution(name, source, copied, perSkill) {
       : 'The upstream license is in `LICENSE` beside this file.',
     '',
     'RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill',
-    `to \`${name}-<name>\` when another skill already has its name, and may append a`,
-    '"RooAGI notes" section from `notes/' + name + '/`; the rest is unchanged.',
+    `to \`${name}-<name>\` when another skill already has its name (and the paths`,
+    'that lead to it), and may append a "RooAGI notes" section from',
+    '`notes/' + name + '/`; the rest is unchanged.',
     '',
     ...copied.map(({ skill, skillPath }) => `- \`${skill}\`: \`${skillPath}\``),
     ''

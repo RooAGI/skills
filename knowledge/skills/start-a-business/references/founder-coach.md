@@ -764,4 +764,4 @@ Fix the transparency gap before assuming it's a political problem.
 
 ---
 
-By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/c-level-advisor/skills/founder-coach Changes: none.
+By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/c-level-advisor/skills/founder-coach Changes: none.

@@ -5,8 +5,9 @@ These skills are copied from https://github.com/NousResearch/hermes-agent at com
 The upstream license is in `LICENSE` beside this file.
 
 RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill
-to `hermes-<name>` when another skill already has its name, and may append a
-"RooAGI notes" section from `notes/hermes/`; the rest is unchanged.
+to `hermes-<name>` when another skill already has its name (and the paths
+that lead to it), and may append a "RooAGI notes" section from
+`notes/hermes/`; the rest is unchanged.
 
 - `codebase-inspection`: `skills/software-development/codebase-inspection`
 - `dogfood`: `skills/software-development/dogfood`

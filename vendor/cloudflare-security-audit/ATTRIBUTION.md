@@ -5,7 +5,8 @@ These skills are copied from https://github.com/cloudflare/security-audit-skill 
 The upstream license is in `LICENSE` beside this file.
 
 RooAGI sets `license` and `source` in each SKILL.md frontmatter, renames a skill
-to `cloudflare-security-audit-<name>` when another skill already has its name, and may append a
-"RooAGI notes" section from `notes/cloudflare-security-audit/`; the rest is unchanged.
+to `cloudflare-security-audit-<name>` when another skill already has its name (and the paths
+that lead to it), and may append a "RooAGI notes" section from
+`notes/cloudflare-security-audit/`; the rest is unchanged.
 
 - `security-audit`: `skills/security-audit`

@@ -529,4 +529,4 @@ If it lives only in Slack, it disappears. If it lives only in a wiki that nobody
 
 ---
 
-By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/ea7b5ab8da93bbba8880152d9ccb8c9979f12252/c-level-advisor/skills/competitive-intel Changes: We changed one line so it suggests reading public posts, not looking for leaks.
+By Alireza Rezvani, MIT license. Original: https://github.com/alirezarezvani/claude-skills/tree/7c0ac67af0f9f4043685519f9913c84b31fc658e/c-level-advisor/skills/competitive-intel Changes: We changed one line so it suggests reading public posts, not looking for leaks.
