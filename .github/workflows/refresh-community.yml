@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write # to start the checks on the pull request
 
 concurrency:
   group: refresh-community
@@ -50,3 +51,4 @@ jobs:
           else
             gh pr create --title "Refresh community links" --body-file "$RUNNER_TEMP/summary.md"
           fi
+          gh workflow run validate.yml --ref "$branch"

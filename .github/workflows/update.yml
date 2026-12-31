@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write # to start the checks on the pull request
 
 jobs:
   update:
@@ -23,8 +24,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/sync.mjs --latest
-      # Opens a pull request for review; nothing reaches main without one.
-      - name: Open a pull request when anything changed
+      # One pull request, updated each week until someone merges it. Nothing reaches main without it.
+      - name: Open or update the pull request
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -32,12 +33,15 @@ jobs:
             echo "Upstream skills are unchanged."
             exit 0
           fi
-          branch="update-upstream-skills-$(date -u +%Y%m%d)"
+          branch="update-upstream-skills"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
           git add -A
           git commit -m "Update upstream skills"
-          git push origin "$branch"
-          gh pr create --title "Update upstream skills" \
-            --body "Copied upstream sources moved. Review the vendor/ changes before merging. Pinned Anthropic, AWS Agent Toolkit, Cloudflare, and Alireza submodules are not advanced by this workflow; review gitlink updates separately."
+          git push --force origin "$branch"
+          if [ -z "$(gh pr list --head "$branch" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --title "Update upstream skills" \
+              --body "Copied upstream sources moved. Review the vendor/ changes before merging. Pinned Anthropic, AWS Agent Toolkit, Cloudflare, and Alireza submodules are not advanced by this workflow; review gitlink updates separately."
+          fi
+          gh workflow run validate.yml --ref "$branch"

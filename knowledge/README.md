@@ -35,6 +35,8 @@ mistake in a book's text, open an issue with the page address.
 
 ## Suggest a how-to for a pack
 
+The quickest way is the [Suggest a skill form](https://knowledge.rooagi.com/suggest/).
+
 [Open an issue](https://github.com/RooAGI/skills/issues/new) with the link and
 the pack it belongs in. It needs an open license and must be written
 instructions only, with no programs. Each how-to is in one pack, and RooAGI

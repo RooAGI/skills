@@ -1,0 +1,49 @@
+name: Check the originals of our how-tos
+
+on:
+  schedule:
+    - cron: '0 16 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: check-originals
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # No submodules: the script asks GitHub which files changed.
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Look for originals that changed
+        shell: bash # stops if the script fails, even though tee succeeds
+        run: node scripts/check-originals.mjs | tee "$RUNNER_TEMP/list.md" "$GITHUB_STEP_SUMMARY"
+      # One issue, updated each week and closed when nothing is left.
+      - name: Update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create originals --description "How-tos whose original changed" --color c5def5 --force
+          issue="$(gh issue list --label originals --state open --limit 1 --json number --jq '.[].number')"
+          # An issue can hold 65,536 characters.
+          if [ "$(wc -c < "$RUNNER_TEMP/list.md")" -gt 60000 ]; then
+            head -c 60000 "$RUNNER_TEMP/list.md" | sed '$d' > "$RUNNER_TEMP/short.md"
+            printf '\nThe list is longer. See the summary of the latest run of this job.\n' >> "$RUNNER_TEMP/short.md"
+            mv "$RUNNER_TEMP/short.md" "$RUNNER_TEMP/list.md"
+          fi
+          if [ ! -s "$RUNNER_TEMP/list.md" ]; then
+            echo "Every original is the same as when we read it."
+            if [ -n "$issue" ]; then gh issue close "$issue" --comment "Every original is the same as when we read it."; fi
+          elif [ -n "$issue" ]; then
+            gh issue edit "$issue" --body-file "$RUNNER_TEMP/list.md"
+          else
+            gh issue create --title "Originals that changed since we read them" --label originals --body-file "$RUNNER_TEMP/list.md"
+          fi
