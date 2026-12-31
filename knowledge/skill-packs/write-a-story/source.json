@@ -31,7 +31,7 @@
   {
    "id": "write-better-dialogue",
    "name": "Write better dialogue",
-   "when": "Your characters all sound the same or say exactly what they think.",
+   "when": "Your characters all sound the same when they talk, or say exactly what they think.",
    "project": "danjdewhurst/story-skills",
    "author": "danjdewhurst",
    "license": "MIT",
@@ -51,7 +51,7 @@
   {
    "id": "write-a-romance-or-love-story",
    "name": "Write a romance or love story",
-   "when": "Two people fall in love in your story and you want the right moments in the right order.",
+   "when": "You write a love story and want the start, the middle and the happy ending to work.",
    "project": "danjdewhurst/story-skills",
    "author": "danjdewhurst",
    "license": "MIT",
@@ -149,7 +149,7 @@
    "author": "mohitagw15856",
    "license": "MIT",
    "url": "https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/memoir-story-capture",
-   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+   "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
   },
   {
    "id": "revise-your-first-draft",

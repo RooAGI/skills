@@ -21,9 +21,9 @@ Characters, plot, scenes and editing.
 
 - [Choose the shape of your story](references/choose-the-shape-of-your-story.md): You have an idea for a novel or short story and need a plot with a beginning, middle and end.
 - [Make a scene work](references/make-a-scene-work.md): A scene feels flat or slow, or you do not know how to open a chapter.
-- [Write better dialogue](references/write-better-dialogue.md): Your characters all sound the same or say exactly what they think.
+- [Write better dialogue](references/write-better-dialogue.md): Your characters all sound the same when they talk, or say exactly what they think.
 - [Write a mystery or crime story](references/write-a-mystery-or-crime-story.md): You write a detective or crime story and need clues, false trails and a fair ending.
-- [Write a romance or love story](references/write-a-romance-or-love-story.md): Two people fall in love in your story and you want the right moments in the right order.
+- [Write a romance or love story](references/write-a-romance-or-love-story.md): You write a love story and want the start, the middle and the happy ending to work.
 - [Write a thriller](references/write-a-thriller.md): You want tension, a ticking clock and chapters people cannot put down.
 - [Write a horror story](references/write-a-horror-story.md): You want to scare readers with dread, monsters and quiet moments.
 - [Write fantasy or science fiction](references/write-fantasy-or-science-fiction.md): Your story has magic, new worlds or future technology and needs rules that hold.

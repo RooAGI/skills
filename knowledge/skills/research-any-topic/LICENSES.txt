@@ -49,7 +49,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ======================================================================
-For: Research a question from your desk, Compare sources that disagree, Judge how strong the evidence is, Check the facts in a text, Cite your sources properly, Prepare to interview an expert, Ask the government for records, Protect someone who tells you a secret
+For: Research a question from your desk, Compare sources that disagree, Judge how strong the evidence is, Check the facts in a text, Cite your sources and references, Prepare to interview an expert, Ask the government for records, Keep your source anonymous
 ======================================================================
 
 MIT License

@@ -15,11 +15,11 @@ For new plans, introduce the culprit in the first third. Give readers every fact
 
 ## Red-herring discipline
 
-Choose a plausible suspect whose suspicious action belongs in the scene. Clear them on the page with a reason that teaches readers something true. Record how in the clue body and when in `payoff`. Use `abandoned` only for discarded threads. Debunk every herring retained in the book.
+Choose a plausible suspect whose suspicious action belongs in the scene. Clear them on the page with a reason that teaches readers something true. Debunk every herring retained in the book.
 
 ## The gather-suspects reveal
 
-Assemble suspects, review evidence, eliminate each alternative with planted clues and name the culprit. Trace motive, means and opportunity to at least three separate ledger entries. Try one false interpretation before the detective corrects it. Never introduce essential evidence here.
+Assemble suspects, review evidence, eliminate each alternative with planted clues and name the culprit. Trace motive, means and opportunity to at least three separate clues. Try one false interpretation before the detective corrects it. Never introduce essential evidence here.
 
 ## Mystery audit (revision)
 
@@ -29,7 +29,7 @@ Resolve or document each warning:
 - No characters, or a red herring without payoff.
 - Three or more live, non-red-herring clues with no delayed significance.
 
-Verify the first-third introduction, every elimination, reason for each clearance and visibility of all evidence before the reveal. Check the prose even if the ledger passes.
+Verify the first-third introduction, every elimination, reason for each clearance and visibility of all evidence before the reveal.
 
 ---
 

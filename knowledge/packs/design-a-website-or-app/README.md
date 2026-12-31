@@ -1,0 +1,24 @@
+# Design a website or app
+
+Layout, color, type and testing. Then ask: *Make this page look better*
+
+## What's inside, and who wrote it
+
+- **Design a website that stands out:** By Anthropic, Apache 2.0 license. Original: https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design Changes: none.
+- **Make a plain screen look better:** By jaywilburn, MIT license. Original: https://github.com/jaywilburn/refactoring-ui-skill/tree/f3421560da3d01e3162cd17d91a61933bcf79b47/skills/refactoring-ui Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
+- **Map the steps people take:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/prototyping-testing/skills/user-flow-diagram Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Sketch a page as a wireframe:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/prototyping-testing/skills/wireframe-spec Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Choose fonts and text sizes:** By OneWave-AI, MIT license. Original: https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/typography-scale-builder Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Write the words on buttons and errors:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/designer-toolkit/skills/ux-writing Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
+- **Make it work on phones and computers:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/ui-design/skills/responsive-design Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Add a dark mode:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/ui-design/skills/dark-mode-design Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Design a good search box:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/interaction-design/skills/search-ux Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Design small animations and feedback:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/interaction-design/skills/micro-interaction-spec Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
+- **Run a design feedback meeting:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-ops/skills/design-critique Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.
+- **Test a design with real people:** By rampstackco, MIT license. Original: https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b/skills/usability-testing Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Check that everyone can use it:** By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/accessibility-audit Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Hand a design to a developer:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-ops/skills/handoff-spec Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+- **Compare the built page with the design:** By Owl-Listener, MIT license. Original: https://github.com/Owl-Listener/designer-skills/tree/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/design-ops/skills/design-qa-checklist Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+
+The license texts are in `LICENSES.txt`. The authors are not connected with
+Membrick Knowledge and do not endorse it.

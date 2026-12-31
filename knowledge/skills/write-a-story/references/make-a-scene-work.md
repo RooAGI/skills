@@ -36,8 +36,10 @@ Does the POV character get the goal? The last two labels extend Swain's model.
 
 - `yes` releases pressure. Use sparingly.
 - `no` holds pressure.
+- "yes, but" adds cost or a new problem.
+- "no, and" worsens the situation on failure.
 
-A typical sequence is no → no-and → yes-but or no-and.
+A typical sequence is no → "no, and" → "yes, but".
 
 ## The Five Commandments (Story Grid)
 
@@ -56,19 +58,19 @@ In Dwight Swain's *Techniques of the Selling Writer*, a scene pursues a goal thr
 
 Read the prior outcome in outline or scene record. Preserve specific object names, actions and consequences. Trace every constraint to the record. Never turn a chosen option into the only possibility or invent a past routine. Use a sequel after setbacks, revelations that challenge a character's lie, before costly decisions or between action beats. Skip after a clean win with an obvious next step or let reaction unfold during action.
 
-Record three beats under `## Sequel`:
+Write three beats:
 
 1. **Reaction** — one specific involuntary physical detail before thought. A laugh at the wrong moment, shaking hands. Keep to one or two beats.
 2. **Dilemma** — one explicit question with two costly alternatives. Give up the map and lose her only advantage, or keep it and let her friend walk into the ambush? Sharpen any easy choice.
 3. **Decision** — show the character's own commitment, its price and the next goal. A brave person may choose caution to protect someone. Show how the lie resists the choice.
 
-Optionally bridge with the first action on that choice. Pure action scenes use `sequel: false` and omit dilemma and sequel notes.
+Optionally bridge with the first action on that choice.
 
 ## Explaining things without a lecture
 
 Test each passage before drafting. If the action still makes sense without it, cut or defer it. Require a reason for the POV character to encounter the fact now. Reader curiosity alone won't do.
 
-Record the fact in one line, the immediate reason, the delivery method and any delayed question id in the outline.
+Record the fact in one line, the immediate reason, the delivery method in the outline.
 
 - **Delay** — give the smallest useful piece as late as possible. Aim for one new world fact per scene. Show the sealed gate now, explain the treaty when it breaks.
 - **Conflict** — let characters with different stakes dispute the facts, test someone who needs the answer to survive, or trade withheld knowledge for leverage. Avoid cooperative lectures about shared knowledge.

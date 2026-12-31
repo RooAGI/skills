@@ -54,12 +54,6 @@ later, and never abandon a plant the reader is waiting on.
 - **Running gags must move.** A gag repeated unchanged dies by its third
   outing. Escalate, vary, or invert it each time, and end it: its last
   appearance pays off, ideally at the climax, where it can change the plot.
-- **Give each set-up one record.** Pick it by use, as the shared conventions set out, and never copy a set-up into a second place:
-  - `--planted` records `status: planted` when that chapter has a file, even an outline, and `planned` when it has none yet. Pass `--status planned` when the chapter has a file but the set-up is not on the page yet, and set `status: planted` once it is.
-  - A small echo inside one arc that needs no checked payoff (a phrase that
-    comes back two scenes later) is a row of that arc's `## Foreshadowing`
-    table, which no command reads.
-
 - **The climax pays off the plants.** Each element of the comic climax (the
   prop, the misunderstanding, the person in the wrong room) traces to a
   plant. An element that first appears there is a comic deus ex machina.
@@ -73,8 +67,7 @@ comic character will do and laughs when they do it, at the worst moment.
   cowardice, greed, an obsession) that is the source of both their humour
   and their trouble. Under pressure, the character does what the flaw
   demands, every time, for reasons that make sense to them. Record the
-  flaw in the character file's `## Personality & Traits` section so every
-  chapter plays the same one.
+  flaw in the character notes so every
 - **Characters don't know they are funny.** They take their goal
   seriously; the comedy is the gap between how much it matters to them and
   how it looks to the reader. A character who plays to the audience, or
@@ -105,16 +98,15 @@ happens to them is funny.
 
 Each sub-genre makes a different promise.
 
-- The comedy comes from the leads' flaws colliding with the no-way obstacle; the black moment plays straight.
+- **Romantic comedy.** The comedy comes from the leads' flaws colliding with the no-way obstacle; the black moment plays straight.
 - **Farce.** Maximum escalation in a confined place and a short span of
   time: doors, disguises, mistaken identity, and lies that need more lies.
-  Farce lives on logistics, so track them:
+  Farce lives on logistics.
 
-  - That check is per chapter: a secret learned in scene 5 counts as known in scene 2 of the same chapter.
 - **Satire.** Exaggerate a real thing to expose it. The target is recognisable, and the exaggeration makes an argument; mockery with no point is only sneering. Aim at power, not at people with less of it.
 - **Cosy.** Low stakes for the world, high warmth, and a community the reader wants to return to. The contract is comfort: violence and lasting harm stay off the page or away from the beloved cast, and the ending restores the community.
 - **Comedy over another genre.** Comic fantasy, science fiction, or horror
-  keeps that genre's rules: load its pack too. A world whose rules bend for
+  keeps that genre's rules. A world whose rules bend for
   a joke loses the logic comedy needs to escalate.
 
 ## Sentence-level timing
@@ -128,7 +120,7 @@ Run its line edit and its read-aloud pass: comic timing is easier to hear than t
 - [ ] Every comic scene has a straight reaction (a character or the narrator) that marks the abnormal.
 - [ ] Reversals are planted; none depends on new information or coincidence.
 - [ ] Call-backs and running gags change on each return, and every running gag ends in a payoff.
-- [ ] Each comic set-up the reader is owed a payoff on has one promise record, and nothing in the climax first appears there.
+- [ ] Each comic set-up the reader is owed a payoff on is in your notes, and nothing in the climax first appears there.
 - [ ] The stakes matter to the characters, the threat survives the jokes, and earned sincere beats play straight.
 
 - [ ] The sub-genre's contract holds (the romcom's HEA, farce's collision, satire's target, cosy's comfort).

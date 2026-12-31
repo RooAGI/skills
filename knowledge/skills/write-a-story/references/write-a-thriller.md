@@ -18,7 +18,7 @@ information, worse position than the opposition. The imbalance is the
 engine — every scene is the protagonist spending ingenuity against superior
 force.
 
-- Record the imbalance in the arc file: what the opposition has that the
+- Record the imbalance in your notes: what the opposition has that the
   protagonist doesn't.
 - The protagonist's wins must come from **asymmetric moves** (cleverness,
   sacrifice, exploiting the opposition's blind spot), never from suddenly

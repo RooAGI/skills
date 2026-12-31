@@ -1,4 +1,4 @@
-# Protect someone who tells you a secret
+# Keep your source anonymous
 
 A source who trusts you can be burned by a metadata field, a predictable meeting pattern, or a document only three people had. Protecting a source is operational, not just a promise. This skill maps how the source could realistically be identified and closes those channels — before, during, and after publication.
 
@@ -47,7 +47,3 @@ The risks that remain after all mitigations, stated plainly, and the recommendat
 - Communicating over channels the adversary can subpoena or monitor
 - Keeping records that become a liability if compelled
 - Treating this as legal advice instead of routing legal exposure to a lawyer
-
----
-
-By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/source-protection-plan Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.

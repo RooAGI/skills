@@ -76,9 +76,9 @@
    "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
   },
   {
-   "id": "cite-your-sources-properly",
-   "name": "Cite your sources properly",
-   "when": "You want every claim linked to a real source, with no made-up references.",
+   "id": "cite-your-sources-and-references",
+   "name": "Cite your sources and references",
+   "when": "You want every reference to be real, every quote linked to its source, and no made-up references.",
    "asks": [
     "Check the sourcing in this deck.",
     "Does every claim in this memo have a source?",
@@ -124,9 +124,9 @@
    "changes": "New title and \"Use this when\" line. Removed the example requests and links to the author's site."
   },
   {
-   "id": "protect-someone-who-tells-you-a-secret",
-   "name": "Protect someone who tells you a secret",
-   "when": "A person shares sensitive information with you and must not be exposed.",
+   "id": "keep-your-source-anonymous",
+   "name": "Keep your source anonymous",
+   "when": "A person gives you sensitive information in secret and nobody may find out who they are.",
    "asks": [
     "I'm working with a confidential source.",
     "How do I protect a whistleblower's identity?",
@@ -159,7 +159,7 @@
   ],
   [
    "Make sure my references are real",
-   "cite-your-sources-properly"
+   "cite-your-sources-and-references"
   ],
   [
    "Questions to ask an expert on housing",
@@ -175,7 +175,7 @@
   ],
   [
    "Keep my source anonymous",
-   "protect-someone-who-tells-you-a-secret"
+   "keep-your-source-anonymous"
   ],
   [
    "Write a deep research report on electric cars",

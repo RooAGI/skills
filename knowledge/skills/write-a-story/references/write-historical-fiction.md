@@ -33,7 +33,7 @@ Anachronisms come in three kinds; check all three.
   character can act freely; a real one is bound by the record. When a real
   person leads, keep their documented acts accurate and mark where the book
   invents.
-- A changed date or merged character is a deliberate departure and belongs there too, so a later fact-check doesn't "fix" it.
+- A changed date or merged character is a deliberate departure and belongs in your notes and the author's note.
 - **Gaps in the record are space, not licence.** Invent where the record
   is silent, not where it contradicts the story's needs. If the story
   must contradict the record, record that decision and say so in the
@@ -41,7 +41,7 @@ Anachronisms come in three kinds; check all three.
 
 ## Ethics of the real past
 
-- **Cultures and atrocities.** Portraying a real culture, faith, or historical atrocity carries `risk: cultural`: research from the community's own sources where they exist, and consider a sensitivity reader. Period prejudice may be depicted; the narrative should not endorse it by accident.
+- **Cultures and atrocities.** Portraying a real culture, faith, or historical atrocity needs care: research from the community's own sources where they exist, and consider a sensitivity reader. Period prejudice may be depicted; the narrative should not endorse it by accident.
 - **The author's note.** A historical novel usually ends with a note on what is real, what is invented, and what was changed.
 
 ## Historical audit (revision)
@@ -50,7 +50,7 @@ Anachronisms come in three kinds; check all three.
 
 - [ ] Characters' attitudes belong to the period, or the story addresses why they don't.
 
-- [ ] The author's note matches the deliberate departures recorded in research.
+- [ ] The author's note matches the deliberate departures.
 
 ---
 

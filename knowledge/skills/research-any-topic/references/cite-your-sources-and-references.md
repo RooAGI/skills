@@ -1,4 +1,4 @@
-# Cite your sources properly
+# Cite your sources and references
 
 Business documents run on unsourced confidence: "studies show," "industry-standard," the market-size number nobody can trace, the chart with no as-of date. Each unsourced load-bearing claim is a small loan against credibility — called in the moment a skeptic asks "says who?" in front of the room. Citation hygiene is not academia: it's the practical discipline that every claim someone might *challenge or act on* carries its source, the link actually contains the claim (the classic drive-by cite doesn't), numbers wear their dates, and claims that can't be sourced get softened or cut *before* the meeting does it for you.
 
@@ -58,3 +58,7 @@ Ask for these if not provided:
 - [ ] Do not ship undated numbers — they're scheduled falsehoods
 - [ ] Do not let "studies show" survive without the studies — it's the tell the whole audit exists for
 - [ ] Do not defend unsourceable claims by intensity — soften, attribute, or cut; the room's skeptic is faster than you
+
+---
+
+By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/citation-hygiene Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.

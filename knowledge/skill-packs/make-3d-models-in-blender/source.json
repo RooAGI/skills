@@ -1,0 +1,224 @@
+{
+ "name": "Make 3D models in Blender",
+ "about": "Shape, light, materials and export",
+ "topic": "Design",
+ "lists": [
+  "blender"
+ ],
+ "ask": "Make a low-poly tree",
+ "version": "1.0.0",
+ "skills": [
+  {
+   "id": "start-a-blender-model",
+   "name": "Start a Blender model",
+   "when": "You begin a new 3D model and want a clean start: simple shapes, size, names and modifiers.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/blender-modeler",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "model-machines-and-vehicles",
+   "name": "Model machines and vehicles",
+   "when": "You model a robot, spaceship, weapon or machine with sharp edges and panels.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/hard-surface",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "sculpt-a-character-or-creature",
+   "name": "Sculpt a character or creature",
+   "when": "You want to shape skin, muscles, wrinkles or damage by hand.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/sculpting",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "turn-a-sculpt-into-a-clean-mesh",
+   "name": "Turn a sculpt into a clean mesh",
+   "when": "Your sculpt has too many polygons and must be rebuilt (retopology) before you animate it.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/retopology",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "unwrap-a-model-for-textures-uv",
+   "name": "Unwrap a model for textures (UV)",
+   "when": "You must flatten the model so pictures and textures fit on it.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/uv-workflow",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-materials-metal-wood-glass",
+   "name": "Make materials: metal, wood, glass",
+   "when": "Your model is grey and needs believable surfaces.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/materials",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "light-a-scene",
+   "name": "Light a scene",
+   "when": "Your picture looks flat and you want light that gives mood.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/lighting",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "place-the-camera",
+   "name": "Place the camera",
+   "when": "You want a better angle, lens or camera move for your picture or film.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/camera-cinematography",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "render-the-final-picture",
+   "name": "Render the final picture",
+   "when": "You want a sharp final image or film from Blender without waiting forever.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/rendering",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "add-bones-to-a-character-rigging",
+   "name": "Add bones to a character (rigging)",
+   "when": "Your character must bend and move, so it needs bones and weights.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/rigging",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "animate-a-walk-or-a-movement",
+   "name": "Animate a walk or a movement",
+   "when": "You want a walk cycle, a fight move or a moving machine.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/animation",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "scatter-and-generate-with-geometry-nodes",
+   "name": "Scatter and generate with geometry nodes",
+   "when": "You want hundreds of trees, rocks or windows without placing each by hand.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/geometry-nodes",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-low-poly-retro-look",
+   "name": "Make a low poly retro look",
+   "when": "You want simple shapes like an old PlayStation game.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/lowpoly-style",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "make-a-model-lighter-for-games",
+   "name": "Make a model lighter for games",
+   "when": "The model is too heavy and slows down the game.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/asset-optimization",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  },
+  {
+   "id": "export-a-model-to-unity-unreal-or-the-web",
+   "name": "Export a model to Unity, Unreal or the web",
+   "when": "You want to send the finished model to a game engine or website.",
+   "project": "arjun988/blender-skills",
+   "author": "arjun988",
+   "license": "MIT",
+   "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/.claude/skills/export-pipeline",
+   "changes": "New title and \"Use this when\" line. Removed or changed parts that need other files, tools or skills."
+  }
+ ],
+ "questions": [
+  [
+   "I am new, how do I start a model in Blender?",
+   "start-a-blender-model"
+  ],
+  [
+   "Model a spaceship with panels",
+   "model-machines-and-vehicles"
+  ],
+  [
+   "Sculpt a dragon",
+   "sculpt-a-character-or-creature"
+  ],
+  [
+   "My sculpt has too many polygons to animate",
+   "turn-a-sculpt-into-a-clean-mesh"
+  ],
+  [
+   "Where do I put the seams for UV?",
+   "unwrap-a-model-for-textures-uv"
+  ],
+  [
+   "Make rusty metal in Blender",
+   "make-materials-metal-wood-glass"
+  ],
+  [
+   "Scary light for a horror scene",
+   "light-a-scene"
+  ],
+  [
+   "Best lens and camera angle for my character",
+   "place-the-camera"
+  ],
+  [
+   "Render settings for Cycles",
+   "render-the-final-picture"
+  ],
+  [
+   "Add bones to my character",
+   "add-bones-to-a-character-rigging"
+  ],
+  [
+   "Make a walk cycle",
+   "animate-a-walk-or-a-movement"
+  ],
+  [
+   "Scatter trees on a hill",
+   "scatter-and-generate-with-geometry-nodes"
+  ],
+  [
+   "Look like an old PlayStation game",
+   "make-a-low-poly-retro-look"
+  ],
+  [
+   "My model is too heavy for the game",
+   "make-a-model-lighter-for-games"
+  ],
+  [
+   "Export FBX to Unity",
+   "export-a-model-to-unity-unreal-or-the-web"
+  ]
+ ]
+}

@@ -58,4 +58,4 @@ Ask for these if not provided:
 
 ---
 
-By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/memoir-story-capture Changes: New title and "Use this when" line. Removed or changed parts that need other files, tools or skills.
+By mohitagw15856, MIT license. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/db6999368d1aa025b2eda4ffa1cf0ddc28be58fc/skills/memoir-story-capture Changes: New title and "Use this when" line. Removed the example requests and links to the author's site.

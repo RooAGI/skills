@@ -13,7 +13,7 @@ is not a plot until it changes the travellers.
   the board: an ally gained or lost, a cost paid, a truth learned, a
   capability tested. A stage that only shows scenery belongs in a summary
   line, not a chapter.
-- The climax must engage it: reach it, fail it with consequences, or reveal the goal was the wrong one (planted fairly, as with any twist).
+- **The goal is a promise.** The climax must engage it: reach it, fail it with consequences, or reveal the goal was the wrong one (planted fairly, as with any twist).
 
 - **The road back.** The journey home, or the end of the road, shows what the quest cost.
 
@@ -104,11 +104,11 @@ discipline as horror's monster rules:
 
 Wire the speculative element through the existing machinery in this order:
 
-1. **System file**: rules, costs, limits, failure modes, who understands it.
-2. **Character file**: who depends on it, who fears it, whose lie it feeds — the element should intersect at least one character's arc.
-3. **Arc file**: at least one plot turn that is impossible without it
+1. **Rules**: rules, costs, limits, failure modes, who understands it.
+2. **Characters**: who depends on it, who fears it, whose lie it feeds — the element should intersect at least one character's arc.
+3. **Plot**: at least one plot turn that is impossible without it
    (the load-bearing test, made concrete).
-4. **Timeline**: the element's introduction precedes its exploitation — check the `planted` and `payoff` ordering as with any setup.
+4. **Timeline**: the element's introduction precedes its exploitation.
 
 ## Common failure modes
 
