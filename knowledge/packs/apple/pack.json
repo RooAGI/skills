@@ -1,0 +1,28 @@
+{
+  "format": "membrick-pack/1",
+  "name": "apple",
+  "description": "How Apple earns its money, five years of official figures, and the risks it names itself. As of November 2026.",
+  "author": "Membrick Knowledge",
+  "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K",
+  "license": "The figures are public facts",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 10,
+  "sequence": [
+    "apple:0001",
+    "apple:0002",
+    "apple:0003",
+    "apple:0004",
+    "apple:0005",
+    "apple:0006",
+    "apple:0007",
+    "apple:0008",
+    "apple:0009",
+    "apple:0010"
+  ],
+  "tags": [
+    "stocks",
+    "aapl",
+    "investing"
+  ]
+}

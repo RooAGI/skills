@@ -1,0 +1,30 @@
+{
+  "format": "membrick-pack/1",
+  "name": "nvidia",
+  "description": "How NVIDIA earns its money, four years of official figures, the newest quarter and the risks it names itself. As of December 2026.",
+  "author": "Membrick Knowledge",
+  "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+  "license": "The figures are public facts",
+  "version": "1.0.0",
+  "created_at": "2026-12-30T00:00:00Z",
+  "document_count": 12,
+  "sequence": [
+    "nvidia:0001",
+    "nvidia:0002",
+    "nvidia:0003",
+    "nvidia:0004",
+    "nvidia:0005",
+    "nvidia:0006",
+    "nvidia:0007",
+    "nvidia:0008",
+    "nvidia:0009",
+    "nvidia:0010",
+    "nvidia:0011",
+    "nvidia:0012"
+  ],
+  "tags": [
+    "stocks",
+    "nvda",
+    "investing"
+  ]
+}

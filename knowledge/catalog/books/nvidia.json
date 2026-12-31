@@ -1,0 +1,645 @@
+{
+ "credit": "NVIDIA’s reports to the SEC",
+ "chapters": [
+  {
+   "slug": "guide",
+   "title": "NVIDIA for investors: the short guide",
+   "part": "Guide by Membrick Knowledge",
+   "url": "https://knowledge.rooagi.com/nvidia/guide/",
+   "sections": [
+    {
+     "title": "How NVIDIA earns its money",
+     "url": "https://knowledge.rooagi.com/nvidia/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "NVIDIA designs chips and complete computer systems, mostly for artificial intelligence (AI). Other companies manufacture them. In fiscal 2026, which ended on January 25, 2026, it sold for 215.9 billion dollars, 65 percent more than the year before.",
+       "html": "NVIDIA designs chips and complete computer systems, mostly for artificial intelligence (AI). Other companies manufacture them. In fiscal 2026, which ended on January 25, 2026, it sold for 215.9 billion dollars, 65 percent more than the year before.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Data Center, the chips and networks for AI: 193.7 billion dollars, about 90 percent of sales.",
+       "html": "Data Center, the chips and networks for AI: 193.7 billion dollars, about 90 percent of sales.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Gaming and AI PC, the graphics cards for players: 16.0 billion.",
+       "html": "Gaming and AI PC, the graphics cards for players: 16.0 billion.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Professional Visualization, for designers and engineers: 3.2 billion.",
+       "html": "Professional Visualization, for designers and engineers: 3.2 billion.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Automotive and Robotics: 2.3 billion.",
+       "html": "Automotive and Robotics: 2.3 billion.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "In fiscal 2027 NVIDIA reports only two groups: Data Center and Edge Computing.",
+       "html": "In fiscal 2027 NVIDIA reports only two groups: Data Center and Edge Computing.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: NVIDIA revenue by segment, what does NVIDIA sell, data center, gaming, AI chips, GPU, Blackwell, Vera Rubin, business model",
+       "html": "Related words: NVIDIA revenue by segment, what does NVIDIA sell, data center, gaming, AI chips, GPU, Blackwell, Vera Rubin, business model",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "The newest quarter",
+     "url": "https://knowledge.rooagi.com/nvidia/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The third quarter of fiscal 2027 ended on October 25, 2026.",
+       "html": "The third quarter of fiscal 2027 ended on October 25, 2026.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Sales were 115.8 billion dollars: 20 percent more than the quarter before and 103 percent more than a year earlier.",
+       "html": "Sales were 115.8 billion dollars: 20 percent more than the quarter before and 103 percent more than a year earlier.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Data Center brought in 107.6 billion, and Edge Computing 8.2 billion.",
+       "html": "Data Center brought in 107.6 billion, and Edge Computing 8.2 billion.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Net income was 65.3 billion dollars, or 2.70 dollars per share.",
+       "html": "Net income was 65.3 billion dollars, or 2.70 dollars per share.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Gross margin was 74.8 percent.",
+       "html": "Gross margin was 74.8 percent.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "NVIDIA expected sales of about 130 billion dollars for the next quarter, plus or minus 3 percent. It assumed no sales of data center computing chips to China. This is a forecast by the company, not a promise.",
+       "html": "NVIDIA expected sales of about 130 billion dollars for the next quarter, plus or minus 3 percent. It assumed no sales of data center computing chips to China. This is a forecast by the company, not a promise.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "In September 2026 the board added 150 billion dollars to the plan to buy back shares.",
+       "html": "In September 2026 the board added 150 billion dollars to the plan to buy back shares.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: latest quarter, NVIDIA earnings, results, forecast, outlook, guidance, growth, China sales, buyback",
+       "html": "Related words: latest quarter, NVIDIA earnings, results, forecast, outlook, guidance, growth, China sales, buyback",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "What could go wrong for NVIDIA",
+     "url": "https://knowledge.rooagi.com/nvidia/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "NVIDIA lists its risks itself in the yearly report (Form 10-K, “Risk Factors”). In its results for the third quarter of fiscal 2027 it named these, among others:",
+       "html": "NVIDIA lists its risks itself in the yearly report (Form 10-K, “Risk Factors”). In its results for the third quarter of fiscal 2027 it named these, among others:",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "It depends on other companies to manufacture, assemble, package and test its products.",
+       "html": "It depends on other companies to manufacture, assemble, package and test its products.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "New technology and competitors, and whether customers accept new products. Defects are a risk too.",
+       "html": "New technology and competitors, and whether customers accept new products. Defects are a risk too.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Laws and rules. The company’s forecast assumes no sales of data center computing chips to China.",
+       "html": "Laws and rules. The company’s forecast assumes no sales of data center computing chips to China.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "The search for a new chief executive officer, and keeping its people.",
+       "html": "The search for a new chief executive officer, and keeping its people.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Investigations, court cases and government action. The company mentions an ongoing investigation by an independent committee of its board.",
+       "html": "Investigations, court cases and government action. The company mentions an ongoing investigation by an independent committee of its board.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "From the figures: about nine of ten dollars come from data centers. If the large buyers of AI computers spend less, sales can fall quickly. In fiscal 2023 operating income fell by more than half, from 10.0 to 4.2 billion dollars.",
+       "html": "From the figures: about nine of ten dollars come from data centers. If the large buyers of AI computers spend less, sales can fall quickly. In fiscal 2023 operating income fell by more than half, from 10.0 to 4.2 billion dollars.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "From the figures: inventory rose from 21.4 billion dollars in January 2026 to 39.7 billion in October 2026. Unsold chips lose value.",
+       "html": "From the figures: inventory rose from 21.4 billion dollars in January 2026 to 39.7 billion in October 2026. Unsold chips lose value.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: NVIDIA risks, is NVIDIA risky, AI bubble, export controls, China, competition, AMD, supply, TSMC, inventory, should I buy NVIDIA stock",
+       "html": "Related words: NVIDIA risks, is NVIDIA risky, AI bubble, export controls, China, competition, AMD, supply, TSMC, inventory, should I buy NVIDIA stock",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Who runs NVIDIA",
+     "url": "https://knowledge.rooagi.com/nvidia/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "In the results for the third quarter of fiscal 2027, Colette Kress is named as interim CEO, executive vice president and chief financial officer. The company is looking for a new chief executive officer. This can change quickly, so check NVIDIA’s newsroom.",
+       "html": "In the results for the third quarter of fiscal 2027, Colette Kress is named as interim CEO, executive vice president and chief financial officer. The company is looking for a new chief executive officer. This can change quickly, so check NVIDIA’s newsroom.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: NVIDIA CEO, who is the boss of NVIDIA, Colette Kress, Jensen Huang, interim, management, leadership change",
+       "html": "Related words: NVIDIA CEO, who is the boss of NVIDIA, Colette Kress, Jensen Huang, interim, management, leadership change",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Share splits, so that old numbers make sense",
+     "url": "https://knowledge.rooagi.com/nvidia/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "NVIDIA split its shares 10 for 1 in June 2024. One old share became ten new ones, each worth a tenth.",
+       "html": "NVIDIA split its shares 10 for 1 in June 2024. One old share became ten new ones, each worth a tenth.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Profit per share from before that looks ten times too high next to newer figures. This pack uses only figures that count the new shares.",
+       "html": "Profit per share from before that looks ten times too high next to newer figures. This pack uses only figures that count the new shares.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "A split does not make you richer or poorer.",
+       "html": "A split does not make you richer or poorer.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: stock split, why did the price drop, earnings per share, EPS, 10 for 1, 2024",
+       "html": "Related words: stock split, why did the price drop, earnings per share, EPS, 10 for 1, 2024",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "How to use this pack",
+     "url": "https://knowledge.rooagi.com/nvidia/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "It has figures and facts, not advice. It does not know today’s share price, and it cannot tell you to buy or sell.",
+       "html": "It has figures and facts, not advice. It does not know today’s share price, and it cannot tell you to buy or sell.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "NVIDIA’s fiscal year ends in late January, so fiscal 2026 is mostly the calendar year 2025.",
+       "html": "NVIDIA’s fiscal year ends in late January, so fiscal 2026 is mostly the calendar year 2025.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Look for newer reports at investor.nvidia.com or in the SEC’s EDGAR search under NVDA.",
+       "html": "Look for newer reports at investor.nvidia.com or in the SEC’s EDGAR search under NVDA.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "A good company can still be a bad buy if the price is too high. Compare the price with the profit per share, and with other companies.",
+       "html": "A good company can still be a bad buy if the price is too high. Compare the price with the profit per share, and with other companies.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "One stock can fall by half. Think about how much of your money depends on it.",
+       "html": "One stock can fall by half. Think about how much of your money depends on it.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Read “Risk Factors” in the yearly report before you decide, and talk to a registered adviser about your own case.",
+       "html": "Read “Risk Factors” in the yearly report before you decide, and talk to a registered adviser about your own case.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: should I buy NVIDIA, NVDA, share price, investment advice, newest report, fiscal year, 10-K, how to research a stock",
+       "html": "Related words: should I buy NVIDIA, NVDA, share price, investment advice, newest report, fiscal year, 10-K, how to research a stock",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "figures",
+   "title": "NVIDIA’s figures",
+   "part": "Reported to the SEC",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+   "sections": [
+    {
+     "title": "NVIDIA: Sales and profit by year",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "How much NVIDIA sells, spends on research and other costs, and earns: revenue, costs, operating income and net income. Fiscal years end in late January. Figures as reported to the SEC (Form 10-K).",
+       "html": "How much NVIDIA sells, spends on research and other costs, and earns: revenue, costs, operating income and net income. Fiscal years end in late January. Figures as reported to the SEC (Form 10-K).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Sales (revenue): fiscal 2026 $215.9 billion; fiscal 2025 $130.5 billion; fiscal 2024 $60.9 billion; fiscal 2023 $27.0 billion",
+       "html": "Sales (revenue): fiscal 2026 $215.9 billion; fiscal 2025 $130.5 billion; fiscal 2024 $60.9 billion; fiscal 2023 $27.0 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cost of sales: fiscal 2026 $62.5 billion; fiscal 2025 $32.6 billion; fiscal 2024 $16.6 billion; fiscal 2023 $11.6 billion",
+       "html": "Cost of sales: fiscal 2026 $62.5 billion; fiscal 2025 $32.6 billion; fiscal 2024 $16.6 billion; fiscal 2023 $11.6 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Gross profit: fiscal 2026 $153.5 billion; fiscal 2025 $97.9 billion; fiscal 2024 $44.3 billion; fiscal 2023 $15.4 billion",
+       "html": "Gross profit: fiscal 2026 $153.5 billion; fiscal 2025 $97.9 billion; fiscal 2024 $44.3 billion; fiscal 2023 $15.4 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Research and development: fiscal 2026 $18.5 billion; fiscal 2025 $12.9 billion; fiscal 2024 $8.7 billion; fiscal 2023 $7.3 billion",
+       "html": "Research and development: fiscal 2026 $18.5 billion; fiscal 2025 $12.9 billion; fiscal 2024 $8.7 billion; fiscal 2023 $7.3 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Selling, general and administrative costs: fiscal 2026 $4.6 billion; fiscal 2025 $3.5 billion; fiscal 2024 $2.7 billion; fiscal 2023 $2.4 billion",
+       "html": "Selling, general and administrative costs: fiscal 2026 $4.6 billion; fiscal 2025 $3.5 billion; fiscal 2024 $2.7 billion; fiscal 2023 $2.4 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Operating income: fiscal 2026 $130.4 billion; fiscal 2025 $81.5 billion; fiscal 2024 $33.0 billion; fiscal 2023 $4.2 billion",
+       "html": "Operating income: fiscal 2026 $130.4 billion; fiscal 2025 $81.5 billion; fiscal 2024 $33.0 billion; fiscal 2023 $4.2 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Income tax: fiscal 2026 $21.4 billion; fiscal 2025 $11.1 billion; fiscal 2024 $4.1 billion; fiscal 2023 −$187 million",
+       "html": "Income tax: fiscal 2026 $21.4 billion; fiscal 2025 $11.1 billion; fiscal 2024 $4.1 billion; fiscal 2023 −$187 million",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Net income (profit): fiscal 2026 $120.1 billion; fiscal 2025 $72.9 billion; fiscal 2024 $29.8 billion; fiscal 2023 $4.4 billion",
+       "html": "Net income (profit): fiscal 2026 $120.1 billion; fiscal 2025 $72.9 billion; fiscal 2024 $29.8 billion; fiscal 2023 $4.4 billion",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "NVIDIA: Growth and margins by year",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "How fast NVIDIA grows and how much of each dollar it keeps. We calculated these from the reported figures.",
+       "html": "How fast NVIDIA grows and how much of each dollar it keeps. We calculated these from the reported figures.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Growth of sales: fiscal 2026 +65.5%; fiscal 2025 +114.2%; fiscal 2024 +125.9%",
+       "html": "Growth of sales: fiscal 2026 +65.5%; fiscal 2025 +114.2%; fiscal 2024 +125.9%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Growth of net income: fiscal 2026 +64.7%; fiscal 2025 +144.9%; fiscal 2024 +581.3%",
+       "html": "Growth of net income: fiscal 2026 +64.7%; fiscal 2025 +144.9%; fiscal 2024 +581.3%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Gross margin (gross profit out of sales): fiscal 2026 71.1%; fiscal 2025 75.0%; fiscal 2024 72.7%; fiscal 2023 56.9%",
+       "html": "Gross margin (gross profit out of sales): fiscal 2026 71.1%; fiscal 2025 75.0%; fiscal 2024 72.7%; fiscal 2023 56.9%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Operating margin (operating income out of sales): fiscal 2026 60.4%; fiscal 2025 62.4%; fiscal 2024 54.1%; fiscal 2023 15.7%",
+       "html": "Operating margin (operating income out of sales): fiscal 2026 60.4%; fiscal 2025 62.4%; fiscal 2024 54.1%; fiscal 2023 15.7%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Net margin (net income out of sales): fiscal 2026 55.6%; fiscal 2025 55.8%; fiscal 2024 48.8%; fiscal 2023 16.2%",
+       "html": "Net margin (net income out of sales): fiscal 2026 55.6%; fiscal 2025 55.8%; fiscal 2024 48.8%; fiscal 2023 16.2%",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Free cash flow (cash from operations minus buildings and equipment): fiscal 2026 $96.7 billion; fiscal 2025 $60.9 billion; fiscal 2024 $27.0 billion; fiscal 2023 $3.8 billion",
+       "html": "Free cash flow (cash from operations minus buildings and equipment): fiscal 2026 $96.7 billion; fiscal 2025 $60.9 billion; fiscal 2024 $27.0 billion; fiscal 2023 $3.8 billion",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "NVIDIA: Cash flow, share buybacks and dividends by year",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Where NVIDIA’s cash comes from and where it goes. Fiscal years end in late January. Figures as reported to the SEC (Form 10-K).",
+       "html": "Where NVIDIA’s cash comes from and where it goes. Fiscal years end in late January. Figures as reported to the SEC (Form 10-K).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cash from operations: fiscal 2026 $102.7 billion; fiscal 2025 $64.1 billion; fiscal 2024 $28.1 billion; fiscal 2023 $5.6 billion",
+       "html": "Cash from operations: fiscal 2026 $102.7 billion; fiscal 2025 $64.1 billion; fiscal 2024 $28.1 billion; fiscal 2023 $5.6 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Spent on buildings and equipment: fiscal 2026 $6.0 billion; fiscal 2025 $3.2 billion; fiscal 2024 $1.1 billion; fiscal 2023 $1.8 billion",
+       "html": "Spent on buildings and equipment: fiscal 2026 $6.0 billion; fiscal 2025 $3.2 billion; fiscal 2024 $1.1 billion; fiscal 2023 $1.8 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shares bought back: fiscal 2026 $40.1 billion; fiscal 2025 $33.7 billion; fiscal 2024 $9.5 billion; fiscal 2023 $10.0 billion",
+       "html": "Shares bought back: fiscal 2026 $40.1 billion; fiscal 2025 $33.7 billion; fiscal 2024 $9.5 billion; fiscal 2023 $10.0 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Dividends paid: fiscal 2026 $974 million; fiscal 2025 $834 million; fiscal 2024 $395 million; fiscal 2023 $398 million",
+       "html": "Dividends paid: fiscal 2026 $974 million; fiscal 2025 $834 million; fiscal 2024 $395 million; fiscal 2023 $398 million",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "NVIDIA: Cash, debt and what the company owns",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "NVIDIA’s balance sheet at the end of each fiscal year: how much cash and how much debt it has. Fiscal years end in late January. Figures as reported to the SEC (Form 10-K).",
+       "html": "NVIDIA’s balance sheet at the end of each fiscal year: how much cash and how much debt it has. Fiscal years end in late January. Figures as reported to the SEC (Form 10-K).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cash: fiscal 2026 $10.6 billion; fiscal 2025 $8.6 billion; fiscal 2024 $7.3 billion; fiscal 2023 $3.4 billion",
+       "html": "Cash: fiscal 2026 $10.6 billion; fiscal 2025 $8.6 billion; fiscal 2024 $7.3 billion; fiscal 2023 $3.4 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Inventory (unsold goods): fiscal 2026 $21.4 billion; fiscal 2025 $10.1 billion; fiscal 2024 $5.3 billion; fiscal 2023 $5.2 billion",
+       "html": "Inventory (unsold goods): fiscal 2026 $21.4 billion; fiscal 2025 $10.1 billion; fiscal 2024 $5.3 billion; fiscal 2023 $5.2 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Everything it owns (assets): fiscal 2026 $206.8 billion; fiscal 2025 $111.6 billion; fiscal 2024 $65.7 billion; fiscal 2023 $41.2 billion",
+       "html": "Everything it owns (assets): fiscal 2026 $206.8 billion; fiscal 2025 $111.6 billion; fiscal 2024 $65.7 billion; fiscal 2023 $41.2 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Everything it owes (liabilities): fiscal 2026 $49.5 billion; fiscal 2025 $32.3 billion; fiscal 2024 $22.8 billion; fiscal 2023 $19.1 billion",
+       "html": "Everything it owes (liabilities): fiscal 2026 $49.5 billion; fiscal 2025 $32.3 billion; fiscal 2024 $22.8 billion; fiscal 2023 $19.1 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Long-term debt, with the part due within a year: fiscal 2026 $8.5 billion; fiscal 2025 $8.5 billion; fiscal 2024 $9.7 billion; fiscal 2023 $11.0 billion",
+       "html": "Long-term debt, with the part due within a year: fiscal 2026 $8.5 billion; fiscal 2025 $8.5 billion; fiscal 2024 $9.7 billion; fiscal 2023 $11.0 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shareholders’ equity: fiscal 2026 $157.3 billion; fiscal 2025 $79.3 billion; fiscal 2024 $43.0 billion; fiscal 2023 $22.1 billion",
+       "html": "Shareholders’ equity: fiscal 2026 $157.3 billion; fiscal 2025 $79.3 billion; fiscal 2024 $43.0 billion; fiscal 2023 $22.1 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "NVIDIA also holds securities that it could sell. They are not listed here, because the filings changed how they count them.",
+       "html": "NVIDIA also holds securities that it could sell. They are not listed here, because the filings changed how they count them.",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "NVIDIA: Per share by year",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "NVIDIA’s earnings per share (EPS), dividend per share and number of shares. Fiscal years end in late January. Figures as reported to the SEC (Form 10-K).",
+       "html": "NVIDIA’s earnings per share (EPS), dividend per share and number of shares. Fiscal years end in late January. Figures as reported to the SEC (Form 10-K).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Profit per share (diluted): fiscal 2026 $4.90; fiscal 2025 $2.94; fiscal 2024 $1.19; fiscal 2023 $0.17",
+       "html": "Profit per share (diluted): fiscal 2026 $4.90; fiscal 2025 $2.94; fiscal 2024 $1.19; fiscal 2023 $0.17",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Dividends declared per share: fiscal 2026 $0.040; fiscal 2025 $0.034; fiscal 2024 $0.016; fiscal 2023 $0.016",
+       "html": "Dividends declared per share: fiscal 2026 $0.040; fiscal 2025 $0.034; fiscal 2024 $0.016; fiscal 2023 $0.016",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shares (diluted average): fiscal 2026 24.51 billion; fiscal 2025 24.80 billion; fiscal 2024 24.94 billion; fiscal 2023 25.07 billion",
+       "html": "Shares (diluted average): fiscal 2026 24.51 billion; fiscal 2025 24.80 billion; fiscal 2024 24.94 billion; fiscal 2023 25.07 billion",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "NVIDIA: The newest quarter in figures",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "NVIDIA’s latest quarterly results: the third quarter of fiscal 2027, which ended on October 25, 2026, compared with a year earlier. Figures as reported to the SEC (Form 10-Q).",
+       "html": "NVIDIA’s latest quarterly results: the third quarter of fiscal 2027, which ended on October 25, 2026, compared with a year earlier. Figures as reported to the SEC (Form 10-Q).",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Sales (revenue): third quarter $115.8 billion (a year earlier $57.0 billion); first nine months $293.7 billion (a year earlier $147.8 billion)",
+       "html": "Sales (revenue): third quarter $115.8 billion (a year earlier $57.0 billion); first nine months $293.7 billion (a year earlier $147.8 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cost of sales: third quarter $29.2 billion (a year earlier $15.2 billion); first nine months $73.7 billion (a year earlier $45.4 billion)",
+       "html": "Cost of sales: third quarter $29.2 billion (a year earlier $15.2 billion); first nine months $73.7 billion (a year earlier $45.4 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Gross profit: third quarter $86.7 billion (a year earlier $41.8 billion); first nine months $220.0 billion (a year earlier $102.4 billion)",
+       "html": "Gross profit: third quarter $86.7 billion (a year earlier $41.8 billion); first nine months $220.0 billion (a year earlier $102.4 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Research and development: third quarter $7.5 billion (a year earlier $4.7 billion); first nine months $20.8 billion (a year earlier $13.0 billion)",
+       "html": "Research and development: third quarter $7.5 billion (a year earlier $4.7 billion); first nine months $20.8 billion (a year earlier $13.0 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Selling, general and administrative costs: third quarter $1.7 billion (a year earlier $1.1 billion); first nine months $4.4 billion (a year earlier $3.3 billion)",
+       "html": "Selling, general and administrative costs: third quarter $1.7 billion (a year earlier $1.1 billion); first nine months $4.4 billion (a year earlier $3.3 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Operating income: third quarter $77.5 billion (a year earlier $36.0 billion); first nine months $194.8 billion (a year earlier $86.1 billion)",
+       "html": "Operating income: third quarter $77.5 billion (a year earlier $36.0 billion); first nine months $194.8 billion (a year earlier $86.1 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Income tax: third quarter $13.7 billion (a year earlier $6.0 billion); first nine months $37.1 billion (a year earlier $13.9 billion)",
+       "html": "Income tax: third quarter $13.7 billion (a year earlier $6.0 billion); first nine months $37.1 billion (a year earlier $13.9 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Net income (profit): third quarter $65.3 billion (a year earlier $31.9 billion); first nine months $183.3 billion (a year earlier $77.1 billion)",
+       "html": "Net income (profit): third quarter $65.3 billion (a year earlier $31.9 billion); first nine months $183.3 billion (a year earlier $77.1 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cash from operations: first nine months $122.7 billion (a year earlier $66.5 billion)",
+       "html": "Cash from operations: first nine months $122.7 billion (a year earlier $66.5 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Spent on buildings and equipment: first nine months $8.9 billion (a year earlier $4.8 billion)",
+       "html": "Spent on buildings and equipment: first nine months $8.9 billion (a year earlier $4.8 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shares bought back: first nine months $61.2 billion (a year earlier $36.3 billion)",
+       "html": "Shares bought back: first nine months $61.2 billion (a year earlier $36.3 billion)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Dividends paid: third quarter $6.0 billion (a year earlier $243 million); first nine months $12.3 billion (a year earlier $732 million)",
+       "html": "Dividends paid: third quarter $6.0 billion (a year earlier $243 million); first nine months $12.3 billion (a year earlier $732 million)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Cash: on October 25, 2026 $29.1 billion; on January 25, 2026 $10.6 billion",
+       "html": "Cash: on October 25, 2026 $29.1 billion; on January 25, 2026 $10.6 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Inventory (unsold goods): on October 25, 2026 $39.7 billion; on January 25, 2026 $21.4 billion",
+       "html": "Inventory (unsold goods): on October 25, 2026 $39.7 billion; on January 25, 2026 $21.4 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Everything it owns (assets): on October 25, 2026 $372.2 billion; on January 25, 2026 $206.8 billion",
+       "html": "Everything it owns (assets): on October 25, 2026 $372.2 billion; on January 25, 2026 $206.8 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Everything it owes (liabilities): on October 25, 2026 $105.5 billion; on January 25, 2026 $49.5 billion",
+       "html": "Everything it owes (liabilities): on October 25, 2026 $105.5 billion; on January 25, 2026 $49.5 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Long-term debt, with the part due within a year: on October 25, 2026 $32.4 billion; on January 25, 2026 $8.5 billion",
+       "html": "Long-term debt, with the part due within a year: on October 25, 2026 $32.4 billion; on January 25, 2026 $8.5 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shareholders’ equity: on October 25, 2026 $266.7 billion; on July 26, 2026 $229.0 billion; on January 25, 2026 $157.3 billion",
+       "html": "Shareholders’ equity: on October 25, 2026 $266.7 billion; on July 26, 2026 $229.0 billion; on January 25, 2026 $157.3 billion",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Profit per share (diluted): third quarter $2.70 (a year earlier $1.30); first nine months $7.55 (a year earlier $3.14)",
+       "html": "Profit per share (diluted): third quarter $2.70 (a year earlier $1.30); first nine months $7.55 (a year earlier $3.14)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Dividends declared per share: third quarter $0.25 (a year earlier $0.010); first nine months $0.51 (a year earlier $0.030)",
+       "html": "Dividends declared per share: third quarter $0.25 (a year earlier $0.010); first nine months $0.51 (a year earlier $0.030)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Shares (diluted average): third quarter 24.19 billion (a year earlier 24.48 billion); first nine months 24.29 billion (a year earlier 24.54 billion)",
+       "html": "Shares (diluted average): third quarter 24.19 billion (a year earlier 24.48 billion); first nine months 24.29 billion (a year earlier 24.54 billion)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

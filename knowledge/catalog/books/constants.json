@@ -1,0 +1,2833 @@
+{
+ "credit": "NIST, 2022 CODATA recommended values",
+ "chapters": [
+  {
+   "slug": "guide",
+   "title": "Constants of physics: the short guide",
+   "part": "Guide by Membrick Knowledge",
+   "url": "https://knowledge.rooagi.com/constants/guide/",
+   "sections": [
+    {
+     "title": "Numbers people ask for most",
+     "url": "https://knowledge.rooagi.com/constants/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Rounded values, good enough for school and quick estimates. The lists have every digit.",
+       "html": "Rounded values, good enough for school and quick estimates. The lists have every digit.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Speed of light in vacuum, c: 299 792 458 m/s, exact. About 300 000 km/s.",
+       "html": "Speed of light in vacuum, c: 299 792 458 m/s, exact. About 300 000 km/s.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Gravitational constant, G: 6.674 × 10^-11 m^3 kg^-1 s^-2.",
+       "html": "Gravitational constant, G: 6.674 × 10^-11 m^3 kg^-1 s^-2.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Standard acceleration of gravity, g: 9.806 65 m/s^2, exact by definition. The real value changes a little from place to place.",
+       "html": "Standard acceleration of gravity, g: 9.806 65 m/s^2, exact by definition. The real value changes a little from place to place.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Planck constant (Planck’s constant), h: 6.626 × 10^-34 J s.",
+       "html": "Planck constant (Planck’s constant), h: 6.626 × 10^-34 J s.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Elementary charge, e: 1.602 × 10^-19 C.",
+       "html": "Elementary charge, e: 1.602 × 10^-19 C.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Mass of the electron: 9.109 × 10^-31 kg. Mass of the proton: 1.673 × 10^-27 kg. Mass of the neutron: 1.675 × 10^-27 kg.",
+       "html": "Mass of the electron: 9.109 × 10^-31 kg. Mass of the proton: 1.673 × 10^-27 kg. Mass of the neutron: 1.675 × 10^-27 kg.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Avogadro constant: 6.022 × 10^23 per mole.",
+       "html": "Avogadro constant: 6.022 × 10^23 per mole.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Boltzmann constant, k: 1.381 × 10^-23 J/K. Molar gas constant, R: 8.314 J mol^-1 K^-1.",
+       "html": "Boltzmann constant, k: 1.381 × 10^-23 J/K. Molar gas constant, R: 8.314 J mol^-1 K^-1.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Standard atmosphere: 101 325 Pa, exact.",
+       "html": "Standard atmosphere: 101 325 Pa, exact.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: speed of light, big G, little g, gravity, gravitational constant, what is Planck's constant, h, charge of an electron, how heavy is a proton, Avogadro number, gas constant, atmospheric pressure",
+       "html": "Related words: speed of light, big G, little g, gravity, gravitational constant, what is Planck's constant, h, charge of an electron, how heavy is a proton, Avogadro number, gas constant, atmospheric pressure",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Exact or measured?",
+     "url": "https://knowledge.rooagi.com/constants/guide/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Some constants are exact because the units are defined by them. Others are measured and have an uncertainty.",
+       "html": "Some constants are exact because the units are defined by them. Others are measured and have an uncertainty.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Exact since 2019: the Planck constant, the elementary charge, the Boltzmann constant and the Avogadro constant. The speed of light has been exact since 1983.",
+       "html": "Exact since 2019: the Planck constant, the elementary charge, the Boltzmann constant and the Avogadro constant. The speed of light has been exact since 1983.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Measured: for example the gravitational constant, the electron mass and the fine-structure constant.",
+       "html": "Measured: for example the gravitational constant, the electron mass and the fine-structure constant.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "G is one of the least precisely known, because gravity between objects in a laboratory is so weak.",
+       "html": "G is one of the least precisely known, because gravity between objects in a laboratory is so weak.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "An exact constant with endless digits is printed with dots at the end. The calculator version here stops at the last printed digit.",
+       "html": "An exact constant with endless digits is printed with dots at the end. The calculator version here stops at the last printed digit.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: exact value, uncertainty, defined, SI units 2019, how precise, why is G uncertain, error",
+       "html": "Related words: exact value, uncertainty, defined, SI units 2019, how precise, why is G uncertain, error",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "How to read the values",
+     "url": "https://knowledge.rooagi.com/constants/guide/",
+     "blocks": [
+      {
+       "kind": "li",
+       "text": "1.5 × 10^-3 means 0.0015, and 1.5 × 10^3 means 1500.",
+       "html": "1.5 × 10^-3 means 0.0015, and 1.5 × 10^3 means 1500.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "m s^-1 means meters per second, and J mol^-1 K^-1 means joules per mole and kelvin.",
+       "html": "m s^-1 means meters per second, and J mol^-1 K^-1 means joules per mole and kelvin.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "The standard uncertainty tells how sure the last digits are. The true value lies within one uncertainty about two times out of three.",
+       "html": "The standard uncertainty tells how sure the last digits are. The true value lies within one uncertainty about two times out of three.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "In a calculator or a program, type 6.62607015e-34.",
+       "html": "In a calculator or a program, type 6.62607015e-34.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: scientific notation, units, kg m s, exponent, standard uncertainty, type into calculator, code",
+       "html": "Related words: scientific notation, units, kg m s, exponent, standard uncertainty, type into calculator, code",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Planck’s constant and the gravitational constant",
+     "url": "https://knowledge.rooagi.com/constants/guide/",
+     "blocks": [
+      {
+       "kind": "li",
+       "text": "Planck’s constant, h, is 6.626 070 15 × 10^-34 J s, exact. It links the energy of light to its frequency: E = h f. For a calculator: 6.62607015e-34.",
+       "html": "Planck’s constant, h, is 6.626 070 15 × 10^-34 J s, exact. It links the energy of light to its frequency: E = h f. For a calculator: 6.62607015e-34.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "The reduced Planck constant, ħ (“h-bar”), is h divided by 2π: about 1.055 × 10^-34 J s.",
+       "html": "The reduced Planck constant, ħ (“h-bar”), is h divided by 2π: about 1.055 × 10^-34 J s.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "The gravitational constant, G, is 6.674 30 × 10^-11 m^3 kg^-1 s^-2. It sets how strongly two masses pull on each other: F = G m1 m2 / r^2. For a calculator: 6.67430e-11.",
+       "html": "The gravitational constant, G, is 6.674 30 × 10^-11 m^3 kg^-1 s^-2. It sets how strongly two masses pull on each other: F = G m1 m2 / r^2. For a calculator: 6.67430e-11.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Do not mix up G with g. The small g, about 9.81 m/s^2, is how fast things speed up when they fall on Earth.",
+       "html": "Do not mix up G with g. The small g, about 9.81 m/s^2, is how fast things speed up when they fall on Earth.",
+       "anchor": null
+      },
+      {
+       "kind": "p",
+       "text": "Related words: Planck's constant, h, h-bar, hbar, quantum, photon energy, gravitational constant, Newton, big G, gravity",
+       "html": "Related words: Planck's constant, h, h-bar, hbar, quantum, photon energy, gravitational constant, Newton, big G, gravity",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "constants-most-people-need",
+   "title": "Constants most people need",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "Constants most people need: speed of light in vacuum to proton mass",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Constants most people need, from the 2022 CODATA list.",
+       "html": "Constants most people need, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "speed of light in vacuum: 299 792 458 m s^-1 (exact; for a calculator: 299792458)",
+       "html": "speed of light in vacuum: 299 792 458 m s^-1 (exact; for a calculator: 299792458)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Newtonian constant of gravitation: 6.674 30 × 10^-11 m^3 kg^-1 s^-2 (standard uncertainty 0.000 15 × 10^-11; for a calculator: 6.67430e-11)",
+       "html": "Newtonian constant of gravitation: 6.674 30 × 10^-11 m^3 kg^-1 s^-2 (standard uncertainty 0.000 15 × 10^-11; for a calculator: 6.67430e-11)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Planck constant: 6.626 070 15 × 10^-34 J Hz^-1 (exact; for a calculator: 6.62607015e-34)",
+       "html": "Planck constant: 6.626 070 15 × 10^-34 J Hz^-1 (exact; for a calculator: 6.62607015e-34)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "reduced Planck constant: 1.054 571 817... × 10^-34 J s (exact; for a calculator: 1.054571817e-34)",
+       "html": "reduced Planck constant: 1.054 571 817... × 10^-34 J s (exact; for a calculator: 1.054571817e-34)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "elementary charge: 1.602 176 634 × 10^-19 C (exact; for a calculator: 1.602176634e-19)",
+       "html": "elementary charge: 1.602 176 634 × 10^-19 C (exact; for a calculator: 1.602176634e-19)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Boltzmann constant: 1.380 649 × 10^-23 J K^-1 (exact; for a calculator: 1.380649e-23)",
+       "html": "Boltzmann constant: 1.380 649 × 10^-23 J K^-1 (exact; for a calculator: 1.380649e-23)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Avogadro constant: 6.022 140 76 × 10^23 mol^-1 (exact; for a calculator: 6.02214076e23)",
+       "html": "Avogadro constant: 6.022 140 76 × 10^23 mol^-1 (exact; for a calculator: 6.02214076e23)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "molar gas constant: 8.314 462 618... J mol^-1 K^-1 (exact; for a calculator: 8.314462618)",
+       "html": "molar gas constant: 8.314 462 618... J mol^-1 K^-1 (exact; for a calculator: 8.314462618)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "standard acceleration of gravity: 9.806 65 m s^-2 (exact; for a calculator: 9.80665)",
+       "html": "standard acceleration of gravity: 9.806 65 m s^-2 (exact; for a calculator: 9.80665)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "standard atmosphere: 101 325 Pa (exact; for a calculator: 101325)",
+       "html": "standard atmosphere: 101 325 Pa (exact; for a calculator: 101325)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron mass: 9.109 383 7139 × 10^-31 kg (standard uncertainty 0.000 000 0028 × 10^-31; for a calculator: 9.1093837139e-31)",
+       "html": "electron mass: 9.109 383 7139 × 10^-31 kg (standard uncertainty 0.000 000 0028 × 10^-31; for a calculator: 9.1093837139e-31)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton mass: 1.672 621 925 95 × 10^-27 kg (standard uncertainty 0.000 000 000 52 × 10^-27; for a calculator: 1.67262192595e-27)",
+       "html": "proton mass: 1.672 621 925 95 × 10^-27 kg (standard uncertainty 0.000 000 000 52 × 10^-27; for a calculator: 1.67262192595e-27)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Constants most people need: neutron mass to electron volt",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Constants most people need, from the 2022 CODATA list.",
+       "html": "Constants most people need, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron mass: 1.674 927 500 56 × 10^-27 kg (standard uncertainty 0.000 000 000 85 × 10^-27; for a calculator: 1.67492750056e-27)",
+       "html": "neutron mass: 1.674 927 500 56 × 10^-27 kg (standard uncertainty 0.000 000 000 85 × 10^-27; for a calculator: 1.67492750056e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass constant: 1.660 539 068 92 × 10^-27 kg (standard uncertainty 0.000 000 000 52 × 10^-27; for a calculator: 1.66053906892e-27)",
+       "html": "atomic mass constant: 1.660 539 068 92 × 10^-27 kg (standard uncertainty 0.000 000 000 52 × 10^-27; for a calculator: 1.66053906892e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "vacuum electric permittivity: 8.854 187 8188 × 10^-12 F m^-1 (standard uncertainty 0.000 000 0014 × 10^-12; for a calculator: 8.8541878188e-12)",
+       "html": "vacuum electric permittivity: 8.854 187 8188 × 10^-12 F m^-1 (standard uncertainty 0.000 000 0014 × 10^-12; for a calculator: 8.8541878188e-12)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "vacuum magnetic permeability: 1.256 637 061 27 × 10^-6 N A^-2 (standard uncertainty 0.000 000 000 20 × 10^-6; for a calculator: 1.25663706127e-6)",
+       "html": "vacuum magnetic permeability: 1.256 637 061 27 × 10^-6 N A^-2 (standard uncertainty 0.000 000 000 20 × 10^-6; for a calculator: 1.25663706127e-6)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Stefan-Boltzmann constant: 5.670 374 419... × 10^-8 W m^-2 K^-4 (exact; for a calculator: 5.670374419e-8)",
+       "html": "Stefan-Boltzmann constant: 5.670 374 419... × 10^-8 W m^-2 K^-4 (exact; for a calculator: 5.670374419e-8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Faraday constant: 96 485.332 12... C mol^-1 (exact; for a calculator: 96485.33212)",
+       "html": "Faraday constant: 96 485.332 12... C mol^-1 (exact; for a calculator: 96485.33212)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "fine-structure constant: 7.297 352 5643 × 10^-3 (standard uncertainty 0.000 000 0011 × 10^-3; for a calculator: 7.2973525643e-3)",
+       "html": "fine-structure constant: 7.297 352 5643 × 10^-3 (standard uncertainty 0.000 000 0011 × 10^-3; for a calculator: 7.2973525643e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Bohr radius: 5.291 772 105 44 × 10^-11 m (standard uncertainty 0.000 000 000 82 × 10^-11; for a calculator: 5.29177210544e-11)",
+       "html": "Bohr radius: 5.291 772 105 44 × 10^-11 m (standard uncertainty 0.000 000 000 82 × 10^-11; for a calculator: 5.29177210544e-11)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Rydberg constant: 10 973 731.568 157 m^-1 (standard uncertainty 0.000 012; for a calculator: 10973731.568157)",
+       "html": "Rydberg constant: 10 973 731.568 157 m^-1 (standard uncertainty 0.000 012; for a calculator: 10973731.568157)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Wien wavelength displacement law constant: 2.897 771 955... × 10^-3 m K (exact; for a calculator: 2.897771955e-3)",
+       "html": "Wien wavelength displacement law constant: 2.897 771 955... × 10^-3 m K (exact; for a calculator: 2.897771955e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron volt: 1.602 176 634 × 10^-19 J (exact; for a calculator: 1.602176634e-19)",
+       "html": "electron volt: 1.602 176 634 × 10^-19 J (exact; for a calculator: 1.602176634e-19)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "converting-energy-units",
+   "title": "Converting energy units",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "Converting energy units: atomic mass unit-electron volt relationship to electron volt-joule relationship",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Converting energy units, from the 2022 CODATA list.",
+       "html": "Converting energy units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass unit-electron volt relationship: 9.314 941 0372 × 10^8 eV (standard uncertainty 0.000 000 0029 × 10^8; for a calculator: 9.3149410372e8)",
+       "html": "atomic mass unit-electron volt relationship: 9.314 941 0372 × 10^8 eV (standard uncertainty 0.000 000 0029 × 10^8; for a calculator: 9.3149410372e8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass unit-hartree relationship: 3.423 177 6922 × 10^7 E_h (standard uncertainty 0.000 000 0011 × 10^7; for a calculator: 3.4231776922e7)",
+       "html": "atomic mass unit-hartree relationship: 3.423 177 6922 × 10^7 E_h (standard uncertainty 0.000 000 0011 × 10^7; for a calculator: 3.4231776922e7)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass unit-hertz relationship: 2.252 342 721 85 × 10^23 Hz (standard uncertainty 0.000 000 000 70 × 10^23; for a calculator: 2.25234272185e23)",
+       "html": "atomic mass unit-hertz relationship: 2.252 342 721 85 × 10^23 Hz (standard uncertainty 0.000 000 000 70 × 10^23; for a calculator: 2.25234272185e23)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass unit-inverse meter relationship: 7.513 006 6209 × 10^14 m^-1 (standard uncertainty 0.000 000 0023 × 10^14; for a calculator: 7.5130066209e14)",
+       "html": "atomic mass unit-inverse meter relationship: 7.513 006 6209 × 10^14 m^-1 (standard uncertainty 0.000 000 0023 × 10^14; for a calculator: 7.5130066209e14)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass unit-joule relationship: 1.492 418 087 68 × 10^-10 J (standard uncertainty 0.000 000 000 46 × 10^-10; for a calculator: 1.49241808768e-10)",
+       "html": "atomic mass unit-joule relationship: 1.492 418 087 68 × 10^-10 J (standard uncertainty 0.000 000 000 46 × 10^-10; for a calculator: 1.49241808768e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass unit-kelvin relationship: 1.080 954 020 67 × 10^13 K (standard uncertainty 0.000 000 000 34 × 10^13; for a calculator: 1.08095402067e13)",
+       "html": "atomic mass unit-kelvin relationship: 1.080 954 020 67 × 10^13 K (standard uncertainty 0.000 000 000 34 × 10^13; for a calculator: 1.08095402067e13)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass unit-kilogram relationship: 1.660 539 068 92 × 10^-27 kg (standard uncertainty 0.000 000 000 52 × 10^-27; for a calculator: 1.66053906892e-27)",
+       "html": "atomic mass unit-kilogram relationship: 1.660 539 068 92 × 10^-27 kg (standard uncertainty 0.000 000 000 52 × 10^-27; for a calculator: 1.66053906892e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron volt-atomic mass unit relationship: 1.073 544 100 83 × 10^-9 u (standard uncertainty 0.000 000 000 33 × 10^-9; for a calculator: 1.07354410083e-9)",
+       "html": "electron volt-atomic mass unit relationship: 1.073 544 100 83 × 10^-9 u (standard uncertainty 0.000 000 000 33 × 10^-9; for a calculator: 1.07354410083e-9)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron volt-hartree relationship: 3.674 932 217 5665 × 10^-2 E_h (standard uncertainty 0.000 000 000 0040 × 10^-2; for a calculator: 3.6749322175665e-2)",
+       "html": "electron volt-hartree relationship: 3.674 932 217 5665 × 10^-2 E_h (standard uncertainty 0.000 000 000 0040 × 10^-2; for a calculator: 3.6749322175665e-2)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron volt-hertz relationship: 2.417 989 242... × 10^14 Hz (exact; for a calculator: 2.417989242e14)",
+       "html": "electron volt-hertz relationship: 2.417 989 242... × 10^14 Hz (exact; for a calculator: 2.417989242e14)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron volt-inverse meter relationship: 8.065 543 937... × 10^5 m^-1 (exact; for a calculator: 8.065543937e5)",
+       "html": "electron volt-inverse meter relationship: 8.065 543 937... × 10^5 m^-1 (exact; for a calculator: 8.065543937e5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron volt-joule relationship: 1.602 176 634 × 10^-19 J (exact; for a calculator: 1.602176634e-19)",
+       "html": "electron volt-joule relationship: 1.602 176 634 × 10^-19 J (exact; for a calculator: 1.602176634e-19)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Converting energy units: electron volt-kelvin relationship to hertz-hartree relationship",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Converting energy units, from the 2022 CODATA list.",
+       "html": "Converting energy units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron volt-kelvin relationship: 1.160 451 812... × 10^4 K (exact; for a calculator: 1.160451812e4)",
+       "html": "electron volt-kelvin relationship: 1.160 451 812... × 10^4 K (exact; for a calculator: 1.160451812e4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron volt-kilogram relationship: 1.782 661 921... × 10^-36 kg (exact; for a calculator: 1.782661921e-36)",
+       "html": "electron volt-kilogram relationship: 1.782 661 921... × 10^-36 kg (exact; for a calculator: 1.782661921e-36)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hartree-atomic mass unit relationship: 2.921 262 317 97 × 10^-8 u (standard uncertainty 0.000 000 000 91 × 10^-8; for a calculator: 2.92126231797e-8)",
+       "html": "hartree-atomic mass unit relationship: 2.921 262 317 97 × 10^-8 u (standard uncertainty 0.000 000 000 91 × 10^-8; for a calculator: 2.92126231797e-8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hartree-electron volt relationship: 27.211 386 245 981 eV (standard uncertainty 0.000 000 000 030; for a calculator: 27.211386245981)",
+       "html": "hartree-electron volt relationship: 27.211 386 245 981 eV (standard uncertainty 0.000 000 000 030; for a calculator: 27.211386245981)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hartree-hertz relationship: 6.579 683 920 4999 × 10^15 Hz (standard uncertainty 0.000 000 000 0072 × 10^15; for a calculator: 6.5796839204999e15)",
+       "html": "hartree-hertz relationship: 6.579 683 920 4999 × 10^15 Hz (standard uncertainty 0.000 000 000 0072 × 10^15; for a calculator: 6.5796839204999e15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hartree-inverse meter relationship: 2.194 746 313 6314 × 10^7 m^-1 (standard uncertainty 0.000 000 000 0024 × 10^7; for a calculator: 2.1947463136314e7)",
+       "html": "hartree-inverse meter relationship: 2.194 746 313 6314 × 10^7 m^-1 (standard uncertainty 0.000 000 000 0024 × 10^7; for a calculator: 2.1947463136314e7)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hartree-joule relationship: 4.359 744 722 2060 × 10^-18 J (standard uncertainty 0.000 000 000 0048 × 10^-18; for a calculator: 4.3597447222060e-18)",
+       "html": "hartree-joule relationship: 4.359 744 722 2060 × 10^-18 J (standard uncertainty 0.000 000 000 0048 × 10^-18; for a calculator: 4.3597447222060e-18)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hartree-kelvin relationship: 3.157 750 248 0398 × 10^5 K (standard uncertainty 0.000 000 000 0034 × 10^5; for a calculator: 3.1577502480398e5)",
+       "html": "hartree-kelvin relationship: 3.157 750 248 0398 × 10^5 K (standard uncertainty 0.000 000 000 0034 × 10^5; for a calculator: 3.1577502480398e5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hartree-kilogram relationship: 4.850 870 209 5419 × 10^-35 kg (standard uncertainty 0.000 000 000 0053 × 10^-35; for a calculator: 4.8508702095419e-35)",
+       "html": "hartree-kilogram relationship: 4.850 870 209 5419 × 10^-35 kg (standard uncertainty 0.000 000 000 0053 × 10^-35; for a calculator: 4.8508702095419e-35)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hertz-atomic mass unit relationship: 4.439 821 6590 × 10^-24 u (standard uncertainty 0.000 000 0014 × 10^-24; for a calculator: 4.4398216590e-24)",
+       "html": "hertz-atomic mass unit relationship: 4.439 821 6590 × 10^-24 u (standard uncertainty 0.000 000 0014 × 10^-24; for a calculator: 4.4398216590e-24)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hertz-electron volt relationship: 4.135 667 696... × 10^-15 eV (exact; for a calculator: 4.135667696e-15)",
+       "html": "hertz-electron volt relationship: 4.135 667 696... × 10^-15 eV (exact; for a calculator: 4.135667696e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hertz-hartree relationship: 1.519 829 846 0574 × 10^-16 E_h (standard uncertainty 0.000 000 000 0017 × 10^-16; for a calculator: 1.5198298460574e-16)",
+       "html": "hertz-hartree relationship: 1.519 829 846 0574 × 10^-16 E_h (standard uncertainty 0.000 000 000 0017 × 10^-16; for a calculator: 1.5198298460574e-16)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Converting energy units: hertz-inverse meter relationship to joule-atomic mass unit relationship",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Converting energy units, from the 2022 CODATA list.",
+       "html": "Converting energy units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hertz-inverse meter relationship: 3.335 640 951... × 10^-9 m^-1 (exact; for a calculator: 3.335640951e-9)",
+       "html": "hertz-inverse meter relationship: 3.335 640 951... × 10^-9 m^-1 (exact; for a calculator: 3.335640951e-9)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hertz-joule relationship: 6.626 070 15 × 10^-34 J (exact; for a calculator: 6.62607015e-34)",
+       "html": "hertz-joule relationship: 6.626 070 15 × 10^-34 J (exact; for a calculator: 6.62607015e-34)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hertz-kelvin relationship: 4.799 243 073... × 10^-11 K (exact; for a calculator: 4.799243073e-11)",
+       "html": "hertz-kelvin relationship: 4.799 243 073... × 10^-11 K (exact; for a calculator: 4.799243073e-11)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hertz-kilogram relationship: 7.372 497 323... × 10^-51 kg (exact; for a calculator: 7.372497323e-51)",
+       "html": "hertz-kilogram relationship: 7.372 497 323... × 10^-51 kg (exact; for a calculator: 7.372497323e-51)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse meter-atomic mass unit relationship: 1.331 025 048 24 × 10^-15 u (standard uncertainty 0.000 000 000 41 × 10^-15; for a calculator: 1.33102504824e-15)",
+       "html": "inverse meter-atomic mass unit relationship: 1.331 025 048 24 × 10^-15 u (standard uncertainty 0.000 000 000 41 × 10^-15; for a calculator: 1.33102504824e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse meter-electron volt relationship: 1.239 841 984... × 10^-6 eV (exact; for a calculator: 1.239841984e-6)",
+       "html": "inverse meter-electron volt relationship: 1.239 841 984... × 10^-6 eV (exact; for a calculator: 1.239841984e-6)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse meter-hartree relationship: 4.556 335 252 9132 × 10^-8 E_h (standard uncertainty 0.000 000 000 0050 × 10^-8; for a calculator: 4.5563352529132e-8)",
+       "html": "inverse meter-hartree relationship: 4.556 335 252 9132 × 10^-8 E_h (standard uncertainty 0.000 000 000 0050 × 10^-8; for a calculator: 4.5563352529132e-8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse meter-hertz relationship: 299 792 458 Hz (exact; for a calculator: 299792458)",
+       "html": "inverse meter-hertz relationship: 299 792 458 Hz (exact; for a calculator: 299792458)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse meter-joule relationship: 1.986 445 857... × 10^-25 J (exact; for a calculator: 1.986445857e-25)",
+       "html": "inverse meter-joule relationship: 1.986 445 857... × 10^-25 J (exact; for a calculator: 1.986445857e-25)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse meter-kelvin relationship: 1.438 776 877... × 10^-2 K (exact; for a calculator: 1.438776877e-2)",
+       "html": "inverse meter-kelvin relationship: 1.438 776 877... × 10^-2 K (exact; for a calculator: 1.438776877e-2)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse meter-kilogram relationship: 2.210 219 094... × 10^-42 kg (exact; for a calculator: 2.210219094e-42)",
+       "html": "inverse meter-kilogram relationship: 2.210 219 094... × 10^-42 kg (exact; for a calculator: 2.210219094e-42)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "joule-atomic mass unit relationship: 6.700 535 2471 × 10^9 u (standard uncertainty 0.000 000 0021 × 10^9; for a calculator: 6.7005352471e9)",
+       "html": "joule-atomic mass unit relationship: 6.700 535 2471 × 10^9 u (standard uncertainty 0.000 000 0021 × 10^9; for a calculator: 6.7005352471e9)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Converting energy units: joule-electron volt relationship to kelvin-joule relationship",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Converting energy units, from the 2022 CODATA list.",
+       "html": "Converting energy units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "joule-electron volt relationship: 6.241 509 074... × 10^18 eV (exact; for a calculator: 6.241509074e18)",
+       "html": "joule-electron volt relationship: 6.241 509 074... × 10^18 eV (exact; for a calculator: 6.241509074e18)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "joule-hartree relationship: 2.293 712 278 3969 × 10^17 E_h (standard uncertainty 0.000 000 000 0025 × 10^17; for a calculator: 2.2937122783969e17)",
+       "html": "joule-hartree relationship: 2.293 712 278 3969 × 10^17 E_h (standard uncertainty 0.000 000 000 0025 × 10^17; for a calculator: 2.2937122783969e17)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "joule-hertz relationship: 1.509 190 179... × 10^33 Hz (exact; for a calculator: 1.509190179e33)",
+       "html": "joule-hertz relationship: 1.509 190 179... × 10^33 Hz (exact; for a calculator: 1.509190179e33)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "joule-inverse meter relationship: 5.034 116 567... × 10^24 m^-1 (exact; for a calculator: 5.034116567e24)",
+       "html": "joule-inverse meter relationship: 5.034 116 567... × 10^24 m^-1 (exact; for a calculator: 5.034116567e24)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "joule-kelvin relationship: 7.242 970 516... × 10^22 K (exact; for a calculator: 7.242970516e22)",
+       "html": "joule-kelvin relationship: 7.242 970 516... × 10^22 K (exact; for a calculator: 7.242970516e22)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "joule-kilogram relationship: 1.112 650 056... × 10^-17 kg (exact; for a calculator: 1.112650056e-17)",
+       "html": "joule-kilogram relationship: 1.112 650 056... × 10^-17 kg (exact; for a calculator: 1.112650056e-17)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kelvin-atomic mass unit relationship: 9.251 087 2884 × 10^-14 u (standard uncertainty 0.000 000 0029 × 10^-14; for a calculator: 9.2510872884e-14)",
+       "html": "kelvin-atomic mass unit relationship: 9.251 087 2884 × 10^-14 u (standard uncertainty 0.000 000 0029 × 10^-14; for a calculator: 9.2510872884e-14)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kelvin-electron volt relationship: 8.617 333 262... × 10^-5 eV (exact; for a calculator: 8.617333262e-5)",
+       "html": "kelvin-electron volt relationship: 8.617 333 262... × 10^-5 eV (exact; for a calculator: 8.617333262e-5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kelvin-hartree relationship: 3.166 811 563 4564 × 10^-6 E_h (standard uncertainty 0.000 000 000 0035 × 10^-6; for a calculator: 3.1668115634564e-6)",
+       "html": "kelvin-hartree relationship: 3.166 811 563 4564 × 10^-6 E_h (standard uncertainty 0.000 000 000 0035 × 10^-6; for a calculator: 3.1668115634564e-6)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kelvin-hertz relationship: 2.083 661 912... × 10^10 Hz (exact; for a calculator: 2.083661912e10)",
+       "html": "kelvin-hertz relationship: 2.083 661 912... × 10^10 Hz (exact; for a calculator: 2.083661912e10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kelvin-inverse meter relationship: 69.503 480 04... m^-1 (exact; for a calculator: 69.50348004)",
+       "html": "kelvin-inverse meter relationship: 69.503 480 04... m^-1 (exact; for a calculator: 69.50348004)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kelvin-joule relationship: 1.380 649 × 10^-23 J (exact; for a calculator: 1.380649e-23)",
+       "html": "kelvin-joule relationship: 1.380 649 × 10^-23 J (exact; for a calculator: 1.380649e-23)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Converting energy units: kelvin-kilogram relationship to kilogram-kelvin relationship",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Converting energy units, from the 2022 CODATA list.",
+       "html": "Converting energy units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kelvin-kilogram relationship: 1.536 179 187... × 10^-40 kg (exact; for a calculator: 1.536179187e-40)",
+       "html": "kelvin-kilogram relationship: 1.536 179 187... × 10^-40 kg (exact; for a calculator: 1.536179187e-40)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kilogram-atomic mass unit relationship: 6.022 140 7537 × 10^26 u (standard uncertainty 0.000 000 0019 × 10^26; for a calculator: 6.0221407537e26)",
+       "html": "kilogram-atomic mass unit relationship: 6.022 140 7537 × 10^26 u (standard uncertainty 0.000 000 0019 × 10^26; for a calculator: 6.0221407537e26)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kilogram-electron volt relationship: 5.609 588 603... × 10^35 eV (exact; for a calculator: 5.609588603e35)",
+       "html": "kilogram-electron volt relationship: 5.609 588 603... × 10^35 eV (exact; for a calculator: 5.609588603e35)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kilogram-hartree relationship: 2.061 485 788 7415 × 10^34 E_h (standard uncertainty 0.000 000 000 0022 × 10^34; for a calculator: 2.0614857887415e34)",
+       "html": "kilogram-hartree relationship: 2.061 485 788 7415 × 10^34 E_h (standard uncertainty 0.000 000 000 0022 × 10^34; for a calculator: 2.0614857887415e34)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kilogram-hertz relationship: 1.356 392 489... × 10^50 Hz (exact; for a calculator: 1.356392489e50)",
+       "html": "kilogram-hertz relationship: 1.356 392 489... × 10^50 Hz (exact; for a calculator: 1.356392489e50)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kilogram-inverse meter relationship: 4.524 438 335... × 10^41 m^-1 (exact; for a calculator: 4.524438335e41)",
+       "html": "kilogram-inverse meter relationship: 4.524 438 335... × 10^41 m^-1 (exact; for a calculator: 4.524438335e41)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kilogram-joule relationship: 8.987 551 787... × 10^16 J (exact; for a calculator: 8.987551787e16)",
+       "html": "kilogram-joule relationship: 8.987 551 787... × 10^16 J (exact; for a calculator: 8.987551787e16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "kilogram-kelvin relationship: 6.509 657 260... × 10^39 K (exact; for a calculator: 6.509657260e39)",
+       "html": "kilogram-kelvin relationship: 6.509 657 260... × 10^39 K (exact; for a calculator: 6.509657260e39)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "atomic-units",
+   "title": "Atomic units",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "Atomic units: atomic unit of 1st hyperpolarizability to atomic unit of electric quadrupole mom.",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Atomic units, from the 2022 CODATA list.",
+       "html": "Atomic units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of 1st hyperpolarizability: 3.206 361 2996 × 10^-53 C^3 m^3 J^-2 (standard uncertainty 0.000 000 0015 × 10^-53; for a calculator: 3.2063612996e-53)",
+       "html": "atomic unit of 1st hyperpolarizability: 3.206 361 2996 × 10^-53 C^3 m^3 J^-2 (standard uncertainty 0.000 000 0015 × 10^-53; for a calculator: 3.2063612996e-53)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of 2nd hyperpolarizability: 6.235 379 9735 × 10^-65 C^4 m^4 J^-3 (standard uncertainty 0.000 000 0039 × 10^-65; for a calculator: 6.2353799735e-65)",
+       "html": "atomic unit of 2nd hyperpolarizability: 6.235 379 9735 × 10^-65 C^4 m^4 J^-3 (standard uncertainty 0.000 000 0039 × 10^-65; for a calculator: 6.2353799735e-65)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of action: 1.054 571 817... × 10^-34 J s (exact; for a calculator: 1.054571817e-34)",
+       "html": "atomic unit of action: 1.054 571 817... × 10^-34 J s (exact; for a calculator: 1.054571817e-34)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of charge: 1.602 176 634 × 10^-19 C (exact; for a calculator: 1.602176634e-19)",
+       "html": "atomic unit of charge: 1.602 176 634 × 10^-19 C (exact; for a calculator: 1.602176634e-19)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of charge density: 1.081 202 386 77 × 10^12 C m^-3 (standard uncertainty 0.000 000 000 51 × 10^12; for a calculator: 1.08120238677e12)",
+       "html": "atomic unit of charge density: 1.081 202 386 77 × 10^12 C m^-3 (standard uncertainty 0.000 000 000 51 × 10^12; for a calculator: 1.08120238677e12)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of current: 6.623 618 237 5082 × 10^-3 A (standard uncertainty 0.000 000 000 0072 × 10^-3; for a calculator: 6.6236182375082e-3)",
+       "html": "atomic unit of current: 6.623 618 237 5082 × 10^-3 A (standard uncertainty 0.000 000 000 0072 × 10^-3; for a calculator: 6.6236182375082e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of electric dipole moment: 8.478 353 6198 × 10^-30 C m (standard uncertainty 0.000 000 0013 × 10^-30; for a calculator: 8.4783536198e-30)",
+       "html": "atomic unit of electric dipole moment: 8.478 353 6198 × 10^-30 C m (standard uncertainty 0.000 000 0013 × 10^-30; for a calculator: 8.4783536198e-30)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of electric field: 5.142 206 751 12 × 10^11 V m^-1 (standard uncertainty 0.000 000 000 80 × 10^11; for a calculator: 5.14220675112e11)",
+       "html": "atomic unit of electric field: 5.142 206 751 12 × 10^11 V m^-1 (standard uncertainty 0.000 000 000 80 × 10^11; for a calculator: 5.14220675112e11)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of electric field gradient: 9.717 362 4424 × 10^21 V m^-2 (standard uncertainty 0.000 000 0030 × 10^21; for a calculator: 9.7173624424e21)",
+       "html": "atomic unit of electric field gradient: 9.717 362 4424 × 10^21 V m^-2 (standard uncertainty 0.000 000 0030 × 10^21; for a calculator: 9.7173624424e21)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of electric polarizability: 1.648 777 272 12 × 10^-41 C^2 m^2 J^-1 (standard uncertainty 0.000 000 000 51 × 10^-41; for a calculator: 1.64877727212e-41)",
+       "html": "atomic unit of electric polarizability: 1.648 777 272 12 × 10^-41 C^2 m^2 J^-1 (standard uncertainty 0.000 000 000 51 × 10^-41; for a calculator: 1.64877727212e-41)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of electric potential: 27.211 386 245 981 V (standard uncertainty 0.000 000 000 030; for a calculator: 27.211386245981)",
+       "html": "atomic unit of electric potential: 27.211 386 245 981 V (standard uncertainty 0.000 000 000 030; for a calculator: 27.211386245981)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of electric quadrupole moment: 4.486 551 5185 × 10^-40 C m^2 (standard uncertainty 0.000 000 0014 × 10^-40; for a calculator: 4.4865515185e-40)",
+       "html": "atomic unit of electric quadrupole moment: 4.486 551 5185 × 10^-40 C m^2 (standard uncertainty 0.000 000 0014 × 10^-40; for a calculator: 4.4865515185e-40)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Atomic units: atomic unit of energy to atomic unit of velocity",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Atomic units, from the 2022 CODATA list.",
+       "html": "Atomic units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of energy: 4.359 744 722 2060 × 10^-18 J (standard uncertainty 0.000 000 000 0048 × 10^-18; for a calculator: 4.3597447222060e-18)",
+       "html": "atomic unit of energy: 4.359 744 722 2060 × 10^-18 J (standard uncertainty 0.000 000 000 0048 × 10^-18; for a calculator: 4.3597447222060e-18)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of force: 8.238 723 5038 × 10^-8 N (standard uncertainty 0.000 000 0013 × 10^-8; for a calculator: 8.2387235038e-8)",
+       "html": "atomic unit of force: 8.238 723 5038 × 10^-8 N (standard uncertainty 0.000 000 0013 × 10^-8; for a calculator: 8.2387235038e-8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of length: 5.291 772 105 44 × 10^-11 m (standard uncertainty 0.000 000 000 82 × 10^-11; for a calculator: 5.29177210544e-11)",
+       "html": "atomic unit of length: 5.291 772 105 44 × 10^-11 m (standard uncertainty 0.000 000 000 82 × 10^-11; for a calculator: 5.29177210544e-11)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of magnetic dipole moment: 1.854 802 013 15 × 10^-23 J T^-1 (standard uncertainty 0.000 000 000 58 × 10^-23; for a calculator: 1.85480201315e-23)",
+       "html": "atomic unit of magnetic dipole moment: 1.854 802 013 15 × 10^-23 J T^-1 (standard uncertainty 0.000 000 000 58 × 10^-23; for a calculator: 1.85480201315e-23)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of magnetic flux density: 2.350 517 570 77 × 10^5 T (standard uncertainty 0.000 000 000 73 × 10^5; for a calculator: 2.35051757077e5)",
+       "html": "atomic unit of magnetic flux density: 2.350 517 570 77 × 10^5 T (standard uncertainty 0.000 000 000 73 × 10^5; for a calculator: 2.35051757077e5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of magnetizability: 7.891 036 5794 × 10^-29 J T^-2 (standard uncertainty 0.000 000 0049 × 10^-29; for a calculator: 7.8910365794e-29)",
+       "html": "atomic unit of magnetizability: 7.891 036 5794 × 10^-29 J T^-2 (standard uncertainty 0.000 000 0049 × 10^-29; for a calculator: 7.8910365794e-29)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of mass: 9.109 383 7139 × 10^-31 kg (standard uncertainty 0.000 000 0028 × 10^-31; for a calculator: 9.1093837139e-31)",
+       "html": "atomic unit of mass: 9.109 383 7139 × 10^-31 kg (standard uncertainty 0.000 000 0028 × 10^-31; for a calculator: 9.1093837139e-31)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of momentum: 1.992 851 915 45 × 10^-24 kg m s^-1 (standard uncertainty 0.000 000 000 31 × 10^-24; for a calculator: 1.99285191545e-24)",
+       "html": "atomic unit of momentum: 1.992 851 915 45 × 10^-24 kg m s^-1 (standard uncertainty 0.000 000 000 31 × 10^-24; for a calculator: 1.99285191545e-24)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of permittivity: 1.112 650 056 20 × 10^-10 F m^-1 (standard uncertainty 0.000 000 000 17 × 10^-10; for a calculator: 1.11265005620e-10)",
+       "html": "atomic unit of permittivity: 1.112 650 056 20 × 10^-10 F m^-1 (standard uncertainty 0.000 000 000 17 × 10^-10; for a calculator: 1.11265005620e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of time: 2.418 884 326 5864 × 10^-17 s (standard uncertainty 0.000 000 000 0026 × 10^-17; for a calculator: 2.4188843265864e-17)",
+       "html": "atomic unit of time: 2.418 884 326 5864 × 10^-17 s (standard uncertainty 0.000 000 000 0026 × 10^-17; for a calculator: 2.4188843265864e-17)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic unit of velocity: 2.187 691 262 16 × 10^6 m s^-1 (standard uncertainty 0.000 000 000 34 × 10^6; for a calculator: 2.18769126216e6)",
+       "html": "atomic unit of velocity: 2.187 691 262 16 × 10^6 m s^-1 (standard uncertainty 0.000 000 000 34 × 10^6; for a calculator: 2.18769126216e6)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "natural-and-planck-units",
+   "title": "Natural and Planck units",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "Natural and Planck units: natural unit of action to Planck length",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Natural and Planck units, from the 2022 CODATA list.",
+       "html": "Natural and Planck units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of action: 1.054 571 817... × 10^-34 J s (exact; for a calculator: 1.054571817e-34)",
+       "html": "natural unit of action: 1.054 571 817... × 10^-34 J s (exact; for a calculator: 1.054571817e-34)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of action in eV s: 6.582 119 569... × 10^-16 eV s (exact; for a calculator: 6.582119569e-16)",
+       "html": "natural unit of action in eV s: 6.582 119 569... × 10^-16 eV s (exact; for a calculator: 6.582119569e-16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of energy: 8.187 105 7880 × 10^-14 J (standard uncertainty 0.000 000 0026 × 10^-14; for a calculator: 8.1871057880e-14)",
+       "html": "natural unit of energy: 8.187 105 7880 × 10^-14 J (standard uncertainty 0.000 000 0026 × 10^-14; for a calculator: 8.1871057880e-14)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of energy in MeV: 0.510 998 950 69 MeV (standard uncertainty 0.000 000 000 16; for a calculator: 0.51099895069)",
+       "html": "natural unit of energy in MeV: 0.510 998 950 69 MeV (standard uncertainty 0.000 000 000 16; for a calculator: 0.51099895069)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of length: 3.861 592 6744 × 10^-13 m (standard uncertainty 0.000 000 0012 × 10^-13; for a calculator: 3.8615926744e-13)",
+       "html": "natural unit of length: 3.861 592 6744 × 10^-13 m (standard uncertainty 0.000 000 0012 × 10^-13; for a calculator: 3.8615926744e-13)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of mass: 9.109 383 7139 × 10^-31 kg (standard uncertainty 0.000 000 0028 × 10^-31; for a calculator: 9.1093837139e-31)",
+       "html": "natural unit of mass: 9.109 383 7139 × 10^-31 kg (standard uncertainty 0.000 000 0028 × 10^-31; for a calculator: 9.1093837139e-31)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of momentum: 2.730 924 534 46 × 10^-22 kg m s^-1 (standard uncertainty 0.000 000 000 85 × 10^-22; for a calculator: 2.73092453446e-22)",
+       "html": "natural unit of momentum: 2.730 924 534 46 × 10^-22 kg m s^-1 (standard uncertainty 0.000 000 000 85 × 10^-22; for a calculator: 2.73092453446e-22)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of momentum in MeV/c: 0.510 998 950 69 MeV/c (standard uncertainty 0.000 000 000 16; for a calculator: 0.51099895069)",
+       "html": "natural unit of momentum in MeV/c: 0.510 998 950 69 MeV/c (standard uncertainty 0.000 000 000 16; for a calculator: 0.51099895069)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of time: 1.288 088 666 44 × 10^-21 s (standard uncertainty 0.000 000 000 40 × 10^-21; for a calculator: 1.28808866644e-21)",
+       "html": "natural unit of time: 1.288 088 666 44 × 10^-21 s (standard uncertainty 0.000 000 000 40 × 10^-21; for a calculator: 1.28808866644e-21)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "natural unit of velocity: 299 792 458 m s^-1 (exact; for a calculator: 299792458)",
+       "html": "natural unit of velocity: 299 792 458 m s^-1 (exact; for a calculator: 299792458)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Planck constant in eV/Hz: 4.135 667 696... × 10^-15 eV Hz^-1 (exact; for a calculator: 4.135667696e-15)",
+       "html": "Planck constant in eV/Hz: 4.135 667 696... × 10^-15 eV Hz^-1 (exact; for a calculator: 4.135667696e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Planck length: 1.616 255 × 10^-35 m (standard uncertainty 0.000 018 × 10^-35; for a calculator: 1.616255e-35)",
+       "html": "Planck length: 1.616 255 × 10^-35 m (standard uncertainty 0.000 018 × 10^-35; for a calculator: 1.616255e-35)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Natural and Planck units: Planck mass to Planck time",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Natural and Planck units, from the 2022 CODATA list.",
+       "html": "Natural and Planck units, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Planck mass: 2.176 434 × 10^-8 kg (standard uncertainty 0.000 024 × 10^-8; for a calculator: 2.176434e-8)",
+       "html": "Planck mass: 2.176 434 × 10^-8 kg (standard uncertainty 0.000 024 × 10^-8; for a calculator: 2.176434e-8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Planck mass energy equivalent in GeV: 1.220 890 × 10^19 GeV (standard uncertainty 0.000 014 × 10^19; for a calculator: 1.220890e19)",
+       "html": "Planck mass energy equivalent in GeV: 1.220 890 × 10^19 GeV (standard uncertainty 0.000 014 × 10^19; for a calculator: 1.220890e19)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Planck temperature: 1.416 784 × 10^32 K (standard uncertainty 0.000 016 × 10^32; for a calculator: 1.416784e32)",
+       "html": "Planck temperature: 1.416 784 × 10^32 K (standard uncertainty 0.000 016 × 10^32; for a calculator: 1.416784e32)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Planck time: 5.391 247 × 10^-44 s (standard uncertainty 0.000 060 × 10^-44; for a calculator: 5.391247e-44)",
+       "html": "Planck time: 5.391 247 × 10^-44 s (standard uncertainty 0.000 060 × 10^-44; for a calculator: 5.391247e-44)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "the-electron",
+   "title": "The electron",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "The electron: classical electron radius to electron mag. mom. to Bohr magneton ratio",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The electron, from the 2022 CODATA list.",
+       "html": "The electron, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "classical electron radius: 2.817 940 3205 × 10^-15 m (standard uncertainty 0.000 000 0013 × 10^-15; for a calculator: 2.8179403205e-15)",
+       "html": "classical electron radius: 2.817 940 3205 × 10^-15 m (standard uncertainty 0.000 000 0013 × 10^-15; for a calculator: 2.8179403205e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Compton wavelength: 2.426 310 235 38 × 10^-12 m (standard uncertainty 0.000 000 000 76 × 10^-12; for a calculator: 2.42631023538e-12)",
+       "html": "Compton wavelength: 2.426 310 235 38 × 10^-12 m (standard uncertainty 0.000 000 000 76 × 10^-12; for a calculator: 2.42631023538e-12)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron charge to mass quotient: -1.758 820 008 38 × 10^11 C kg^-1 (standard uncertainty 0.000 000 000 55 × 10^11; for a calculator: -1.75882000838e11)",
+       "html": "electron charge to mass quotient: -1.758 820 008 38 × 10^11 C kg^-1 (standard uncertainty 0.000 000 000 55 × 10^11; for a calculator: -1.75882000838e11)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-deuteron magnetic moment ratio: -2143.923 4921 (standard uncertainty 0.000 0056; for a calculator: -2143.9234921)",
+       "html": "electron-deuteron magnetic moment ratio: -2143.923 4921 (standard uncertainty 0.000 0056; for a calculator: -2143.9234921)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-deuteron mass ratio: 2.724 437 107 629 × 10^-4 (standard uncertainty 0.000 000 000 047 × 10^-4; for a calculator: 2.724437107629e-4)",
+       "html": "electron-deuteron mass ratio: 2.724 437 107 629 × 10^-4 (standard uncertainty 0.000 000 000 047 × 10^-4; for a calculator: 2.724437107629e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron g factor: -2.002 319 304 360 92 (standard uncertainty 0.000 000 000 000 36; for a calculator: -2.00231930436092)",
+       "html": "electron g factor: -2.002 319 304 360 92 (standard uncertainty 0.000 000 000 000 36; for a calculator: -2.00231930436092)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron gyromagnetic ratio: 1.760 859 627 84 × 10^11 s^-1 T^-1 (standard uncertainty 0.000 000 000 55 × 10^11; for a calculator: 1.76085962784e11)",
+       "html": "electron gyromagnetic ratio: 1.760 859 627 84 × 10^11 s^-1 T^-1 (standard uncertainty 0.000 000 000 55 × 10^11; for a calculator: 1.76085962784e11)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron gyromagnetic ratio in MHz/T: 28 024.951 3861 MHz T^-1 (standard uncertainty 0.000 0087; for a calculator: 28024.9513861)",
+       "html": "electron gyromagnetic ratio in MHz/T: 28 024.951 3861 MHz T^-1 (standard uncertainty 0.000 0087; for a calculator: 28024.9513861)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-helion mass ratio: 1.819 543 074 649 × 10^-4 (standard uncertainty 0.000 000 000 053 × 10^-4; for a calculator: 1.819543074649e-4)",
+       "html": "electron-helion mass ratio: 1.819 543 074 649 × 10^-4 (standard uncertainty 0.000 000 000 053 × 10^-4; for a calculator: 1.819543074649e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron magnetic moment: -9.284 764 6917 × 10^-24 J T^-1 (standard uncertainty 0.000 000 0029 × 10^-24; for a calculator: -9.2847646917e-24)",
+       "html": "electron magnetic moment: -9.284 764 6917 × 10^-24 J T^-1 (standard uncertainty 0.000 000 0029 × 10^-24; for a calculator: -9.2847646917e-24)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron magnetic moment anomaly: 1.159 652 180 46 × 10^-3 (standard uncertainty 0.000 000 000 18 × 10^-3; for a calculator: 1.15965218046e-3)",
+       "html": "electron magnetic moment anomaly: 1.159 652 180 46 × 10^-3 (standard uncertainty 0.000 000 000 18 × 10^-3; for a calculator: 1.15965218046e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron magnetic moment to Bohr magneton ratio: -1.001 159 652 180 46 (standard uncertainty 0.000 000 000 000 18; for a calculator: -1.00115965218046)",
+       "html": "electron magnetic moment to Bohr magneton ratio: -1.001 159 652 180 46 (standard uncertainty 0.000 000 000 000 18; for a calculator: -1.00115965218046)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "The electron: electron mag. mom. to nuclear magneton ratio to electron relative atomic mass",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The electron, from the 2022 CODATA list.",
+       "html": "The electron, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron magnetic moment to nuclear magneton ratio: -1838.281 971 877 (standard uncertainty 0.000 000 032; for a calculator: -1838.281971877)",
+       "html": "electron magnetic moment to nuclear magneton ratio: -1838.281 971 877 (standard uncertainty 0.000 000 032; for a calculator: -1838.281971877)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron mass energy equivalent: 8.187 105 7880 × 10^-14 J (standard uncertainty 0.000 000 0026 × 10^-14; for a calculator: 8.1871057880e-14)",
+       "html": "electron mass energy equivalent: 8.187 105 7880 × 10^-14 J (standard uncertainty 0.000 000 0026 × 10^-14; for a calculator: 8.1871057880e-14)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron mass energy equivalent in MeV: 0.510 998 950 69 MeV (standard uncertainty 0.000 000 000 16; for a calculator: 0.51099895069)",
+       "html": "electron mass energy equivalent in MeV: 0.510 998 950 69 MeV (standard uncertainty 0.000 000 000 16; for a calculator: 0.51099895069)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron mass in u: 5.485 799 090 441 × 10^-4 u (standard uncertainty 0.000 000 000 097 × 10^-4; for a calculator: 5.485799090441e-4)",
+       "html": "electron mass in u: 5.485 799 090 441 × 10^-4 u (standard uncertainty 0.000 000 000 097 × 10^-4; for a calculator: 5.485799090441e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron molar mass: 5.485 799 0962 × 10^-7 kg mol^-1 (standard uncertainty 0.000 000 0017 × 10^-7; for a calculator: 5.4857990962e-7)",
+       "html": "electron molar mass: 5.485 799 0962 × 10^-7 kg mol^-1 (standard uncertainty 0.000 000 0017 × 10^-7; for a calculator: 5.4857990962e-7)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-muon magnetic moment ratio: 206.766 9881 (standard uncertainty 0.000 0046; for a calculator: 206.7669881)",
+       "html": "electron-muon magnetic moment ratio: 206.766 9881 (standard uncertainty 0.000 0046; for a calculator: 206.7669881)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-muon mass ratio: 4.836 331 70 × 10^-3 (standard uncertainty 0.000 000 11 × 10^-3; for a calculator: 4.83633170e-3)",
+       "html": "electron-muon mass ratio: 4.836 331 70 × 10^-3 (standard uncertainty 0.000 000 11 × 10^-3; for a calculator: 4.83633170e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-neutron magnetic moment ratio: 960.920 48 (standard uncertainty 0.000 23; for a calculator: 960.92048)",
+       "html": "electron-neutron magnetic moment ratio: 960.920 48 (standard uncertainty 0.000 23; for a calculator: 960.92048)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-neutron mass ratio: 5.438 673 4416 × 10^-4 (standard uncertainty 0.000 000 0022 × 10^-4; for a calculator: 5.4386734416e-4)",
+       "html": "electron-neutron mass ratio: 5.438 673 4416 × 10^-4 (standard uncertainty 0.000 000 0022 × 10^-4; for a calculator: 5.4386734416e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-proton magnetic moment ratio: -658.210 687 89 (standard uncertainty 0.000 000 19; for a calculator: -658.21068789)",
+       "html": "electron-proton magnetic moment ratio: -658.210 687 89 (standard uncertainty 0.000 000 19; for a calculator: -658.21068789)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-proton mass ratio: 5.446 170 214 889 × 10^-4 (standard uncertainty 0.000 000 000 094 × 10^-4; for a calculator: 5.446170214889e-4)",
+       "html": "electron-proton mass ratio: 5.446 170 214 889 × 10^-4 (standard uncertainty 0.000 000 000 094 × 10^-4; for a calculator: 5.446170214889e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron relative atomic mass: 5.485 799 090 441 × 10^-4 (standard uncertainty 0.000 000 000 097 × 10^-4; for a calculator: 5.485799090441e-4)",
+       "html": "electron relative atomic mass: 5.485 799 090 441 × 10^-4 (standard uncertainty 0.000 000 000 097 × 10^-4; for a calculator: 5.485799090441e-4)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "The electron: electron-tau mass ratio to Thomson cross section",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The electron, from the 2022 CODATA list.",
+       "html": "The electron, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-tau mass ratio: 2.875 85 × 10^-4 (standard uncertainty 0.000 19 × 10^-4; for a calculator: 2.87585e-4)",
+       "html": "electron-tau mass ratio: 2.875 85 × 10^-4 (standard uncertainty 0.000 19 × 10^-4; for a calculator: 2.87585e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron to alpha particle mass ratio: 1.370 933 554 733 × 10^-4 (standard uncertainty 0.000 000 000 032 × 10^-4; for a calculator: 1.370933554733e-4)",
+       "html": "electron to alpha particle mass ratio: 1.370 933 554 733 × 10^-4 (standard uncertainty 0.000 000 000 032 × 10^-4; for a calculator: 1.370933554733e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron to shielded helion magnetic moment ratio: 864.058 239 86 (standard uncertainty 0.000 000 70; for a calculator: 864.05823986)",
+       "html": "electron to shielded helion magnetic moment ratio: 864.058 239 86 (standard uncertainty 0.000 000 70; for a calculator: 864.05823986)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron to shielded proton magnetic moment ratio: -658.227 5856 (standard uncertainty 0.000 0027; for a calculator: -658.2275856)",
+       "html": "electron to shielded proton magnetic moment ratio: -658.227 5856 (standard uncertainty 0.000 0027; for a calculator: -658.2275856)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "electron-triton mass ratio: 1.819 200 062 327 × 10^-4 (standard uncertainty 0.000 000 000 068 × 10^-4; for a calculator: 1.819200062327e-4)",
+       "html": "electron-triton mass ratio: 1.819 200 062 327 × 10^-4 (standard uncertainty 0.000 000 000 068 × 10^-4; for a calculator: 1.819200062327e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "reduced Compton wavelength: 3.861 592 6744 × 10^-13 m (standard uncertainty 0.000 000 0012 × 10^-13; for a calculator: 3.8615926744e-13)",
+       "html": "reduced Compton wavelength: 3.861 592 6744 × 10^-13 m (standard uncertainty 0.000 000 0012 × 10^-13; for a calculator: 3.8615926744e-13)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Thomson cross section: 6.652 458 7051 × 10^-29 m^2 (standard uncertainty 0.000 000 0062 × 10^-29; for a calculator: 6.6524587051e-29)",
+       "html": "Thomson cross section: 6.652 458 7051 × 10^-29 m^2 (standard uncertainty 0.000 000 0062 × 10^-29; for a calculator: 6.6524587051e-29)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "the-proton",
+   "title": "The proton",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "The proton: proton charge to mass quotient to proton mass energy equivalent in MeV",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The proton, from the 2022 CODATA list.",
+       "html": "The proton, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton charge to mass quotient: 9.578 833 1430 × 10^7 C kg^-1 (standard uncertainty 0.000 000 0030 × 10^7; for a calculator: 9.5788331430e7)",
+       "html": "proton charge to mass quotient: 9.578 833 1430 × 10^7 C kg^-1 (standard uncertainty 0.000 000 0030 × 10^7; for a calculator: 9.5788331430e7)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton Compton wavelength: 1.321 409 853 60 × 10^-15 m (standard uncertainty 0.000 000 000 41 × 10^-15; for a calculator: 1.32140985360e-15)",
+       "html": "proton Compton wavelength: 1.321 409 853 60 × 10^-15 m (standard uncertainty 0.000 000 000 41 × 10^-15; for a calculator: 1.32140985360e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton-electron mass ratio: 1836.152 673 426 (standard uncertainty 0.000 000 032; for a calculator: 1836.152673426)",
+       "html": "proton-electron mass ratio: 1836.152 673 426 (standard uncertainty 0.000 000 032; for a calculator: 1836.152673426)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton g factor: 5.585 694 6893 (standard uncertainty 0.000 000 0016; for a calculator: 5.5856946893)",
+       "html": "proton g factor: 5.585 694 6893 (standard uncertainty 0.000 000 0016; for a calculator: 5.5856946893)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton gyromagnetic ratio: 2.675 221 8708 × 10^8 s^-1 T^-1 (standard uncertainty 0.000 000 0011 × 10^8; for a calculator: 2.6752218708e8)",
+       "html": "proton gyromagnetic ratio: 2.675 221 8708 × 10^8 s^-1 T^-1 (standard uncertainty 0.000 000 0011 × 10^8; for a calculator: 2.6752218708e8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton gyromagnetic ratio in MHz/T: 42.577 478 461 MHz T^-1 (standard uncertainty 0.000 000 018; for a calculator: 42.577478461)",
+       "html": "proton gyromagnetic ratio in MHz/T: 42.577 478 461 MHz T^-1 (standard uncertainty 0.000 000 018; for a calculator: 42.577478461)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton magnetic moment: 1.410 606 795 45 × 10^-26 J T^-1 (standard uncertainty 0.000 000 000 60 × 10^-26; for a calculator: 1.41060679545e-26)",
+       "html": "proton magnetic moment: 1.410 606 795 45 × 10^-26 J T^-1 (standard uncertainty 0.000 000 000 60 × 10^-26; for a calculator: 1.41060679545e-26)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton magnetic moment to Bohr magneton ratio: 1.521 032 202 30 × 10^-3 (standard uncertainty 0.000 000 000 45 × 10^-3; for a calculator: 1.52103220230e-3)",
+       "html": "proton magnetic moment to Bohr magneton ratio: 1.521 032 202 30 × 10^-3 (standard uncertainty 0.000 000 000 45 × 10^-3; for a calculator: 1.52103220230e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton magnetic moment to nuclear magneton ratio: 2.792 847 344 63 (standard uncertainty 0.000 000 000 82; for a calculator: 2.79284734463)",
+       "html": "proton magnetic moment to nuclear magneton ratio: 2.792 847 344 63 (standard uncertainty 0.000 000 000 82; for a calculator: 2.79284734463)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton magnetic shielding correction: 2.567 15 × 10^-5 (standard uncertainty 0.000 41 × 10^-5; for a calculator: 2.56715e-5)",
+       "html": "proton magnetic shielding correction: 2.567 15 × 10^-5 (standard uncertainty 0.000 41 × 10^-5; for a calculator: 2.56715e-5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton mass energy equivalent: 1.503 277 618 02 × 10^-10 J (standard uncertainty 0.000 000 000 47 × 10^-10; for a calculator: 1.50327761802e-10)",
+       "html": "proton mass energy equivalent: 1.503 277 618 02 × 10^-10 J (standard uncertainty 0.000 000 000 47 × 10^-10; for a calculator: 1.50327761802e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton mass energy equivalent in MeV: 938.272 089 43 MeV (standard uncertainty 0.000 000 29; for a calculator: 938.27208943)",
+       "html": "proton mass energy equivalent in MeV: 938.272 089 43 MeV (standard uncertainty 0.000 000 29; for a calculator: 938.27208943)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "The proton: proton mass in u to shielded proton mag. mom.",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The proton, from the 2022 CODATA list.",
+       "html": "The proton, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton mass in u: 1.007 276 466 5789 u (standard uncertainty 0.000 000 000 0083; for a calculator: 1.0072764665789)",
+       "html": "proton mass in u: 1.007 276 466 5789 u (standard uncertainty 0.000 000 000 0083; for a calculator: 1.0072764665789)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton molar mass: 1.007 276 467 64 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 31 × 10^-3; for a calculator: 1.00727646764e-3)",
+       "html": "proton molar mass: 1.007 276 467 64 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 31 × 10^-3; for a calculator: 1.00727646764e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton-muon mass ratio: 8.880 243 38 (standard uncertainty 0.000 000 20; for a calculator: 8.88024338)",
+       "html": "proton-muon mass ratio: 8.880 243 38 (standard uncertainty 0.000 000 20; for a calculator: 8.88024338)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton-neutron magnetic moment ratio: -1.459 898 02 (standard uncertainty 0.000 000 34; for a calculator: -1.45989802)",
+       "html": "proton-neutron magnetic moment ratio: -1.459 898 02 (standard uncertainty 0.000 000 34; for a calculator: -1.45989802)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton-neutron mass ratio: 0.998 623 477 97 (standard uncertainty 0.000 000 000 40; for a calculator: 0.99862347797)",
+       "html": "proton-neutron mass ratio: 0.998 623 477 97 (standard uncertainty 0.000 000 000 40; for a calculator: 0.99862347797)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton relative atomic mass: 1.007 276 466 5789 (standard uncertainty 0.000 000 000 0083; for a calculator: 1.0072764665789)",
+       "html": "proton relative atomic mass: 1.007 276 466 5789 (standard uncertainty 0.000 000 000 0083; for a calculator: 1.0072764665789)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton root mean square charge radius: 8.4075 × 10^-16 m (standard uncertainty 0.0064 × 10^-16; for a calculator: 8.4075e-16)",
+       "html": "proton root mean square charge radius: 8.4075 × 10^-16 m (standard uncertainty 0.0064 × 10^-16; for a calculator: 8.4075e-16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "proton-tau mass ratio: 0.528 051 (standard uncertainty 0.000 036; for a calculator: 0.528051)",
+       "html": "proton-tau mass ratio: 0.528 051 (standard uncertainty 0.000 036; for a calculator: 0.528051)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "reduced proton Compton wavelength: 2.103 089 100 51 × 10^-16 m (standard uncertainty 0.000 000 000 66 × 10^-16; for a calculator: 2.10308910051e-16)",
+       "html": "reduced proton Compton wavelength: 2.103 089 100 51 × 10^-16 m (standard uncertainty 0.000 000 000 66 × 10^-16; for a calculator: 2.10308910051e-16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded proton gyromagnetic ratio: 2.675 153 194 × 10^8 s^-1 T^-1 (standard uncertainty 0.000 000 011 × 10^8; for a calculator: 2.675153194e8)",
+       "html": "shielded proton gyromagnetic ratio: 2.675 153 194 × 10^8 s^-1 T^-1 (standard uncertainty 0.000 000 011 × 10^8; for a calculator: 2.675153194e8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded proton gyromagnetic ratio in MHz/T: 42.576 385 43 MHz T^-1 (standard uncertainty 0.000 000 17; for a calculator: 42.57638543)",
+       "html": "shielded proton gyromagnetic ratio in MHz/T: 42.576 385 43 MHz T^-1 (standard uncertainty 0.000 000 17; for a calculator: 42.57638543)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded proton magnetic moment: 1.410 570 5830 × 10^-26 J T^-1 (standard uncertainty 0.000 000 0058 × 10^-26; for a calculator: 1.4105705830e-26)",
+       "html": "shielded proton magnetic moment: 1.410 570 5830 × 10^-26 J T^-1 (standard uncertainty 0.000 000 0058 × 10^-26; for a calculator: 1.4105705830e-26)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "The proton: shielded proton mag. mom. to Bohr magneton ratio to shielded proton mag. mom. to nuclear magneton ratio",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The proton, from the 2022 CODATA list.",
+       "html": "The proton, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded proton magnetic moment to Bohr magneton ratio: 1.520 993 1551 × 10^-3 (standard uncertainty 0.000 000 0062 × 10^-3; for a calculator: 1.5209931551e-3)",
+       "html": "shielded proton magnetic moment to Bohr magneton ratio: 1.520 993 1551 × 10^-3 (standard uncertainty 0.000 000 0062 × 10^-3; for a calculator: 1.5209931551e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded proton magnetic moment to nuclear magneton ratio: 2.792 775 648 (standard uncertainty 0.000 000 011; for a calculator: 2.792775648)",
+       "html": "shielded proton magnetic moment to nuclear magneton ratio: 2.792 775 648 (standard uncertainty 0.000 000 011; for a calculator: 2.792775648)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "the-neutron",
+   "title": "The neutron",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "The neutron: neutron Compton wavelength to neutron mass in u",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The neutron, from the 2022 CODATA list.",
+       "html": "The neutron, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron Compton wavelength: 1.319 590 903 82 × 10^-15 m (standard uncertainty 0.000 000 000 67 × 10^-15; for a calculator: 1.31959090382e-15)",
+       "html": "neutron Compton wavelength: 1.319 590 903 82 × 10^-15 m (standard uncertainty 0.000 000 000 67 × 10^-15; for a calculator: 1.31959090382e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-electron magnetic moment ratio: 1.040 668 84 × 10^-3 (standard uncertainty 0.000 000 24 × 10^-3; for a calculator: 1.04066884e-3)",
+       "html": "neutron-electron magnetic moment ratio: 1.040 668 84 × 10^-3 (standard uncertainty 0.000 000 24 × 10^-3; for a calculator: 1.04066884e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-electron mass ratio: 1838.683 662 00 (standard uncertainty 0.000 000 74; for a calculator: 1838.68366200)",
+       "html": "neutron-electron mass ratio: 1838.683 662 00 (standard uncertainty 0.000 000 74; for a calculator: 1838.68366200)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron g factor: -3.826 085 52 (standard uncertainty 0.000 000 90; for a calculator: -3.82608552)",
+       "html": "neutron g factor: -3.826 085 52 (standard uncertainty 0.000 000 90; for a calculator: -3.82608552)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron gyromagnetic ratio: 1.832 471 74 × 10^8 s^-1 T^-1 (standard uncertainty 0.000 000 43 × 10^8; for a calculator: 1.83247174e8)",
+       "html": "neutron gyromagnetic ratio: 1.832 471 74 × 10^8 s^-1 T^-1 (standard uncertainty 0.000 000 43 × 10^8; for a calculator: 1.83247174e8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron gyromagnetic ratio in MHz/T: 29.164 6935 MHz T^-1 (standard uncertainty 0.000 0069; for a calculator: 29.1646935)",
+       "html": "neutron gyromagnetic ratio in MHz/T: 29.164 6935 MHz T^-1 (standard uncertainty 0.000 0069; for a calculator: 29.1646935)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron magnetic moment: -9.662 3653 × 10^-27 J T^-1 (standard uncertainty 0.000 0023 × 10^-27; for a calculator: -9.6623653e-27)",
+       "html": "neutron magnetic moment: -9.662 3653 × 10^-27 J T^-1 (standard uncertainty 0.000 0023 × 10^-27; for a calculator: -9.6623653e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron magnetic moment to Bohr magneton ratio: -1.041 875 65 × 10^-3 (standard uncertainty 0.000 000 25 × 10^-3; for a calculator: -1.04187565e-3)",
+       "html": "neutron magnetic moment to Bohr magneton ratio: -1.041 875 65 × 10^-3 (standard uncertainty 0.000 000 25 × 10^-3; for a calculator: -1.04187565e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron magnetic moment to nuclear magneton ratio: -1.913 042 76 (standard uncertainty 0.000 000 45; for a calculator: -1.91304276)",
+       "html": "neutron magnetic moment to nuclear magneton ratio: -1.913 042 76 (standard uncertainty 0.000 000 45; for a calculator: -1.91304276)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron mass energy equivalent: 1.505 349 765 14 × 10^-10 J (standard uncertainty 0.000 000 000 76 × 10^-10; for a calculator: 1.50534976514e-10)",
+       "html": "neutron mass energy equivalent: 1.505 349 765 14 × 10^-10 J (standard uncertainty 0.000 000 000 76 × 10^-10; for a calculator: 1.50534976514e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron mass energy equivalent in MeV: 939.565 421 94 MeV (standard uncertainty 0.000 000 48; for a calculator: 939.56542194)",
+       "html": "neutron mass energy equivalent in MeV: 939.565 421 94 MeV (standard uncertainty 0.000 000 48; for a calculator: 939.56542194)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron mass in u: 1.008 664 916 06 u (standard uncertainty 0.000 000 000 40; for a calculator: 1.00866491606)",
+       "html": "neutron mass in u: 1.008 664 916 06 u (standard uncertainty 0.000 000 000 40; for a calculator: 1.00866491606)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "The neutron: neutron molar mass to reduced neutron Compton wavelength",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The neutron, from the 2022 CODATA list.",
+       "html": "The neutron, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron molar mass: 1.008 664 917 12 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 51 × 10^-3; for a calculator: 1.00866491712e-3)",
+       "html": "neutron molar mass: 1.008 664 917 12 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 51 × 10^-3; for a calculator: 1.00866491712e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-muon mass ratio: 8.892 484 08 (standard uncertainty 0.000 000 20; for a calculator: 8.89248408)",
+       "html": "neutron-muon mass ratio: 8.892 484 08 (standard uncertainty 0.000 000 20; for a calculator: 8.89248408)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-proton magnetic moment ratio: -0.684 979 35 (standard uncertainty 0.000 000 16; for a calculator: -0.68497935)",
+       "html": "neutron-proton magnetic moment ratio: -0.684 979 35 (standard uncertainty 0.000 000 16; for a calculator: -0.68497935)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-proton mass difference: 2.305 574 61 × 10^-30 kg (standard uncertainty 0.000 000 67 × 10^-30; for a calculator: 2.30557461e-30)",
+       "html": "neutron-proton mass difference: 2.305 574 61 × 10^-30 kg (standard uncertainty 0.000 000 67 × 10^-30; for a calculator: 2.30557461e-30)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-proton mass difference energy equivalent: 2.072 147 12 × 10^-13 J (standard uncertainty 0.000 000 60 × 10^-13; for a calculator: 2.07214712e-13)",
+       "html": "neutron-proton mass difference energy equivalent: 2.072 147 12 × 10^-13 J (standard uncertainty 0.000 000 60 × 10^-13; for a calculator: 2.07214712e-13)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-proton mass difference energy equivalent in MeV: 1.293 332 51 MeV (standard uncertainty 0.000 000 38; for a calculator: 1.29333251)",
+       "html": "neutron-proton mass difference energy equivalent in MeV: 1.293 332 51 MeV (standard uncertainty 0.000 000 38; for a calculator: 1.29333251)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-proton mass difference in u: 1.388 449 48 × 10^-3 u (standard uncertainty 0.000 000 40 × 10^-3; for a calculator: 1.38844948e-3)",
+       "html": "neutron-proton mass difference in u: 1.388 449 48 × 10^-3 u (standard uncertainty 0.000 000 40 × 10^-3; for a calculator: 1.38844948e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-proton mass ratio: 1.001 378 419 46 (standard uncertainty 0.000 000 000 40; for a calculator: 1.00137841946)",
+       "html": "neutron-proton mass ratio: 1.001 378 419 46 (standard uncertainty 0.000 000 000 40; for a calculator: 1.00137841946)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron relative atomic mass: 1.008 664 916 06 (standard uncertainty 0.000 000 000 40; for a calculator: 1.00866491606)",
+       "html": "neutron relative atomic mass: 1.008 664 916 06 (standard uncertainty 0.000 000 000 40; for a calculator: 1.00866491606)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron-tau mass ratio: 0.528 779 (standard uncertainty 0.000 036; for a calculator: 0.528779)",
+       "html": "neutron-tau mass ratio: 0.528 779 (standard uncertainty 0.000 036; for a calculator: 0.528779)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "neutron to shielded proton magnetic moment ratio: -0.684 996 94 (standard uncertainty 0.000 000 16; for a calculator: -0.68499694)",
+       "html": "neutron to shielded proton magnetic moment ratio: -0.684 996 94 (standard uncertainty 0.000 000 16; for a calculator: -0.68499694)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "reduced neutron Compton wavelength: 2.100 194 1520 × 10^-16 m (standard uncertainty 0.000 000 0011 × 10^-16; for a calculator: 2.1001941520e-16)",
+       "html": "reduced neutron Compton wavelength: 2.100 194 1520 × 10^-16 m (standard uncertainty 0.000 000 0011 × 10^-16; for a calculator: 2.1001941520e-16)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "the-muon-and-the-tau",
+   "title": "The muon and the tau",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "The muon and the tau: muon Compton wavelength to muon molar mass",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The muon and the tau, from the 2022 CODATA list.",
+       "html": "The muon and the tau, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon Compton wavelength: 1.173 444 110 × 10^-14 m (standard uncertainty 0.000 000 026 × 10^-14; for a calculator: 1.173444110e-14)",
+       "html": "muon Compton wavelength: 1.173 444 110 × 10^-14 m (standard uncertainty 0.000 000 026 × 10^-14; for a calculator: 1.173444110e-14)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon-electron mass ratio: 206.768 2827 (standard uncertainty 0.000 0046; for a calculator: 206.7682827)",
+       "html": "muon-electron mass ratio: 206.768 2827 (standard uncertainty 0.000 0046; for a calculator: 206.7682827)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon g factor: -2.002 331 841 23 (standard uncertainty 0.000 000 000 82; for a calculator: -2.00233184123)",
+       "html": "muon g factor: -2.002 331 841 23 (standard uncertainty 0.000 000 000 82; for a calculator: -2.00233184123)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon magnetic moment: -4.490 448 30 × 10^-26 J T^-1 (standard uncertainty 0.000 000 10 × 10^-26; for a calculator: -4.49044830e-26)",
+       "html": "muon magnetic moment: -4.490 448 30 × 10^-26 J T^-1 (standard uncertainty 0.000 000 10 × 10^-26; for a calculator: -4.49044830e-26)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon magnetic moment anomaly: 1.165 920 62 × 10^-3 (standard uncertainty 0.000 000 41 × 10^-3; for a calculator: 1.16592062e-3)",
+       "html": "muon magnetic moment anomaly: 1.165 920 62 × 10^-3 (standard uncertainty 0.000 000 41 × 10^-3; for a calculator: 1.16592062e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon magnetic moment to Bohr magneton ratio: -4.841 970 48 × 10^-3 (standard uncertainty 0.000 000 11 × 10^-3; for a calculator: -4.84197048e-3)",
+       "html": "muon magnetic moment to Bohr magneton ratio: -4.841 970 48 × 10^-3 (standard uncertainty 0.000 000 11 × 10^-3; for a calculator: -4.84197048e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon magnetic moment to nuclear magneton ratio: -8.890 597 04 (standard uncertainty 0.000 000 20; for a calculator: -8.89059704)",
+       "html": "muon magnetic moment to nuclear magneton ratio: -8.890 597 04 (standard uncertainty 0.000 000 20; for a calculator: -8.89059704)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon mass: 1.883 531 627 × 10^-28 kg (standard uncertainty 0.000 000 042 × 10^-28; for a calculator: 1.883531627e-28)",
+       "html": "muon mass: 1.883 531 627 × 10^-28 kg (standard uncertainty 0.000 000 042 × 10^-28; for a calculator: 1.883531627e-28)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon mass energy equivalent: 1.692 833 804 × 10^-11 J (standard uncertainty 0.000 000 038 × 10^-11; for a calculator: 1.692833804e-11)",
+       "html": "muon mass energy equivalent: 1.692 833 804 × 10^-11 J (standard uncertainty 0.000 000 038 × 10^-11; for a calculator: 1.692833804e-11)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon mass energy equivalent in MeV: 105.658 3755 MeV (standard uncertainty 0.000 0023; for a calculator: 105.6583755)",
+       "html": "muon mass energy equivalent in MeV: 105.658 3755 MeV (standard uncertainty 0.000 0023; for a calculator: 105.6583755)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon mass in u: 0.113 428 9257 u (standard uncertainty 0.000 000 0025; for a calculator: 0.1134289257)",
+       "html": "muon mass in u: 0.113 428 9257 u (standard uncertainty 0.000 000 0025; for a calculator: 0.1134289257)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon molar mass: 1.134 289 258 × 10^-4 kg mol^-1 (standard uncertainty 0.000 000 025 × 10^-4; for a calculator: 1.134289258e-4)",
+       "html": "muon molar mass: 1.134 289 258 × 10^-4 kg mol^-1 (standard uncertainty 0.000 000 025 × 10^-4; for a calculator: 1.134289258e-4)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "The muon and the tau: muon-neutron mass ratio to tau mass in u",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The muon and the tau, from the 2022 CODATA list.",
+       "html": "The muon and the tau, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon-neutron mass ratio: 0.112 454 5168 (standard uncertainty 0.000 000 0025; for a calculator: 0.1124545168)",
+       "html": "muon-neutron mass ratio: 0.112 454 5168 (standard uncertainty 0.000 000 0025; for a calculator: 0.1124545168)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon-proton magnetic moment ratio: -3.183 345 146 (standard uncertainty 0.000 000 071; for a calculator: -3.183345146)",
+       "html": "muon-proton magnetic moment ratio: -3.183 345 146 (standard uncertainty 0.000 000 071; for a calculator: -3.183345146)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon-proton mass ratio: 0.112 609 5262 (standard uncertainty 0.000 000 0025; for a calculator: 0.1126095262)",
+       "html": "muon-proton mass ratio: 0.112 609 5262 (standard uncertainty 0.000 000 0025; for a calculator: 0.1126095262)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "muon-tau mass ratio: 5.946 35 × 10^-2 (standard uncertainty 0.000 40 × 10^-2; for a calculator: 5.94635e-2)",
+       "html": "muon-tau mass ratio: 5.946 35 × 10^-2 (standard uncertainty 0.000 40 × 10^-2; for a calculator: 5.94635e-2)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "reduced muon Compton wavelength: 1.867 594 306 × 10^-15 m (standard uncertainty 0.000 000 042 × 10^-15; for a calculator: 1.867594306e-15)",
+       "html": "reduced muon Compton wavelength: 1.867 594 306 × 10^-15 m (standard uncertainty 0.000 000 042 × 10^-15; for a calculator: 1.867594306e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "reduced tau Compton wavelength: 1.110 538 × 10^-16 m (standard uncertainty 0.000 075 × 10^-16; for a calculator: 1.110538e-16)",
+       "html": "reduced tau Compton wavelength: 1.110 538 × 10^-16 m (standard uncertainty 0.000 075 × 10^-16; for a calculator: 1.110538e-16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau Compton wavelength: 6.977 71 × 10^-16 m (standard uncertainty 0.000 47 × 10^-16; for a calculator: 6.97771e-16)",
+       "html": "tau Compton wavelength: 6.977 71 × 10^-16 m (standard uncertainty 0.000 47 × 10^-16; for a calculator: 6.97771e-16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau-electron mass ratio: 3477.23 (standard uncertainty 0.23; for a calculator: 3477.23)",
+       "html": "tau-electron mass ratio: 3477.23 (standard uncertainty 0.23; for a calculator: 3477.23)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau energy equivalent: 1776.86 MeV (standard uncertainty 0.12; for a calculator: 1776.86)",
+       "html": "tau energy equivalent: 1776.86 MeV (standard uncertainty 0.12; for a calculator: 1776.86)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau mass: 3.167 54 × 10^-27 kg (standard uncertainty 0.000 21 × 10^-27; for a calculator: 3.16754e-27)",
+       "html": "tau mass: 3.167 54 × 10^-27 kg (standard uncertainty 0.000 21 × 10^-27; for a calculator: 3.16754e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau mass energy equivalent: 2.846 84 × 10^-10 J (standard uncertainty 0.000 19 × 10^-10; for a calculator: 2.84684e-10)",
+       "html": "tau mass energy equivalent: 2.846 84 × 10^-10 J (standard uncertainty 0.000 19 × 10^-10; for a calculator: 2.84684e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau mass in u: 1.907 54 u (standard uncertainty 0.000 13; for a calculator: 1.90754)",
+       "html": "tau mass in u: 1.907 54 u (standard uncertainty 0.000 13; for a calculator: 1.90754)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "The muon and the tau: tau molar mass to tau-proton mass ratio",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "The muon and the tau, from the 2022 CODATA list.",
+       "html": "The muon and the tau, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau molar mass: 1.907 54 × 10^-3 kg mol^-1 (standard uncertainty 0.000 13 × 10^-3; for a calculator: 1.90754e-3)",
+       "html": "tau molar mass: 1.907 54 × 10^-3 kg mol^-1 (standard uncertainty 0.000 13 × 10^-3; for a calculator: 1.90754e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau-muon mass ratio: 16.8170 (standard uncertainty 0.0011; for a calculator: 16.8170)",
+       "html": "tau-muon mass ratio: 16.8170 (standard uncertainty 0.0011; for a calculator: 16.8170)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau-neutron mass ratio: 1.891 15 (standard uncertainty 0.000 13; for a calculator: 1.89115)",
+       "html": "tau-neutron mass ratio: 1.891 15 (standard uncertainty 0.000 13; for a calculator: 1.89115)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "tau-proton mass ratio: 1.893 76 (standard uncertainty 0.000 13; for a calculator: 1.89376)",
+       "html": "tau-proton mass ratio: 1.893 76 (standard uncertainty 0.000 13; for a calculator: 1.89376)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "light-nuclei-deuteron-triton-helion-and-alpha-particle",
+   "title": "Light nuclei: deuteron, triton, helion and alpha particle",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "Light nuclei: deuteron, triton, helion and alpha particle: alpha particle-electron mass ratio to deuteron g factor",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "html": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle-electron mass ratio: 7294.299 541 71 (standard uncertainty 0.000 000 17; for a calculator: 7294.29954171)",
+       "html": "alpha particle-electron mass ratio: 7294.299 541 71 (standard uncertainty 0.000 000 17; for a calculator: 7294.29954171)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle mass: 6.644 657 3450 × 10^-27 kg (standard uncertainty 0.000 000 0021 × 10^-27; for a calculator: 6.6446573450e-27)",
+       "html": "alpha particle mass: 6.644 657 3450 × 10^-27 kg (standard uncertainty 0.000 000 0021 × 10^-27; for a calculator: 6.6446573450e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle mass energy equivalent: 5.971 920 1997 × 10^-10 J (standard uncertainty 0.000 000 0019 × 10^-10; for a calculator: 5.9719201997e-10)",
+       "html": "alpha particle mass energy equivalent: 5.971 920 1997 × 10^-10 J (standard uncertainty 0.000 000 0019 × 10^-10; for a calculator: 5.9719201997e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle mass energy equivalent in MeV: 3727.379 4118 MeV (standard uncertainty 0.000 0012; for a calculator: 3727.3794118)",
+       "html": "alpha particle mass energy equivalent in MeV: 3727.379 4118 MeV (standard uncertainty 0.000 0012; for a calculator: 3727.3794118)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle mass in u: 4.001 506 179 129 u (standard uncertainty 0.000 000 000 062; for a calculator: 4.001506179129)",
+       "html": "alpha particle mass in u: 4.001 506 179 129 u (standard uncertainty 0.000 000 000 062; for a calculator: 4.001506179129)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle molar mass: 4.001 506 1833 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 0012 × 10^-3; for a calculator: 4.0015061833e-3)",
+       "html": "alpha particle molar mass: 4.001 506 1833 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 0012 × 10^-3; for a calculator: 4.0015061833e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle-proton mass ratio: 3.972 599 690 252 (standard uncertainty 0.000 000 000 070; for a calculator: 3.972599690252)",
+       "html": "alpha particle-proton mass ratio: 3.972 599 690 252 (standard uncertainty 0.000 000 000 070; for a calculator: 3.972599690252)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle relative atomic mass: 4.001 506 179 129 (standard uncertainty 0.000 000 000 062; for a calculator: 4.001506179129)",
+       "html": "alpha particle relative atomic mass: 4.001 506 179 129 (standard uncertainty 0.000 000 000 062; for a calculator: 4.001506179129)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "alpha particle root mean square charge radius: 1.6785 × 10^-15 m (standard uncertainty 0.0021 × 10^-15; for a calculator: 1.6785e-15)",
+       "html": "alpha particle root mean square charge radius: 1.6785 × 10^-15 m (standard uncertainty 0.0021 × 10^-15; for a calculator: 1.6785e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron-electron magnetic moment ratio: -4.664 345 550 × 10^-4 (standard uncertainty 0.000 000 012 × 10^-4; for a calculator: -4.664345550e-4)",
+       "html": "deuteron-electron magnetic moment ratio: -4.664 345 550 × 10^-4 (standard uncertainty 0.000 000 012 × 10^-4; for a calculator: -4.664345550e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron-electron mass ratio: 3670.482 967 655 (standard uncertainty 0.000 000 063; for a calculator: 3670.482967655)",
+       "html": "deuteron-electron mass ratio: 3670.482 967 655 (standard uncertainty 0.000 000 063; for a calculator: 3670.482967655)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron g factor: 0.857 438 2335 (standard uncertainty 0.000 000 0022; for a calculator: 0.8574382335)",
+       "html": "deuteron g factor: 0.857 438 2335 (standard uncertainty 0.000 000 0022; for a calculator: 0.8574382335)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Light nuclei: deuteron, triton, helion and alpha particle: deuteron mag. mom. to deuteron relative atomic mass",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "html": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron magnetic moment: 4.330 735 087 × 10^-27 J T^-1 (standard uncertainty 0.000 000 011 × 10^-27; for a calculator: 4.330735087e-27)",
+       "html": "deuteron magnetic moment: 4.330 735 087 × 10^-27 J T^-1 (standard uncertainty 0.000 000 011 × 10^-27; for a calculator: 4.330735087e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron magnetic moment to Bohr magneton ratio: 4.669 754 568 × 10^-4 (standard uncertainty 0.000 000 012 × 10^-4; for a calculator: 4.669754568e-4)",
+       "html": "deuteron magnetic moment to Bohr magneton ratio: 4.669 754 568 × 10^-4 (standard uncertainty 0.000 000 012 × 10^-4; for a calculator: 4.669754568e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron magnetic moment to nuclear magneton ratio: 0.857 438 2335 (standard uncertainty 0.000 000 0022; for a calculator: 0.8574382335)",
+       "html": "deuteron magnetic moment to nuclear magneton ratio: 0.857 438 2335 (standard uncertainty 0.000 000 0022; for a calculator: 0.8574382335)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron mass: 3.343 583 7768 × 10^-27 kg (standard uncertainty 0.000 000 0010 × 10^-27; for a calculator: 3.3435837768e-27)",
+       "html": "deuteron mass: 3.343 583 7768 × 10^-27 kg (standard uncertainty 0.000 000 0010 × 10^-27; for a calculator: 3.3435837768e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron mass energy equivalent: 3.005 063 234 91 × 10^-10 J (standard uncertainty 0.000 000 000 94 × 10^-10; for a calculator: 3.00506323491e-10)",
+       "html": "deuteron mass energy equivalent: 3.005 063 234 91 × 10^-10 J (standard uncertainty 0.000 000 000 94 × 10^-10; for a calculator: 3.00506323491e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron mass energy equivalent in MeV: 1875.612 945 00 MeV (standard uncertainty 0.000 000 58; for a calculator: 1875.61294500)",
+       "html": "deuteron mass energy equivalent in MeV: 1875.612 945 00 MeV (standard uncertainty 0.000 000 58; for a calculator: 1875.61294500)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron mass in u: 2.013 553 212 544 u (standard uncertainty 0.000 000 000 015; for a calculator: 2.013553212544)",
+       "html": "deuteron mass in u: 2.013 553 212 544 u (standard uncertainty 0.000 000 000 015; for a calculator: 2.013553212544)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron molar mass: 2.013 553 214 66 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 63 × 10^-3; for a calculator: 2.01355321466e-3)",
+       "html": "deuteron molar mass: 2.013 553 214 66 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 63 × 10^-3; for a calculator: 2.01355321466e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron-neutron magnetic moment ratio: -0.448 206 52 (standard uncertainty 0.000 000 11; for a calculator: -0.44820652)",
+       "html": "deuteron-neutron magnetic moment ratio: -0.448 206 52 (standard uncertainty 0.000 000 11; for a calculator: -0.44820652)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron-proton magnetic moment ratio: 0.307 012 209 30 (standard uncertainty 0.000 000 000 79; for a calculator: 0.30701220930)",
+       "html": "deuteron-proton magnetic moment ratio: 0.307 012 209 30 (standard uncertainty 0.000 000 000 79; for a calculator: 0.30701220930)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron-proton mass ratio: 1.999 007 501 2699 (standard uncertainty 0.000 000 000 0084; for a calculator: 1.9990075012699)",
+       "html": "deuteron-proton mass ratio: 1.999 007 501 2699 (standard uncertainty 0.000 000 000 0084; for a calculator: 1.9990075012699)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron relative atomic mass: 2.013 553 212 544 (standard uncertainty 0.000 000 000 015; for a calculator: 2.013553212544)",
+       "html": "deuteron relative atomic mass: 2.013 553 212 544 (standard uncertainty 0.000 000 000 015; for a calculator: 2.013553212544)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Light nuclei: deuteron, triton, helion and alpha particle: deuteron rms charge radius to helion-proton mass ratio",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "html": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "deuteron root mean square charge radius: 2.127 78 × 10^-15 m (standard uncertainty 0.000 27 × 10^-15; for a calculator: 2.12778e-15)",
+       "html": "deuteron root mean square charge radius: 2.127 78 × 10^-15 m (standard uncertainty 0.000 27 × 10^-15; for a calculator: 2.12778e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion-electron mass ratio: 5495.885 279 84 (standard uncertainty 0.000 000 16; for a calculator: 5495.88527984)",
+       "html": "helion-electron mass ratio: 5495.885 279 84 (standard uncertainty 0.000 000 16; for a calculator: 5495.88527984)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion g factor: -4.255 250 6995 (standard uncertainty 0.000 000 0034; for a calculator: -4.2552506995)",
+       "html": "helion g factor: -4.255 250 6995 (standard uncertainty 0.000 000 0034; for a calculator: -4.2552506995)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion magnetic moment: -1.074 617 551 98 × 10^-26 J T^-1 (standard uncertainty 0.000 000 000 93 × 10^-26; for a calculator: -1.07461755198e-26)",
+       "html": "helion magnetic moment: -1.074 617 551 98 × 10^-26 J T^-1 (standard uncertainty 0.000 000 000 93 × 10^-26; for a calculator: -1.07461755198e-26)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion magnetic moment to Bohr magneton ratio: -1.158 740 980 83 × 10^-3 (standard uncertainty 0.000 000 000 94 × 10^-3; for a calculator: -1.15874098083e-3)",
+       "html": "helion magnetic moment to Bohr magneton ratio: -1.158 740 980 83 × 10^-3 (standard uncertainty 0.000 000 000 94 × 10^-3; for a calculator: -1.15874098083e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion magnetic moment to nuclear magneton ratio: -2.127 625 3498 (standard uncertainty 0.000 000 0017; for a calculator: -2.1276253498)",
+       "html": "helion magnetic moment to nuclear magneton ratio: -2.127 625 3498 (standard uncertainty 0.000 000 0017; for a calculator: -2.1276253498)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion mass: 5.006 412 7862 × 10^-27 kg (standard uncertainty 0.000 000 0016 × 10^-27; for a calculator: 5.0064127862e-27)",
+       "html": "helion mass: 5.006 412 7862 × 10^-27 kg (standard uncertainty 0.000 000 0016 × 10^-27; for a calculator: 5.0064127862e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion mass energy equivalent: 4.499 539 4185 × 10^-10 J (standard uncertainty 0.000 000 0014 × 10^-10; for a calculator: 4.4995394185e-10)",
+       "html": "helion mass energy equivalent: 4.499 539 4185 × 10^-10 J (standard uncertainty 0.000 000 0014 × 10^-10; for a calculator: 4.4995394185e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion mass energy equivalent in MeV: 2808.391 611 12 MeV (standard uncertainty 0.000 000 88; for a calculator: 2808.39161112)",
+       "html": "helion mass energy equivalent in MeV: 2808.391 611 12 MeV (standard uncertainty 0.000 000 88; for a calculator: 2808.39161112)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion mass in u: 3.014 932 246 932 u (standard uncertainty 0.000 000 000 074; for a calculator: 3.014932246932)",
+       "html": "helion mass in u: 3.014 932 246 932 u (standard uncertainty 0.000 000 000 074; for a calculator: 3.014932246932)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion molar mass: 3.014 932 250 10 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 94 × 10^-3; for a calculator: 3.01493225010e-3)",
+       "html": "helion molar mass: 3.014 932 250 10 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 94 × 10^-3; for a calculator: 3.01493225010e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion-proton mass ratio: 2.993 152 671 552 (standard uncertainty 0.000 000 000 070; for a calculator: 2.993152671552)",
+       "html": "helion-proton mass ratio: 2.993 152 671 552 (standard uncertainty 0.000 000 000 070; for a calculator: 2.993152671552)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Light nuclei: deuteron, triton, helion and alpha particle: helion relative atomic mass to triton mag. mom.",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "html": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion relative atomic mass: 3.014 932 246 932 (standard uncertainty 0.000 000 000 074; for a calculator: 3.014932246932)",
+       "html": "helion relative atomic mass: 3.014 932 246 932 (standard uncertainty 0.000 000 000 074; for a calculator: 3.014932246932)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "helion shielding shift: 5.996 7029 × 10^-5 (standard uncertainty 0.000 0023 × 10^-5; for a calculator: 5.9967029e-5)",
+       "html": "helion shielding shift: 5.996 7029 × 10^-5 (standard uncertainty 0.000 0023 × 10^-5; for a calculator: 5.9967029e-5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded helion gyromagnetic ratio: 2.037 894 6078 × 10^8 s^-1 T^-1 (standard uncertainty 0.000 000 0018 × 10^8; for a calculator: 2.0378946078e8)",
+       "html": "shielded helion gyromagnetic ratio: 2.037 894 6078 × 10^8 s^-1 T^-1 (standard uncertainty 0.000 000 0018 × 10^8; for a calculator: 2.0378946078e8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded helion gyromagnetic ratio in MHz/T: 32.434 100 033 MHz T^-1 (standard uncertainty 0.000 000 028; for a calculator: 32.434100033)",
+       "html": "shielded helion gyromagnetic ratio in MHz/T: 32.434 100 033 MHz T^-1 (standard uncertainty 0.000 000 028; for a calculator: 32.434100033)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded helion magnetic moment: -1.074 553 110 35 × 10^-26 J T^-1 (standard uncertainty 0.000 000 000 93 × 10^-26; for a calculator: -1.07455311035e-26)",
+       "html": "shielded helion magnetic moment: -1.074 553 110 35 × 10^-26 J T^-1 (standard uncertainty 0.000 000 000 93 × 10^-26; for a calculator: -1.07455311035e-26)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded helion magnetic moment to Bohr magneton ratio: -1.158 671 494 57 × 10^-3 (standard uncertainty 0.000 000 000 94 × 10^-3; for a calculator: -1.15867149457e-3)",
+       "html": "shielded helion magnetic moment to Bohr magneton ratio: -1.158 671 494 57 × 10^-3 (standard uncertainty 0.000 000 000 94 × 10^-3; for a calculator: -1.15867149457e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded helion magnetic moment to nuclear magneton ratio: -2.127 497 7624 (standard uncertainty 0.000 000 0017; for a calculator: -2.1274977624)",
+       "html": "shielded helion magnetic moment to nuclear magneton ratio: -2.127 497 7624 (standard uncertainty 0.000 000 0017; for a calculator: -2.1274977624)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded helion to proton magnetic moment ratio: -0.761 766 577 21 (standard uncertainty 0.000 000 000 66; for a calculator: -0.76176657721)",
+       "html": "shielded helion to proton magnetic moment ratio: -0.761 766 577 21 (standard uncertainty 0.000 000 000 66; for a calculator: -0.76176657721)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielded helion to shielded proton magnetic moment ratio: -0.761 786 1334 (standard uncertainty 0.000 000 0031; for a calculator: -0.7617861334)",
+       "html": "shielded helion to shielded proton magnetic moment ratio: -0.761 786 1334 (standard uncertainty 0.000 000 0031; for a calculator: -0.7617861334)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton-electron mass ratio: 5496.921 535 51 (standard uncertainty 0.000 000 21; for a calculator: 5496.92153551)",
+       "html": "triton-electron mass ratio: 5496.921 535 51 (standard uncertainty 0.000 000 21; for a calculator: 5496.92153551)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton g factor: 5.957 924 930 (standard uncertainty 0.000 000 012; for a calculator: 5.957924930)",
+       "html": "triton g factor: 5.957 924 930 (standard uncertainty 0.000 000 012; for a calculator: 5.957924930)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton magnetic moment: 1.504 609 5178 × 10^-26 J T^-1 (standard uncertainty 0.000 000 0030 × 10^-26; for a calculator: 1.5046095178e-26)",
+       "html": "triton magnetic moment: 1.504 609 5178 × 10^-26 J T^-1 (standard uncertainty 0.000 000 0030 × 10^-26; for a calculator: 1.5046095178e-26)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Light nuclei: deuteron, triton, helion and alpha particle: triton mag. mom. to Bohr magneton ratio to triton to proton mag. mom. ratio",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "html": "Light nuclei: deuteron, triton, helion and alpha particle, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton magnetic moment to Bohr magneton ratio: 1.622 393 6648 × 10^-3 (standard uncertainty 0.000 000 0032 × 10^-3; for a calculator: 1.6223936648e-3)",
+       "html": "triton magnetic moment to Bohr magneton ratio: 1.622 393 6648 × 10^-3 (standard uncertainty 0.000 000 0032 × 10^-3; for a calculator: 1.6223936648e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton magnetic moment to nuclear magneton ratio: 2.978 962 4650 (standard uncertainty 0.000 000 0059; for a calculator: 2.9789624650)",
+       "html": "triton magnetic moment to nuclear magneton ratio: 2.978 962 4650 (standard uncertainty 0.000 000 0059; for a calculator: 2.9789624650)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton mass: 5.007 356 7512 × 10^-27 kg (standard uncertainty 0.000 000 0016 × 10^-27; for a calculator: 5.0073567512e-27)",
+       "html": "triton mass: 5.007 356 7512 × 10^-27 kg (standard uncertainty 0.000 000 0016 × 10^-27; for a calculator: 5.0073567512e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton mass energy equivalent: 4.500 387 8119 × 10^-10 J (standard uncertainty 0.000 000 0014 × 10^-10; for a calculator: 4.5003878119e-10)",
+       "html": "triton mass energy equivalent: 4.500 387 8119 × 10^-10 J (standard uncertainty 0.000 000 0014 × 10^-10; for a calculator: 4.5003878119e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton mass energy equivalent in MeV: 2808.921 136 68 MeV (standard uncertainty 0.000 000 88; for a calculator: 2808.92113668)",
+       "html": "triton mass energy equivalent in MeV: 2808.921 136 68 MeV (standard uncertainty 0.000 000 88; for a calculator: 2808.92113668)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton mass in u: 3.015 500 715 97 u (standard uncertainty 0.000 000 000 10; for a calculator: 3.01550071597)",
+       "html": "triton mass in u: 3.015 500 715 97 u (standard uncertainty 0.000 000 000 10; for a calculator: 3.01550071597)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton molar mass: 3.015 500 719 13 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 94 × 10^-3; for a calculator: 3.01550071913e-3)",
+       "html": "triton molar mass: 3.015 500 719 13 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 94 × 10^-3; for a calculator: 3.01550071913e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton-proton mass ratio: 2.993 717 034 03 (standard uncertainty 0.000 000 000 10; for a calculator: 2.99371703403)",
+       "html": "triton-proton mass ratio: 2.993 717 034 03 (standard uncertainty 0.000 000 000 10; for a calculator: 2.99371703403)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton relative atomic mass: 3.015 500 715 97 (standard uncertainty 0.000 000 000 10; for a calculator: 3.01550071597)",
+       "html": "triton relative atomic mass: 3.015 500 715 97 (standard uncertainty 0.000 000 000 10; for a calculator: 3.01550071597)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "triton to proton magnetic moment ratio: 1.066 639 9189 (standard uncertainty 0.000 000 0021; for a calculator: 1.0666399189)",
+       "html": "triton to proton magnetic moment ratio: 1.066 639 9189 (standard uncertainty 0.000 000 0021; for a calculator: 1.0666399189)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "electricity-and-magnetism",
+   "title": "Electricity and magnetism",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "Electricity and magnetism: Bohr magneton to conventional value of Josephson constant",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Electricity and magnetism, from the 2022 CODATA list.",
+       "html": "Electricity and magnetism, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Bohr magneton: 9.274 010 0657 × 10^-24 J T^-1 (standard uncertainty 0.000 000 0029 × 10^-24; for a calculator: 9.2740100657e-24)",
+       "html": "Bohr magneton: 9.274 010 0657 × 10^-24 J T^-1 (standard uncertainty 0.000 000 0029 × 10^-24; for a calculator: 9.2740100657e-24)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Bohr magneton in eV/T: 5.788 381 7982 × 10^-5 eV T^-1 (standard uncertainty 0.000 000 0018 × 10^-5; for a calculator: 5.7883817982e-5)",
+       "html": "Bohr magneton in eV/T: 5.788 381 7982 × 10^-5 eV T^-1 (standard uncertainty 0.000 000 0018 × 10^-5; for a calculator: 5.7883817982e-5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Bohr magneton in Hz/T: 1.399 624 491 71 × 10^10 Hz T^-1 (standard uncertainty 0.000 000 000 44 × 10^10; for a calculator: 1.39962449171e10)",
+       "html": "Bohr magneton in Hz/T: 1.399 624 491 71 × 10^10 Hz T^-1 (standard uncertainty 0.000 000 000 44 × 10^10; for a calculator: 1.39962449171e10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Bohr magneton in inverse meter per tesla: 46.686 447 719 m^-1 T^-1 (standard uncertainty 0.000 000 015; for a calculator: 46.686447719)",
+       "html": "Bohr magneton in inverse meter per tesla: 46.686 447 719 m^-1 T^-1 (standard uncertainty 0.000 000 015; for a calculator: 46.686447719)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Bohr magneton in K/T: 0.671 713 814 72 K T^-1 (standard uncertainty 0.000 000 000 21; for a calculator: 0.67171381472)",
+       "html": "Bohr magneton in K/T: 0.671 713 814 72 K T^-1 (standard uncertainty 0.000 000 000 21; for a calculator: 0.67171381472)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "characteristic impedance of vacuum: 376.730 313 412 ohm (standard uncertainty 0.000 000 059; for a calculator: 376.730313412)",
+       "html": "characteristic impedance of vacuum: 376.730 313 412 ohm (standard uncertainty 0.000 000 059; for a calculator: 376.730313412)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conductance quantum: 7.748 091 729... × 10^-5 S (exact; for a calculator: 7.748091729e-5)",
+       "html": "conductance quantum: 7.748 091 729... × 10^-5 S (exact; for a calculator: 7.748091729e-5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of ampere-90: 1.000 000 088 87... A (exact; for a calculator: 1.00000008887)",
+       "html": "conventional value of ampere-90: 1.000 000 088 87... A (exact; for a calculator: 1.00000008887)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of coulomb-90: 1.000 000 088 87... C (exact; for a calculator: 1.00000008887)",
+       "html": "conventional value of coulomb-90: 1.000 000 088 87... C (exact; for a calculator: 1.00000008887)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of farad-90: 0.999 999 982 20... F (exact; for a calculator: 0.99999998220)",
+       "html": "conventional value of farad-90: 0.999 999 982 20... F (exact; for a calculator: 0.99999998220)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of henry-90: 1.000 000 017 79... H (exact; for a calculator: 1.00000001779)",
+       "html": "conventional value of henry-90: 1.000 000 017 79... H (exact; for a calculator: 1.00000001779)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of Josephson constant: 483 597.9 × 10^9 Hz V^-1 (exact; for a calculator: 483597.9e9)",
+       "html": "conventional value of Josephson constant: 483 597.9 × 10^9 Hz V^-1 (exact; for a calculator: 483597.9e9)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Electricity and magnetism: conventional value of ohm-90 to nuclear magneton in K/T",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Electricity and magnetism, from the 2022 CODATA list.",
+       "html": "Electricity and magnetism, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of ohm-90: 1.000 000 017 79... ohm (exact; for a calculator: 1.00000001779)",
+       "html": "conventional value of ohm-90: 1.000 000 017 79... ohm (exact; for a calculator: 1.00000001779)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of volt-90: 1.000 000 106 66... V (exact; for a calculator: 1.00000010666)",
+       "html": "conventional value of volt-90: 1.000 000 106 66... V (exact; for a calculator: 1.00000010666)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of von Klitzing constant: 25 812.807 ohm (exact; for a calculator: 25812.807)",
+       "html": "conventional value of von Klitzing constant: 25 812.807 ohm (exact; for a calculator: 25812.807)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "conventional value of watt-90: 1.000 000 195 53... W (exact; for a calculator: 1.00000019553)",
+       "html": "conventional value of watt-90: 1.000 000 195 53... W (exact; for a calculator: 1.00000019553)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "elementary charge over h-bar: 1.519 267 447... × 10^15 A J^-1 (exact; for a calculator: 1.519267447e15)",
+       "html": "elementary charge over h-bar: 1.519 267 447... × 10^15 A J^-1 (exact; for a calculator: 1.519267447e15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse of conductance quantum: 12 906.403 72... ohm (exact; for a calculator: 12906.40372)",
+       "html": "inverse of conductance quantum: 12 906.403 72... ohm (exact; for a calculator: 12906.40372)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Josephson constant: 483 597.848 4... × 10^9 Hz V^-1 (exact; for a calculator: 483597.8484e9)",
+       "html": "Josephson constant: 483 597.848 4... × 10^9 Hz V^-1 (exact; for a calculator: 483597.8484e9)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "magnetic flux quantum: 2.067 833 848... × 10^-15 Wb (exact; for a calculator: 2.067833848e-15)",
+       "html": "magnetic flux quantum: 2.067 833 848... × 10^-15 Wb (exact; for a calculator: 2.067833848e-15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "nuclear magneton: 5.050 783 7393 × 10^-27 J T^-1 (standard uncertainty 0.000 000 0016 × 10^-27; for a calculator: 5.0507837393e-27)",
+       "html": "nuclear magneton: 5.050 783 7393 × 10^-27 J T^-1 (standard uncertainty 0.000 000 0016 × 10^-27; for a calculator: 5.0507837393e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "nuclear magneton in eV/T: 3.152 451 254 17 × 10^-8 eV T^-1 (standard uncertainty 0.000 000 000 98 × 10^-8; for a calculator: 3.15245125417e-8)",
+       "html": "nuclear magneton in eV/T: 3.152 451 254 17 × 10^-8 eV T^-1 (standard uncertainty 0.000 000 000 98 × 10^-8; for a calculator: 3.15245125417e-8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "nuclear magneton in inverse meter per tesla: 2.542 623 410 09 × 10^-2 m^-1 T^-1 (standard uncertainty 0.000 000 000 79 × 10^-2; for a calculator: 2.54262341009e-2)",
+       "html": "nuclear magneton in inverse meter per tesla: 2.542 623 410 09 × 10^-2 m^-1 T^-1 (standard uncertainty 0.000 000 000 79 × 10^-2; for a calculator: 2.54262341009e-2)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "nuclear magneton in K/T: 3.658 267 7706 × 10^-4 K T^-1 (standard uncertainty 0.000 000 0011 × 10^-4; for a calculator: 3.6582677706e-4)",
+       "html": "nuclear magneton in K/T: 3.658 267 7706 × 10^-4 K T^-1 (standard uncertainty 0.000 000 0011 × 10^-4; for a calculator: 3.6582677706e-4)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Electricity and magnetism: nuclear magneton in MHz/T to von Klitzing constant",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Electricity and magnetism, from the 2022 CODATA list.",
+       "html": "Electricity and magnetism, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "nuclear magneton in MHz/T: 7.622 593 2188 MHz T^-1 (standard uncertainty 0.000 000 0024; for a calculator: 7.6225932188)",
+       "html": "nuclear magneton in MHz/T: 7.622 593 2188 MHz T^-1 (standard uncertainty 0.000 000 0024; for a calculator: 7.6225932188)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "von Klitzing constant: 25 812.807 45... ohm (exact; for a calculator: 25812.80745)",
+       "html": "von Klitzing constant: 25 812.807 45... ohm (exact; for a calculator: 25812.80745)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "heat-light-and-gases",
+   "title": "Heat, light and gases",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "Heat, light and gases: Boltzmann constant in eV/K to molar Planck constant",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Heat, light and gases, from the 2022 CODATA list.",
+       "html": "Heat, light and gases, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Boltzmann constant in eV/K: 8.617 333 262... × 10^-5 eV K^-1 (exact; for a calculator: 8.617333262e-5)",
+       "html": "Boltzmann constant in eV/K: 8.617 333 262... × 10^-5 eV K^-1 (exact; for a calculator: 8.617333262e-5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Boltzmann constant in Hz/K: 2.083 661 912... × 10^10 Hz K^-1 (exact; for a calculator: 2.083661912e10)",
+       "html": "Boltzmann constant in Hz/K: 2.083 661 912... × 10^10 Hz K^-1 (exact; for a calculator: 2.083661912e10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Boltzmann constant in inverse meter per kelvin: 69.503 480 04... m^-1 K^-1 (exact; for a calculator: 69.50348004)",
+       "html": "Boltzmann constant in inverse meter per kelvin: 69.503 480 04... m^-1 K^-1 (exact; for a calculator: 69.50348004)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "first radiation constant: 3.741 771 852... × 10^-16 W m^2 (exact; for a calculator: 3.741771852e-16)",
+       "html": "first radiation constant: 3.741 771 852... × 10^-16 W m^2 (exact; for a calculator: 3.741771852e-16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "first radiation constant for spectral radiance: 1.191 042 972... × 10^-16 W m^2 sr^-1 (exact; for a calculator: 1.191042972e-16)",
+       "html": "first radiation constant for spectral radiance: 1.191 042 972... × 10^-16 W m^2 sr^-1 (exact; for a calculator: 1.191042972e-16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "hyperfine transition frequency of Cs-133: 9 192 631 770 Hz (exact; for a calculator: 9192631770)",
+       "html": "hyperfine transition frequency of Cs-133: 9 192 631 770 Hz (exact; for a calculator: 9192631770)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Loschmidt constant (273.15 K, 100 kPa): 2.651 645 804... × 10^25 m^-3 (exact; for a calculator: 2.651645804e25)",
+       "html": "Loschmidt constant (273.15 K, 100 kPa): 2.651 645 804... × 10^25 m^-3 (exact; for a calculator: 2.651645804e25)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Loschmidt constant (273.15 K, 101.325 kPa): 2.686 780 111... × 10^25 m^-3 (exact; for a calculator: 2.686780111e25)",
+       "html": "Loschmidt constant (273.15 K, 101.325 kPa): 2.686 780 111... × 10^25 m^-3 (exact; for a calculator: 2.686780111e25)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "luminous efficacy: 683 lm W^-1 (exact; for a calculator: 683)",
+       "html": "luminous efficacy: 683 lm W^-1 (exact; for a calculator: 683)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "molar mass constant: 1.000 000 001 05 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 31 × 10^-3; for a calculator: 1.00000000105e-3)",
+       "html": "molar mass constant: 1.000 000 001 05 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 000 31 × 10^-3; for a calculator: 1.00000000105e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "molar mass of carbon-12: 12.000 000 0126 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 0037 × 10^-3; for a calculator: 12.0000000126e-3)",
+       "html": "molar mass of carbon-12: 12.000 000 0126 × 10^-3 kg mol^-1 (standard uncertainty 0.000 000 0037 × 10^-3; for a calculator: 12.0000000126e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "molar Planck constant: 3.990 312 712... × 10^-10 J Hz^-1 mol^-1 (exact; for a calculator: 3.990312712e-10)",
+       "html": "molar Planck constant: 3.990 312 712... × 10^-10 J Hz^-1 mol^-1 (exact; for a calculator: 3.990312712e-10)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Heat, light and gases: molar volume of ideal gas (273.15 K, 100 kPa) to Wien frequency displacement law constant",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Heat, light and gases, from the 2022 CODATA list.",
+       "html": "Heat, light and gases, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "molar volume of ideal gas (273.15 K, 100 kPa): 22.710 954 64... × 10^-3 m^3 mol^-1 (exact; for a calculator: 22.71095464e-3)",
+       "html": "molar volume of ideal gas (273.15 K, 100 kPa): 22.710 954 64... × 10^-3 m^3 mol^-1 (exact; for a calculator: 22.71095464e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "molar volume of ideal gas (273.15 K, 101.325 kPa): 22.413 969 54... × 10^-3 m^3 mol^-1 (exact; for a calculator: 22.41396954e-3)",
+       "html": "molar volume of ideal gas (273.15 K, 101.325 kPa): 22.413 969 54... × 10^-3 m^3 mol^-1 (exact; for a calculator: 22.41396954e-3)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "molar volume of silicon: 1.205 883 199 × 10^-5 m^3 mol^-1 (standard uncertainty 0.000 000 060 × 10^-5; for a calculator: 1.205883199e-5)",
+       "html": "molar volume of silicon: 1.205 883 199 × 10^-5 m^3 mol^-1 (standard uncertainty 0.000 000 060 × 10^-5; for a calculator: 1.205883199e-5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Sackur-Tetrode constant (1 K, 100 kPa): -1.151 707 534 96 (standard uncertainty 0.000 000 000 47; for a calculator: -1.15170753496)",
+       "html": "Sackur-Tetrode constant (1 K, 100 kPa): -1.151 707 534 96 (standard uncertainty 0.000 000 000 47; for a calculator: -1.15170753496)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Sackur-Tetrode constant (1 K, 101.325 kPa): -1.164 870 521 49 (standard uncertainty 0.000 000 000 47; for a calculator: -1.16487052149)",
+       "html": "Sackur-Tetrode constant (1 K, 101.325 kPa): -1.164 870 521 49 (standard uncertainty 0.000 000 000 47; for a calculator: -1.16487052149)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "second radiation constant: 1.438 776 877... × 10^-2 m K (exact; for a calculator: 1.438776877e-2)",
+       "html": "second radiation constant: 1.438 776 877... × 10^-2 m K (exact; for a calculator: 1.438776877e-2)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "standard-state pressure: 100 000 Pa (exact; for a calculator: 100000)",
+       "html": "standard-state pressure: 100 000 Pa (exact; for a calculator: 100000)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Wien frequency displacement law constant: 5.878 925 757... × 10^10 Hz K^-1 (exact; for a calculator: 5.878925757e10)",
+       "html": "Wien frequency displacement law constant: 5.878 925 757... × 10^10 Hz K^-1 (exact; for a calculator: 5.878925757e10)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "atoms-nuclei-and-everything-else",
+   "title": "Atoms, nuclei and everything else",
+   "part": "2022 CODATA values",
+   "url": "https://physics.nist.gov/cuu/Constants/",
+   "sections": [
+    {
+     "title": "Atoms, nuclei and everything else: Angstrom star to Newtonian constant of gravitation over h-bar c",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Atoms, nuclei and everything else, from the 2022 CODATA list.",
+       "html": "Atoms, nuclei and everything else, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Angstrom star: 1.000 014 95 × 10^-10 m (standard uncertainty 0.000 000 90 × 10^-10; for a calculator: 1.00001495e-10)",
+       "html": "Angstrom star: 1.000 014 95 × 10^-10 m (standard uncertainty 0.000 000 90 × 10^-10; for a calculator: 1.00001495e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass constant energy equivalent: 1.492 418 087 68 × 10^-10 J (standard uncertainty 0.000 000 000 46 × 10^-10; for a calculator: 1.49241808768e-10)",
+       "html": "atomic mass constant energy equivalent: 1.492 418 087 68 × 10^-10 J (standard uncertainty 0.000 000 000 46 × 10^-10; for a calculator: 1.49241808768e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "atomic mass constant energy equivalent in MeV: 931.494 103 72 MeV (standard uncertainty 0.000 000 29; for a calculator: 931.49410372)",
+       "html": "atomic mass constant energy equivalent in MeV: 931.494 103 72 MeV (standard uncertainty 0.000 000 29; for a calculator: 931.49410372)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Copper x unit: 1.002 076 97 × 10^-13 m (standard uncertainty 0.000 000 28 × 10^-13; for a calculator: 1.00207697e-13)",
+       "html": "Copper x unit: 1.002 076 97 × 10^-13 m (standard uncertainty 0.000 000 28 × 10^-13; for a calculator: 1.00207697e-13)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Fermi coupling constant: 1.166 3787 × 10^-5 GeV^-2 (standard uncertainty 0.000 0006 × 10^-5; for a calculator: 1.1663787e-5)",
+       "html": "Fermi coupling constant: 1.166 3787 × 10^-5 GeV^-2 (standard uncertainty 0.000 0006 × 10^-5; for a calculator: 1.1663787e-5)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Hartree energy: 4.359 744 722 2060 × 10^-18 J (standard uncertainty 0.000 000 000 0048 × 10^-18; for a calculator: 4.3597447222060e-18)",
+       "html": "Hartree energy: 4.359 744 722 2060 × 10^-18 J (standard uncertainty 0.000 000 000 0048 × 10^-18; for a calculator: 4.3597447222060e-18)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Hartree energy in eV: 27.211 386 245 981 eV (standard uncertainty 0.000 000 000 030; for a calculator: 27.211386245981)",
+       "html": "Hartree energy in eV: 27.211 386 245 981 eV (standard uncertainty 0.000 000 000 030; for a calculator: 27.211386245981)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "inverse fine-structure constant: 137.035 999 177 (standard uncertainty 0.000 000 021; for a calculator: 137.035999177)",
+       "html": "inverse fine-structure constant: 137.035 999 177 (standard uncertainty 0.000 000 021; for a calculator: 137.035999177)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "lattice parameter of silicon: 5.431 020 511 × 10^-10 m (standard uncertainty 0.000 000 089 × 10^-10; for a calculator: 5.431020511e-10)",
+       "html": "lattice parameter of silicon: 5.431 020 511 × 10^-10 m (standard uncertainty 0.000 000 089 × 10^-10; for a calculator: 5.431020511e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "lattice spacing of ideal Si (220): 1.920 155 716 × 10^-10 m (standard uncertainty 0.000 000 032 × 10^-10; for a calculator: 1.920155716e-10)",
+       "html": "lattice spacing of ideal Si (220): 1.920 155 716 × 10^-10 m (standard uncertainty 0.000 000 032 × 10^-10; for a calculator: 1.920155716e-10)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Molybdenum x unit: 1.002 099 52 × 10^-13 m (standard uncertainty 0.000 000 53 × 10^-13; for a calculator: 1.00209952e-13)",
+       "html": "Molybdenum x unit: 1.002 099 52 × 10^-13 m (standard uncertainty 0.000 000 53 × 10^-13; for a calculator: 1.00209952e-13)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Newtonian constant of gravitation over h-bar c: 6.708 83 × 10^-39 (GeV/c^2)^-2 (standard uncertainty 0.000 15 × 10^-39; for a calculator: 6.70883e-39)",
+       "html": "Newtonian constant of gravitation over h-bar c: 6.708 83 × 10^-39 (GeV/c^2)^-2 (standard uncertainty 0.000 15 × 10^-39; for a calculator: 6.70883e-39)",
+       "anchor": null
+      }
+     ]
+    },
+    {
+     "title": "Atoms, nuclei and everything else: quantum of circulation to W to Z mass ratio",
+     "url": "https://physics.nist.gov/cuu/Constants/",
+     "blocks": [
+      {
+       "kind": "p",
+       "text": "Atoms, nuclei and everything else, from the 2022 CODATA list.",
+       "html": "Atoms, nuclei and everything else, from the 2022 CODATA list.",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "quantum of circulation: 3.636 947 5467 × 10^-4 m^2 s^-1 (standard uncertainty 0.000 000 0011 × 10^-4; for a calculator: 3.6369475467e-4)",
+       "html": "quantum of circulation: 3.636 947 5467 × 10^-4 m^2 s^-1 (standard uncertainty 0.000 000 0011 × 10^-4; for a calculator: 3.6369475467e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "quantum of circulation times 2: 7.273 895 0934 × 10^-4 m^2 s^-1 (standard uncertainty 0.000 000 0023 × 10^-4; for a calculator: 7.2738950934e-4)",
+       "html": "quantum of circulation times 2: 7.273 895 0934 × 10^-4 m^2 s^-1 (standard uncertainty 0.000 000 0023 × 10^-4; for a calculator: 7.2738950934e-4)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "reduced Planck constant in eV s: 6.582 119 569... × 10^-16 eV s (exact; for a calculator: 6.582119569e-16)",
+       "html": "reduced Planck constant in eV s: 6.582 119 569... × 10^-16 eV s (exact; for a calculator: 6.582119569e-16)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "reduced Planck constant times c in MeV fm: 197.326 980 4... MeV fm (exact; for a calculator: 197.3269804)",
+       "html": "reduced Planck constant times c in MeV fm: 197.326 980 4... MeV fm (exact; for a calculator: 197.3269804)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Rydberg constant times c in Hz: 3.289 841 960 2500 × 10^15 Hz (standard uncertainty 0.000 000 000 0036 × 10^15; for a calculator: 3.2898419602500e15)",
+       "html": "Rydberg constant times c in Hz: 3.289 841 960 2500 × 10^15 Hz (standard uncertainty 0.000 000 000 0036 × 10^15; for a calculator: 3.2898419602500e15)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Rydberg constant times hc in eV: 13.605 693 122 990 eV (standard uncertainty 0.000 000 000 015; for a calculator: 13.605693122990)",
+       "html": "Rydberg constant times hc in eV: 13.605 693 122 990 eV (standard uncertainty 0.000 000 000 015; for a calculator: 13.605693122990)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "Rydberg constant times hc in J: 2.179 872 361 1030 × 10^-18 J (standard uncertainty 0.000 000 000 0024 × 10^-18; for a calculator: 2.1798723611030e-18)",
+       "html": "Rydberg constant times hc in J: 2.179 872 361 1030 × 10^-18 J (standard uncertainty 0.000 000 000 0024 × 10^-18; for a calculator: 2.1798723611030e-18)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielding difference of d and p in HD: 1.987 70 × 10^-8 (standard uncertainty 0.000 10 × 10^-8; for a calculator: 1.98770e-8)",
+       "html": "shielding difference of d and p in HD: 1.987 70 × 10^-8 (standard uncertainty 0.000 10 × 10^-8; for a calculator: 1.98770e-8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "shielding difference of t and p in HT: 2.394 50 × 10^-8 (standard uncertainty 0.000 20 × 10^-8; for a calculator: 2.39450e-8)",
+       "html": "shielding difference of t and p in HT: 2.394 50 × 10^-8 (standard uncertainty 0.000 20 × 10^-8; for a calculator: 2.39450e-8)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "unified atomic mass unit: 1.660 539 068 92 × 10^-27 kg (standard uncertainty 0.000 000 000 52 × 10^-27; for a calculator: 1.66053906892e-27)",
+       "html": "unified atomic mass unit: 1.660 539 068 92 × 10^-27 kg (standard uncertainty 0.000 000 000 52 × 10^-27; for a calculator: 1.66053906892e-27)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "weak mixing angle: 0.223 05 (standard uncertainty 0.000 23; for a calculator: 0.22305)",
+       "html": "weak mixing angle: 0.223 05 (standard uncertainty 0.000 23; for a calculator: 0.22305)",
+       "anchor": null
+      },
+      {
+       "kind": "li",
+       "text": "W to Z mass ratio: 0.881 45 (standard uncertainty 0.000 13; for a calculator: 0.88145)",
+       "html": "W to Z mass ratio: 0.881 45 (standard uncertainty 0.000 13; for a calculator: 0.88145)",
+       "anchor": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

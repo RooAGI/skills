@@ -1,6 +1,6 @@
 # Knowledge
 
-The books and guides on [Membrick Knowledge](https://knowledge.rooagi.com).
+The books, packs and guides on [Membrick Knowledge](https://knowledge.rooagi.com).
 RooAGI's website builds from a fixed version of this folder, so a change here
 goes live when RooAGI moves the site to the new version.
 
@@ -10,10 +10,11 @@ RooAGI Desktop's skill packs do not include this folder.
 | --- | --- |
 | `catalog/sources.json` | Every book and subject. `status` is `ready` (hosted here), `links` (under copyright, so we only link to it) or `planned` |
 | `catalog/skills.json` | Every guide: its author, original project, license and what we changed |
+| `skill-packs/<id>/` | Packs of how-tos for one job each: `source.json` lists them with author, license, original and what we changed. The texts and licenses are next to it |
 | `guides/<id>/` | Our copy of each guide, with its `LICENSE.txt` |
 | `catalog/books/`, `images/<id>/` | Text and pictures for the reading pages (generated) |
-| `packs/<id>/` | [Membrick](https://github.com/RooAGI/Membrick) packs (generated) |
-| `skills/<id>/` | The same books as [Agent Skills](https://agentskills.io) (generated) |
+| `packs/<id>/` | [Membrick](https://github.com/RooAGI/Membrick) packs of the books and the how-tos (generated) |
+| `skills/<id>/` | The same packs as [Agent Skills](https://agentskills.io) (generated) |
 | `harbor/<id>/` | [Harbor](https://docs.harborframework.com) tasks that test an agent on each book (generated). The download adds the pack |
 
 ## The one rule: we must be allowed to share it
@@ -31,6 +32,13 @@ Names, descriptions and links are in `catalog/sources.json` and
 
 Do not edit generated files by hand, because the changes would be lost. For a
 mistake in a book's text, open an issue with the page address.
+
+## Suggest a how-to for a pack
+
+[Open an issue](https://github.com/RooAGI/skills/issues/new) with the link and
+the pack it belongs in. It needs an open license and must be written
+instructions only, with no programs. Each how-to is in one pack, and RooAGI
+tests that Membrick finds it before the pack goes out.
 
 ## Add a guide someone else wrote
 
@@ -52,5 +60,6 @@ prepares the book, because its pages, pack and tasks are all generated.
 ## Licenses
 
 Every book and guide keeps its own license. Books: `catalog/sources.json` and
-each pack's `README.md`. Guides: `catalog/skills.json` and each `LICENSE.txt`.
+each pack's `README.md`. Guides: `catalog/skills.json` and each `LICENSE.txt`. Packs of how-tos: the credits
+in each `README.md`, and `LICENSES.txt`.
 The MIT license in this repository's root does not cover them.

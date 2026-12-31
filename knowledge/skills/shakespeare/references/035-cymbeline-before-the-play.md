@@ -1,0 +1,14 @@
+<!-- membrick-skill-reference -->
+# Cymbeline, Before the play
+
+## Shakespeare’s Plays > Cymbeline, Before the play > People in the play
+
+CYMBELINE, King of Britain CLOTEN, son to the Queen by a former husband POSTHUMUS LEONATUS, a gentleman, husband to Imogen BELARIUS, a banished lord, disguised under the name of Morgan GUIDERIUS and ARVIRAGUS, sons to Cymbeline, disguised under the names of POLYDORE and CADWAL, supposed sons to Belarius PHILARIO, Italian, friend to Posthumus IACHIMO, Italian, friend to Philario CAIUS LUCIUS, General of the Roman forces PISANIO, servant to Posthumus CORNELIUS, a physician A SOOTHSAYER A ROMAN CAPTAIN TWO BRITISH CAPTAINS A FRENCH GENTLEMAN, friend to Philario TWO LORDS of Cymbeline’s court TWO GENTLEMEN of the same TWO GAOLERS
+
+QUEEN, wife to Cymbeline IMOGEN, daughter to Cymbeline by a former queen HELEN, a lady attending on Imogen
+
+APPARITIONS
+
+Lords, Ladies, Roman Senators, Tribunes, a Dutch Gentleman, a Spanish Gentleman, Musicians, Officers, Captains, Soldiers, Messengers, and Attendants
+
+Source: William Shakespeare, The Complete Works, Project Gutenberg. https://www.gutenberg.org/cache/epub/100/pg100-images.html

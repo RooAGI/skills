@@ -1,0 +1,12 @@
+<!-- membrick-skill-reference -->
+# Othello, Before the play
+
+## Shakespeare’s Plays > Othello, Before the play > People in the play
+
+DUKE OF VENICE BRABANTIO, a Senator of Venice and Desdemona’s father Other Senators GRATIANO, Brother to Brabantio LODOVICO, Kinsman to Brabantio OTHELLO, a noble Moor in the service of Venice CASSIO, his Lieutenant IAGO, his Ancient MONTANO, Othello’s predecessor in the government of Cyprus RODERIGO, a Venetian Gentleman CLOWN, Servant to Othello
+
+DESDEMONA, Daughter to Brabantio and Wife to Othello EMILIA, Wife to Iago BIANCA, Mistress to Cassio
+
+Officers, Gentlemen, Messenger, Musicians, Herald, Sailor, Attendants, &c.
+
+Source: William Shakespeare, The Complete Works, Project Gutenberg. https://www.gutenberg.org/cache/epub/100/pg100-images.html

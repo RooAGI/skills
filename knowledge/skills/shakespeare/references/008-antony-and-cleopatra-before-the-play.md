@@ -1,0 +1,12 @@
+<!-- membrick-skill-reference -->
+# Antony and Cleopatra, Before the play
+
+## Shakespeare’s Plays > Antony and Cleopatra, Before the play > People in the play
+
+MARK ANTONY, Triumvir OCTAVIUS CAESAR, Triumvir LEPIDUS, Triumvir SEXTUS POMPEIUS, DOMITIUS ENOBARBUS, friend to Antony VENTIDIUS, friend to Antony EROS, friend to Antony SCARUS, friend to Antony DERCETUS, friend to Antony DEMETRIUS, friend to Antony PHILO, friend to Antony MAECENAS, friend to Caesar AGRIPPA, friend to Caesar DOLABELLA, friend to Caesar PROCULEIUS, friend to Caesar THIDIAS, friend to Caesar GALLUS, friend to Caesar MENAS, friend to Pompey MENECRATES, friend to Pompey VARRIUS, friend to Pompey TAURUS, Lieutenant-General to Caesar CANIDIUS, Lieutenant-General to Antony SILIUS, an Officer in Ventidius’s army EUPHRONIUS, an Ambassador from Antony to Caesar ALEXAS, attendant on Cleopatra MARDIAN, attendant on Cleopatra SELEUCUS, attendant on Cleopatra DIOMEDES, attendant on Cleopatra A SOOTHSAYER A CLOWN
+
+CLEOPATRA, Queen of Egypt OCTAVIA, sister to Caesar and wife to Antony CHARMIAN, Attendant on Cleopatra IRAS, Attendant on Cleopatra
+
+Officers, Soldiers, Messengers, and other Attendants
+
+Source: William Shakespeare, The Complete Works, Project Gutenberg. https://www.gutenberg.org/cache/epub/100/pg100-images.html
